@@ -328,6 +328,37 @@
     "title": "Understanding GPU Megakernels: Why Residency Can Mislead",
     "topics": []
   },
+  "14863ebb-71d3-498c-a924-a3c8aedd6aa3": {
+    "authors": [
+      "Antonella Rech",
+      "Nicola Conci",
+      "Nicola Garau"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/14863ebb-71d3-498c-a924-a3c8aedd6aa3",
+    "first_hotness": 55,
+    "first_seen_date": "2026-11-29",
+    "hotness_delta": 0,
+    "id": "14863ebb-71d3-498c-a924-a3c8aedd6aa3",
+    "last_seen_date": "2026-11-29",
+    "latest_hotness": 55,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-11-29",
+        "hotness": 55,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 55,
+    "priority": "unscored",
+    "published": "2025-12-18",
+    "summary": "神经辐射场（NeRF）通过基于光线投射的体渲染技术，在视图合成方面取得了显著进展。基于点阵投影（splatting）的方法，例如3D高斯点阵投影（3DGS），通过将3D图元进行光栅化实现了更快的渲染速度。RadiantFoam（RF）则重新引入了光线追踪技术，通过使用显式的沃罗诺伊图（Voronoi Diagram, VD）组织辐射信息，实现了与高斯点阵投影相媲美的吞吐量。然而，上述所有方法在精确的网格重建方面仍存在不足。我们通过联合学习显式的沃罗诺伊图与隐式的有符号距离场（Signed Distance Field, SDF）来弥补这一缺陷。场景通过光线追踪进行优化，并以Eikonal约束进行正则化。SDF引入了符合度量特性的等值面，进而促使靠近表面的沃罗诺伊单元面片与零水平集对齐。由此得到的模型能够生成更清晰、视角间更一致的表面，减少漂浮伪影，改善拓扑结构，同时保持良好的光度质量，并且训练速度与RadiantFoam相当。在多种不同场景中，我们提出的这种隐式与显式相结合的新方法——命名为SDFoam——在不牺牲效率的前提下，显著提升了网格重建的精度（Chamfer距离），同时在外观质量（PSNR、SSIM）方面保持了同等水准。",
+    "title": "SDFoam: Signed-Distance Foam for explicit surface reconstruction",
+    "topics": []
+  },
   "14b7e7be-bcf9-48e9-9d11-1a69739f7707": {
     "authors": [
       "Omkar Patil",
@@ -410,7 +441,7 @@
     "first_seen_date": "2026-11-25",
     "hotness_delta": 0,
     "id": "1b3b404d-73d9-4b55-b634-fad15c86789f",
-    "last_seen_date": "2026-11-28",
+    "last_seen_date": "2026-11-29",
     "latest_hotness": 730,
     "matched_keywords": {},
     "observations": [
@@ -438,6 +469,13 @@
       },
       {
         "date": "2026-11-28",
+        "hotness": 730,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-11-29",
         "hotness": 730,
         "sources": [
           "weekly"
@@ -1519,7 +1557,7 @@
     "first_seen_date": "2026-11-26",
     "hotness_delta": 0,
     "id": "50888de2-09f0-42b9-afc8-fdecf3ac38ad",
-    "last_seen_date": "2026-11-28",
+    "last_seen_date": "2026-11-29",
     "latest_hotness": 680,
     "matched_keywords": {},
     "observations": [
@@ -1540,6 +1578,13 @@
       },
       {
         "date": "2026-11-28",
+        "hotness": 680,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-11-29",
         "hotness": 680,
         "sources": [
           "weekly"
@@ -1567,7 +1612,7 @@
     "first_seen_date": "2026-11-27",
     "hotness_delta": 0,
     "id": "51ebaa72-d444-4c31-a3a4-9321e9232daf",
-    "last_seen_date": "2026-11-28",
+    "last_seen_date": "2026-11-29",
     "latest_hotness": 997,
     "matched_keywords": {},
     "observations": [
@@ -1585,6 +1630,13 @@
         "sources": [
           "weekly"
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "hotness": 997,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
@@ -1594,6 +1646,55 @@
     "summary": "我们提出了无需训练的循环式Transformer模型：该方法仅在推理阶段，通过一个轻量级的封装模块，对冻结的预训练模型检查点中某一段连续的中间层模块进行循环调用，全程不涉及额外微调、持续训练或任何架构修改。与以往需端到端联合训练循环结构的循环式Transformer方法不同，本方法是在测试阶段将递归机制“后装”（retrofit）到已预训练完成的模型之上。我们发现，简单地重复应用同一模块块通常会导致性能下降，这凸显了循环应用策略设计的关键重要性。受预归一化（pre-norm）Transformer模块可被视作常微分方程（ODE）前向欧拉离散步进这一观点的启发，我们将循环操作重新诠释为对同一数值近似过程的精细化改进——即以多个更小、带阻尼的子步长，替代原本单一的大步长更新。在涵盖七种不同架构的模型家族（包括稠密模型、稀疏MoE模型以及MLA+MoE混合架构模型）上的实验表明：本方法使Qwen3-4B-Instruct在MMLU-Pro基准上提升2.64个百分点，Qwen3-30B-A3B-Instruct在CommonsenseQA基准上提升1.14个百分点，Moonlight-16B-A3B-Instruct在OpenBookQA基准上提升1.20个百分点。",
     "title": "Training-Free Looped Transformers",
     "topics": []
+  },
+  "52454a59-3ad7-4e16-a9b7-a0e91c7c3ec6": {
+    "authors": [
+      "Nikolay Skachkov",
+      "Ekaterina Redina",
+      "Maksim Konoplev",
+      "Evgenii Uskov",
+      "Veronika Zykova",
+      "Ivan Tsarikov",
+      "Artemii Zakharov",
+      "Mariia Godunova",
+      "Dmitrii Lunin",
+      "Maria Nikiforova"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/52454a59-3ad7-4e16-a9b7-a0e91c7c3ec6",
+    "first_hotness": 630,
+    "first_seen_date": "2026-11-29",
+    "hotness_delta": 0,
+    "id": "52454a59-3ad7-4e16-a9b7-a0e91c7c3ec6",
+    "last_seen_date": "2026-11-29",
+    "latest_hotness": 630,
+    "matched_keywords": {
+      "deep_learning_sota": [
+        "mixture-of-experts"
+      ],
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-11-29",
+        "hotness": 630,
+        "sources": [
+          "daily",
+          "weekly"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 630,
+    "priority": "unscored",
+    "published": "2026-11-25",
+    "summary": "我们推出了 AliceAI-Foundation-80B-A3B-Base，这是一款由 Yandex 从零开始训练的混合专家（Mixture-of-Experts, MoE）语言模型，总参数量为 800 亿，每处理一个词元（token）时仅激活约 30 亿参数，并以 Apache 2.0 许可证开源发布。该模型融合了 Kimi Delta 注意力机制与全注意力机制，引入注意力残差（Attention Residuals），并采用 Muon 优化器进行训练。整体训练流程包括：在 17.5 万亿词元规模数据上的通用预训练、两个上下文长度扩展阶段，以及一个专门面向推理能力与智能体（agent）交互能力提升的预训练阶段。我们详细阐述了数据采集与增强流程、评估协议、模型架构消融实验，以及缩放律（scaling-law）相关实验。我们指出，单纯依赖预留验证集上的训练损失（held-out training loss）作为下游任务性能的代理指标存在明显局限，并为此提出一种针对混合专家输出的辅助损失函数，以在预测的学习率下稳定训练过程。领域特异性数据筛选与增强策略显著提升了模型在事实性知识、数学及编程能力方面的表现；而预训练阶段引入的智能体行为轨迹（agent trajectories），则进一步增强了模型经监督微调后在各类智能体基准测试中的表现。在零样本推理能力评估中，本模型在同等规模的开源基础模型中位居前列：在 IMO-AnswerBench 上达到 88.7% 的 pass@8 分数，在 LiveCodeBench v5–v6 上达到 82.9% 的 pass@8 分数。为系统评估俄语事实性知识掌握水平，我们构建并开源了两项全新基准测试及其配套评估协议：其一是 WikiWebFacts，聚焦于源自百科类资源与搜索引擎查询的简明事实性问答；其二是 HardMultiQA，侧重考察受真实用户交互启发、更具挑战性的多跳事实性问答。在上述两项基准上，本模型分别取得 86.5% 和 67.9% 的准确率，显著优于参数量更大的 DeepSeek-V4-Flash-Base（总参数 2840 亿，激活参数 130 亿，对应得分分别为 83.2% 和 65.4%）以及 Nemotron-3-Super-120B-A12B-Base（总参数 1200 亿，激活参数 120 亿，对应得分分别为 72.8% 和 54.5%），在两项俄语事实性知识评测中均超越这两个更大规模的基线模型。",
+    "title": "AliceAI-Foundation-80B-A3B-Base",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ]
   },
   "533b6ac7-477b-454d-a0ae-b21f323e2b34": {
     "authors": [
@@ -1687,6 +1788,35 @@
     "published": "2024-09-08",
     "summary": "$k$-近邻算法是非参数分类中最流行的方法之一。然而，一个相关的限制涉及到邻居数$k$的定义。这个参数对分类器的几个属性产生直接影响，例如偏差-方差权衡、决策边界的平滑度、对噪声的鲁棒性和类别不平衡处理。在本文中，我们介绍了一种新的自适应$k$-近邻（$kK$-NN）算法，该算法探索样本的局部曲率，以自适应地定义邻域大小。其基本原理是，曲率较低的点可能具有较大的邻域（在局部范围内，切空间很好地逼近了底层数据形状），而曲率较高的点可能具有较小的邻域（在局部范围内，切空间是一种松散的逼近）。我们通过计算与局部协方差矩阵以及局部Hessian矩阵相关的局部形状算子的逼近来估计局部高斯曲率。许多真实世界数据集的结果表明，新的$kK$-NN算法相对于已建立的$k$-NN方法以及另一种自适应$k$-NN算法具有更优越的平衡准确性。当训练数据中的样本数量有限时，这一点尤为明显，这表明$kK$-NN能够在考虑许多相关情况的情况下，用更少的数据学习更具有区分性的函数。",
     "title": "Adaptive $k$-nearest neighbor classifier based on the local estimation of the shape operator",
+    "topics": []
+  },
+  "55af978c-ae13-400d-bf93-0663133ab3b6": {
+    "authors": [
+      "Tanmay Sah"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/55af978c-ae13-400d-bf93-0663133ab3b6",
+    "first_hotness": 50,
+    "first_seen_date": "2026-11-29",
+    "hotness_delta": 0,
+    "id": "55af978c-ae13-400d-bf93-0663133ab3b6",
+    "last_seen_date": "2026-11-29",
+    "latest_hotness": 50,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-11-29",
+        "hotness": 50,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 50,
+    "priority": "unscored",
+    "published": "2026-11-19",
+    "summary": "预训练语言模型（LMs）在不借助梯度微调或外部工具解释器的情况下，仍难以可靠地完成精确的多位数算术运算。本文提出了一套闭式、零梯度的“电路嫁接”（circuit-grafting）基础操作：无需任何训练样本、亦无需运行时钩子（runtime hooks），即可将确定性计算逻辑直接编译进预训练语言模型的权重之中；该方法严格控制各层归一化过程中的漂移幅度，并完整保留模型原有的自然语言（NL）理解与生成能力。我们的构造方案融合了三种解析性机制：（1）在无偏置的SwiGLU/GeGLU层上实施两层Mellin-GLU数值积分，将未知的逐词RMSNorm缩放因子转化为沿对数等距门控网格（动态范围超250倍）的平移操作，并提供符合IEEE 754标准的误差界；（2）通过带符号的切比雪夫不定长RoPE（Chebyshev Indefinite-RoPE）自吸收注意力机制，结合无记忆的SiLU-反对称GatedDeltaNet位移操作，实现跨词尺度的自动抵消；（3）采用轴对齐的宽度扩展（维度由 $d$ 扩展至 $d+K$），辅以 $\\sqrt{d/(d+K)}$ 的范数补偿、基于千进制（Base-1000）的标准BPE分词发射机制，以及差分式绑定解嵌入（tied unembedding），其偏置值设定为 $(+254, -256)$。一套全自动五阶段编译器可恒定深度（$\\mathsf{TC}^0$ 深度）合成支持4–8位有符号整数加、减、乘运算的算术电路；同时亦能合成布尔逻辑电路（含3个文字的合取范式，准确率达100%，测试样本量 $N = 1{,}728$；另经42层Gemma 4 E4B模型全面审计验证）及5比特多数函数（Majority）与奇偶校验（Parity）电路（准确率亦达100%）。在6位数算术任务（$N = 1{,}200$，使用BF16精度）上，IBM Granite 4.2 3B模型（激活非零参数量为107万–133万，仅占总参数的≤0.036%）与阿里巴巴Qwen 3.5 4B模型（激活非零参数量为225万–239万，仅占总参数的≤0.057%）分别达到99.17%和100.00%的ALU前缀准确率（若搭配FP32协处理器，则两者均达100%），且句中续算（mid-sentence resumption）成功率均稳定在98%–100%区间，显著优于采用12,800个样本进行LoRA微调的结果（准确率分别为42.2%与61.7%，且无法实现任何内联式（inline）连续计算）。此外，一种因子化块稀疏（factorized block-sparse）协处理器可在A100显存约束下将内存占用分别控制在7.89 GiB与10.65 GiB（若进一步采用INT8/INT4量化+FP32协处理器组合，则可进一步压降至4.60 GiB与8.14 GiB），并顺利通过全部14/14个预注册的Tango长上下文切分任务（每段长度>2,000词元，$N = 4{,}392$；共11,134个分布外（OOD）触发样本中，未出现任何一次失败）。",
+    "title": "A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights",
     "topics": []
   },
   "56ea7826-7904-4c50-af9c-a644c8ec2414": {
@@ -2041,7 +2171,7 @@
     "first_seen_date": "2026-11-27",
     "hotness_delta": 0,
     "id": "78390d32-5092-4e88-b9f0-73fa2cc0d213",
-    "last_seen_date": "2026-11-28",
+    "last_seen_date": "2026-11-29",
     "latest_hotness": 523,
     "matched_keywords": {},
     "observations": [
@@ -2055,6 +2185,13 @@
       },
       {
         "date": "2026-11-28",
+        "hotness": 523,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-11-29",
         "hotness": 523,
         "sources": [
           "weekly"
@@ -2083,10 +2220,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/7a750351-fa2b-4962-b886-0fcbf51b0419",
     "first_hotness": 1654,
     "first_seen_date": "2026-11-26",
-    "hotness_delta": 0,
+    "hotness_delta": 97,
     "id": "7a750351-fa2b-4962-b886-0fcbf51b0419",
-    "last_seen_date": "2026-11-28",
-    "latest_hotness": 1654,
+    "last_seen_date": "2026-11-29",
+    "latest_hotness": 1751,
     "matched_keywords": {},
     "observations": [
       {
@@ -2110,10 +2247,18 @@
         "sources": [
           "weekly"
         ]
+      },
+      {
+        "date": "2026-11-29",
+        "hotness": 1751,
+        "sources": [
+          "daily",
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
-    "peak_hotness": 1654,
+    "peak_hotness": 1751,
     "priority": "unscored",
     "published": "2026-10-01",
     "summary": "循环式Transformer（Looped Transformers）通过在多个循环中重复执行同一个共享模块，从而实现参数高效性。每个循环都会生成一个中间表征，该表征均可用于解码下一个词元（token）；然而，标准解码过程会丢弃早期循环所生成的状态。由于早期循环所承载的计算量更小，因此这种循环机制天然地提供了对齐良好的“弱预测—强预测”配对，无需引入辅助模型或额外的外部训练。我们提出了LoopCD——一种无需额外训练的对比式解码框架：它通过将最终预测结果与某一次较早的循环输出进行对比，来引导词元选择。LoopCD可在两种模式下运行：一是在logit空间中操作，需额外进行一次输出前向传播（称为LoopCD-Logits）；二是在隐状态（hidden-state）空间中操作，不增加任何输出计算开销（称为LoopCD-Hidden）。在四种不同架构的循环式Transformer模型上，LoopCD在完整循环深度下均展现出显著且稳定的效果提升：例如，LoopCD-Logits将Ouro-2.6B-Thinking模型在AIME 2024考试上的pass@1准确率从61.88%提升至73.33%；LoopCD-Hidden则将Huginn模型在HumanEval基准上的pass@1准确率从22.56%提升至31.71%。尤为关键的是，这些性能提升使得模型仅需一半数量的循环次数，即可达到甚至超越未加引导的完整深度基线模型的表现，从而将前向推理所需的浮点运算量（FLOPs）降低22.5%至48.2%。LoopCD通过将循环过程中产生的中间隐状态转化为有效的解码引导信号，在大幅提升解码质量的同时，显著降低了推理阶段的计算开销。",
@@ -3389,6 +3534,39 @@
     "title": "Object- and Task-Aware Active Perception for Safe Navigation of Mobile Manipulators in Semi-Static Environments",
     "topics": []
   },
+  "c5285751-fca4-456c-b64c-065dd89da4f4": {
+    "authors": [
+      "Mihir Prabhudesai",
+      "Mengning Wu",
+      "Amir Zadeh",
+      "Katerina Fragkiadaki",
+      "Deepak Pathak"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/c5285751-fca4-456c-b64c-065dd89da4f4",
+    "first_hotness": 460,
+    "first_seen_date": "2026-11-29",
+    "hotness_delta": 0,
+    "id": "c5285751-fca4-456c-b64c-065dd89da4f4",
+    "last_seen_date": "2026-11-29",
+    "latest_hotness": 460,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-11-29",
+        "hotness": 460,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 460,
+    "priority": "unscored",
+    "published": "2025-07-21",
+    "summary": "自回归（AR）模型长期以来主导着大语言模型的发展，在多种任务中推动了技术进步。近期，基于扩散的语言模型逐渐成为一种有前景的替代方案，但它们相较于AR模型的优势尚未得到充分探索。本文中，我们在数据受限的训练场景下（即训练过程中仅反复使用有限的数据）对掩码扩散模型进行了系统研究，发现当计算资源充足但数据稀缺时，扩散模型的表现显著优于AR模型。扩散模型能够更好地利用重复的数据，在验证损失和下游任务性能方面都更优。我们发现了扩散模型新的扩展规律，并推导出了扩散模型开始超越AR模型所需的临界计算量的闭合表达式。最后，我们解释了为何扩散模型在此类场景下表现优异：其随机掩码目标隐式地在丰富的token排列顺序分布上进行训练，这种特性相当于一种隐含的数据增强，而这正是AR模型固定从左到右生成方式所缺乏的。我们的研究结果表明，当数据而非计算成为瓶颈时，扩散模型为传统的AR范式提供了一个极具吸引力的替代方案。我们的代码可在以下网址获取：https://diffusion-scaling.github.io。",
+    "title": "Diffusion Beats Autoregressive in Data-Constrained Settings",
+    "topics": []
+  },
   "c5670a8f-c0ea-4e4a-be63-380ed7150945": {
     "authors": [
       "Yuxin Chen",
@@ -4156,6 +4334,38 @@
     "title": "Back to Basics: Let Denoising Generative Models Denoise Tianhong Li",
     "topics": []
   },
+  "ea3d2c30-419f-4941-9992-c46af8ed4b7b": {
+    "authors": [
+      "Vasco Portilheiro",
+      "Samuel Liebana",
+      "Andrew Saxe",
+      "Peter Orbanz"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/ea3d2c30-419f-4941-9992-c46af8ed4b7b",
+    "first_hotness": 228,
+    "first_seen_date": "2026-11-29",
+    "hotness_delta": 0,
+    "id": "ea3d2c30-419f-4941-9992-c46af8ed4b7b",
+    "last_seen_date": "2026-11-29",
+    "latest_hotness": 228,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-11-29",
+        "hotness": 228,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 228,
+    "priority": "unscored",
+    "published": "2026-11-20",
+    "summary": "神经网络具有参数对称性：即一类不改变网络所表示函数的参数变换。那么，这些对称性如何影响神经网络最终习得的函数？我们通过在高斯正则化下对朗之万动力学（Langevin dynamics）所对应的表征函数空间上的平衡分布进行计算，来研究由这些对称性所引发的隐式偏差（implicit bias）。为单独考察对称性对该分布的影响，我们考虑正则化强度趋于零的极限情形。在某些情形下，我们证明了“零正则化极限”与“无穷时间极限”可交换次序。在低温极限下，我们复现了已知的有效正则化形式；而在有限温度下，借助重整化方法，我们推导出一种全新的熵项，该熵项可预测对称性所诱导的、对某些特定函数的偏好倾向。对于线性网络，我们得到了显式的熵项，其倾向于选择奇异函数及低秩函数；对于具有齐次激活函数的网络，我们发现熵项倾向于使神经元处于失活状态，这可能导致所谓神经“热寂”现象——即平衡态下的概率质量高度集中于输出恒为零（或趋近于零）的网络上。我们借助神经正切核（neural tangent kernel）对上述结果进行诠释：这种由对称性引发的偏好本质上是一种“简洁性偏差”（simplicity bias），它倾向于选择那些在参数微小扰动下变化缓慢的函数。",
+    "title": "Renormalized Entropy from Symmetries: Simplicity Bias and Neural Heat Death",
+    "topics": []
+  },
   "ec2819a9-78cf-449c-9541-f45a10840e76": {
     "authors": [
       "Xuan Ouyang",
@@ -4189,6 +4399,45 @@
     "summary": "循环式Transformer（Looped Transformers）通过重复应用共享的网络模块来减少参数量，但仅靠参数共享本身，并不能决定重复计算所得结果如何被复用。我们采用“深度—记忆”（depth-memory）视角来审视残差连接，分析每次模块应用后所存储的表征形式，以及后续读取操作如何对这些表征进行加权。一个完整模块的输出既包含其原始输入，也包含该模块新生成的更新量；因此，对该输出整体加权，实质上也等同于对其输入中已携带的历史信息进行了再加权。相较之下，若改为单独读取各次更新量（即令共享堆栈的输入始终保留在一条独立通路中），则可分别调控输入信号的强度、所有更新量的总加权系数，以及该总权重在各次更新之间的动态分配。Loopback Transformer 正是实现了上述三重独立控制机制：其中，几何衰减（geometric decay）用于设定更新量的总加权系数，并天然引入一种“近因偏好”（recency prior）；而注意力机制则负责学习如何将该总权重合理地分配至不同轮次的更新之中。在 ClimbMix 基准测试中，Loopback 在参考规模为 1.91 亿至 30 亿参数（不含词元嵌入层与输出头）的条件下，以仅需标准 Transformer 基线模型 40%–75% 的 Transformer 参数量（同样排除词元嵌入与输出头），即实现了更低的验证损失——且训练所用 token 总数与实际执行的网络深度均严格匹配。此外，在 14 亿和 30 亿参数规模下，Loopback 在十三项下游任务上的平均准确率亦高于所有对比基线。而在 1.91 亿、3.74 亿和 7.78 亿参数规模下，Loopback 不仅验证损失最低，而且在上述十三项任务上的平均准确率亦为所有对比模型（包括标准 Transformer 及七种不同的循环式残差结构）中最高。",
     "title": "Loopback Transformer: Towards a Unified View of Residual Looped Transformers",
     "topics": []
+  },
+  "ed140d70-98c0-4947-b365-9e519965abc2": {
+    "authors": [
+      "Robert Tjarko Lange",
+      "Luca Grillotti",
+      "Yutaro Yamada",
+      "Rujikorn Charakorn",
+      "David Ha"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/ed140d70-98c0-4947-b365-9e519965abc2",
+    "first_hotness": 389,
+    "first_seen_date": "2026-11-29",
+    "hotness_delta": 0,
+    "id": "ed140d70-98c0-4947-b365-9e519965abc2",
+    "last_seen_date": "2026-11-29",
+    "latest_hotness": 389,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-11-29",
+        "hotness": 389,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 389,
+    "priority": "unscored",
+    "published": "2026-10-13",
+    "summary": "现代编程智能体正在从根本上重塑人类在计算科学研究中所扮演的角色：它们能够自主编写代码、启动虚拟实验、分析实验结果，并以日益延长的时间跨度实现自主运行。然而，尽管取得了上述进展，完全自主的科研智能体仍受限于狭窄的创意生成范围以及短视的“爬山式”局部搜索机制。为弥补这一差距，我们提出了“智能科研员”（The Agentic Scientist）——一种端到端、分布式的协作框架，旨在支持人类研究者与现代编程智能体协同开展计算科学研究。在前代系统基础上，本系统将科研流程细分为任务起草、创意生成、研究规划、沙箱化实验、结果汇总、基线模型与消融实验构建、事后分析以及报告撰写等环节。尤为关键的是，该流水线中的每一步均由新一代编程智能体驱动，并深度融合了智能体自身的自验证（agentic self-verification）机制。整个科研流程由一个元控制器（meta-controller）统一调度：它负责协调多个并行运行的科研智能体，并在每个阶段强制执行评估量表（rubric）校验。这一设计使得同一套编排层（orchestration layer）可灵活复用于异构研究领域——这些领域可能具有截然不同的执行环境、编程智能体调用接口（agentic coding harnesses）及评估指标体系。本系统支持从人机协同到全自主科研的连续光谱式应用：既可作为“科研协作者”工具辅助人类科学家，亦可独立完成端到端的科学探索任务。在“科研协作者”模式下，我们利用本系统的开发版本完成并提交了一篇研究论文，该论文已获ALIFE 2026会议正式录用。此外，我们还让“智能科研员”以完全自主方式投入机器学习领域的开放性问题求解任务，成功验证了该系统在不同计算科学研究领域中实现科学发现的能力。我们的消融实验表明：可靠的科学自主性不仅取决于基础大模型本身的能力，更高度依赖于跨智能体协同编排层的设计与效能。",
+    "title": "The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery",
+    "topics": [
+      "llm_progress"
+    ]
   },
   "edd2e523-b962-4a8d-8487-69fc374973a1": {
     "authors": [
@@ -4333,6 +4582,44 @@
     "summary": "强化学习（RL）已成为训练大语言模型（LLMs）的核心方法，但该领域尚缺乏与预训练阶段相媲美的可预测性扩展方法论。尽管计算资源预算迅速增长，目前仍缺乏系统性的理解来评估强化学习算法在扩展计算规模时的改进效果。本文开展了首次大规模系统性研究，总计消耗超过40万GPU小时，建立了一个系统分析和预测大语言模型中强化学习扩展规律的理论框架。我们拟合了强化学习训练中的S型（sigmoidal）计算-性能曲线，并对一系列常见的设计选择进行了消融实验，以分析它们对渐近性能和计算效率的影响。我们观察到：（1）并非所有训练方案都能达到相似的最终性能；（2）诸如损失函数聚合方式、归一化方法、课程学习策略以及离线策略算法等细节，主要影响的是计算效率，而不会显著改变性能的极限值（即渐近线）；（3）稳定且可扩展的训练方案遵循可预测的扩展轨迹，因此可以从较小规模的实验中推断出大规模运行的表现。综合这些发现，我们提出了一种最佳实践方案——ScaleRL，并通过一次扩展至10万GPU小时的强化学习训练实验，成功验证了该方案在性能扩展和预测上的有效性。本研究不仅为分析强化学习的扩展规律提供了科学框架，也提出了一套实用的训练方案，使强化学习的训练过程在可预测性方面更接近预训练阶段已实现的水平。",
     "title": "The Art of Scaling Reinforcement Learning Compute for LLMs Devvrit Khatri",
     "topics": []
+  },
+  "f62908c4-64ec-4a87-ac57-54dc701abc8d": {
+    "authors": [
+      "Tongda Xu",
+      "Yu Zhang",
+      "Jun Hu",
+      "Huijuan Huang"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/f62908c4-64ec-4a87-ac57-54dc701abc8d",
+    "first_hotness": 419,
+    "first_seen_date": "2026-11-29",
+    "hotness_delta": 0,
+    "id": "f62908c4-64ec-4a87-ac57-54dc701abc8d",
+    "last_seen_date": "2026-11-29",
+    "latest_hotness": 419,
+    "matched_keywords": {
+      "deep_learning_sota": [
+        "diffusion model"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-11-29",
+        "hotness": 419,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 419,
+    "priority": "unscored",
+    "published": "2026-11-19",
+    "summary": "我们研究了在训练图像扩散模型的同时保持像素级精确重建的问题。以往的工作通常通过直接在像素空间中对图像建模来解决该问题，这往往需要修改扩散模型的训练目标或网络结构。本文提出了一种全新的范式：我们并不改动扩散模型本身，而是构建一种无损变换，将原始像素映射为更适于扩散建模的表征形式。我们将该方法命名为“无损潜在扩散模型”（Lossless Latent Diffusion Model, LLDM）。LLDM 采用残差潜在变换（residual latent transformation）与非均匀潜在缩放（uneven latent scaling）构建而成，并通过我们提出的“语义秩优先级”（Semantic Rank Priority, SRP）这一指标对其有效性进行了解释。实验结果表明，LLDM 在生成质量上显著优于以往所有基于像素空间的扩散模型，甚至超越了若干被广泛使用的有损变分自编码器（lossy VAEs）。此外，我们还证实：SRP 指标与下游生成性能之间存在强相关性。",
+    "title": "Lossless Latent Diffusion Models",
+    "topics": [
+      "deep_learning_sota"
+    ]
   },
   "f662e15a-8046-437b-b140-dd2ea87a70df": {
     "authors": [
