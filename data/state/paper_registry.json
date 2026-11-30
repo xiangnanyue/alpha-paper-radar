@@ -95222,5 +95222,648 @@
       "llm_progress"
     ],
     "updated": "2026-11-25T18:59:31Z"
+  },
+  "2611.37685": {
+    "authors": [
+      "Bernhard K Meister"
+    ],
+    "canonical_id": "2611.37685",
+    "categories": [
+      "q-fin.PM"
+    ],
+    "content_hash": "b94cda98003af1e3abe0d9cbe81fc9996b8b3527fa4b6ab91ab4e4dca11e6765",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "q-fin.PM",
+    "priority": "unscored",
+    "published": "2026-11-27T16:16:10Z",
+    "report_count": 1,
+    "title": "Generalised Market Impact for Equities and Derivatives",
+    "topics": [
+      "quant_finance"
+    ],
+    "updated": "2026-11-27T16:16:10Z"
+  },
+  "2611.37840": {
+    "authors": [
+      "Amit Saha",
+      "Kevin Jacob",
+      "Pan Li",
+      "Jan Schuchardt"
+    ],
+    "canonical_id": "2611.37840",
+    "categories": [
+      "cs.LG",
+      "cs.CR"
+    ],
+    "content_hash": "1cf8f2e56db41a6e04079c04952de0244060273b4e52d3089e6dbabd9ae5f83a",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-11-27T18:02:54Z",
+    "report_count": 1,
+    "title": "Learning Privately from Graphs: Privacy Amplification via Structured Subsampling",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-11-27T18:02:54Z"
+  },
+  "2611.37841": {
+    "authors": [
+      "Ali Sharifi-Zarchi",
+      "Amir Bahmani"
+    ],
+    "canonical_id": "2611.37841",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "47f07652d91f947d91c3d767dcab91144b329ec0dd9599d16cb0491af332747c",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-11-27T18:03:35Z",
+    "report_count": 1,
+    "title": "Generalization, Explainability and Limitation of Weight-Space Programming",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:03:35Z"
+  },
+  "2611.37844": {
+    "authors": [
+      "Richard Gao",
+      "Shane Parr",
+      "George Konidaris"
+    ],
+    "canonical_id": "2611.37844",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "288658b1afcede6d39fce5e460fbedbc869f99911e9022435676cec3c943be71",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-11-27T18:05:17Z",
+    "report_count": 1,
+    "title": "AMBI: Anytime Model-Based $π$-Improvement",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:05:17Z"
+  },
+  "2611.37849": {
+    "authors": [
+      "Zhuotong Zhou",
+      "Qian Zeng",
+      "Zijun Liu",
+      "Wentao Liu",
+      "Biao Yuan",
+      "Siyu Song",
+      "Jingying Zhou",
+      "Youjia Li",
+      "Xiaokun Wang",
+      "Min Ji",
+      "Ji Wan"
+    ],
+    "canonical_id": "2611.37849",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "50cf239348c79b91c1ee4197c30775c04232aab272bf34dadaa78fd140855b66",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-27T18:10:08Z",
+    "report_count": 1,
+    "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:10:08Z"
+  },
+  "2611.37857": {
+    "authors": [
+      "Carlo Alfano",
+      "Adam Stein",
+      "Neil Gollapudi",
+      "David Renardy",
+      "Nick Fram"
+    ],
+    "canonical_id": "2611.37857",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "17e916bae330472405db0b8996f168988fea337e83b35022b2c93eba0d117be9",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.CR",
+    "priority": "unscored",
+    "published": "2026-11-27T18:12:13Z",
+    "report_count": 1,
+    "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:12:13Z"
+  },
+  "2611.37876": {
+    "authors": [
+      "Yuan Yin",
+      "Elias Ramzi",
+      "Tuan-Hung Vu",
+      "Marc Lafon",
+      "Yihong Xu",
+      "Éloi Zablocki",
+      "Alexandre Boulch",
+      "Andrei Bursuc",
+      "Matthieu Cord"
+    ],
+    "canonical_id": "2611.37876",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "content_hash": "e41d535999976d0b1c82f74b20ab8820bc8e02dda8de7f600be3219ad3104fc8",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-11-27T18:28:46Z",
+    "report_count": 1,
+    "title": "Argus: From Rasterized-Camera Self-Play to Real-Camera Driving",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:28:46Z"
+  },
+  "2611.37881": {
+    "authors": [
+      "Liana Ermakova",
+      "Igor Kuzmin",
+      "Jaap Kamps"
+    ],
+    "canonical_id": "2611.37881",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "bc017e06b68010bada34900cd60521103eb9c3bfaf7b65dc5d291cb878c5c342",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-11-27T18:35:21Z",
+    "report_count": 1,
+    "title": "Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-11-27T18:35:21Z"
+  },
+  "2611.37905": {
+    "authors": [
+      "Arushi Gupta",
+      "Tianyuan Huang",
+      "Zhecheng Wang",
+      "Joy Hsu",
+      "Jiajun Wu"
+    ],
+    "canonical_id": "2611.37905",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "06765994e96737f9c101e5a4cf5a4ab585b0ddbe75c426fd2f3c11849e08cc1e",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-11-27T18:47:03Z",
+    "report_count": 1,
+    "title": "Neurosymbolic disaster assessment from satellite imagery",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:47:03Z"
+  },
+  "2611.37906": {
+    "authors": [
+      "Qian Yang",
+      "Pengcheng Qiu",
+      "Qiaoyu Zheng",
+      "Kai Wang",
+      "Shanhua Tang",
+      "Yue Qiu",
+      "Weidi Xie",
+      "Ya Zhang",
+      "Chaoyi Wu"
+    ],
+    "canonical_id": "2611.37906",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "438e6342a00d41b29cf4f5fe821113b0805c0b7fd0db54c698758c196f91f464",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-27T18:48:28Z",
+    "report_count": 1,
+    "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:48:28Z"
+  },
+  "2611.37917": {
+    "authors": [
+      "Samuel Simko",
+      "Punya Syon Pandey",
+      "Zhijing Jin",
+      "Bernhard Schölkopf"
+    ],
+    "canonical_id": "2611.37917",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "f9990424932b1187d104ae7f7405c880461f86db62506ff9a08f2ef3daa7a3c4",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-11-27T18:52:43Z",
+    "report_count": 1,
+    "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:52:43Z"
+  },
+  "2611.37929": {
+    "authors": [
+      "Congyi Fan",
+      "Dezhi Zhu",
+      "Youtian Lin",
+      "Xuanjia Zhao",
+      "Pengming Feng",
+      "Guangjun He",
+      "Haiwei Pan",
+      "Jian Guan"
+    ],
+    "canonical_id": "2611.37929",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "24456958e5bd67213ae5f7fc06588f3c86b7dbbc1efaf2e819132fea83b12616",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-11-27T18:56:01Z",
+    "report_count": 1,
+    "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:56:01Z"
+  },
+  "2611.37936": {
+    "authors": [
+      "Robin Faro",
+      "Antonio Lopardo",
+      "Andrea Miele",
+      "Aurelien Lucchi",
+      "Ilija Bogunovic"
+    ],
+    "canonical_id": "2611.37936",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "9844adc643ff4fddc7fc4ca2029695625ecf91fffe7dcf5d587a62622a69fda6",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-11-27T18:57:10Z",
+    "report_count": 1,
+    "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:57:10Z"
+  },
+  "2611.37938": {
+    "authors": [
+      "Nickolay Karlov",
+      "Alexey Kravatskiy"
+    ],
+    "canonical_id": "2611.37938",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "511bf20d1775af77b19746cddb31cacdc33b5c8c539d8f5ef918f21c70bf19eb",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-11-27T18:57:53Z",
+    "report_count": 1,
+    "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:57:53Z"
+  },
+  "2611.37941": {
+    "authors": [
+      "Xiaoshen Han",
+      "Jiahang Cao",
+      "Xinghang Li",
+      "Tao Kong",
+      "Hang Lai",
+      "Weinan Zhang"
+    ],
+    "canonical_id": "2611.37941",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "content_hash": "46fd14a679afd5a04501df070fc0acc36d49f27b5c6edd437e629c83af152e66",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-11-27T18:58:09Z",
+    "report_count": 1,
+    "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:58:09Z"
+  },
+  "2611.37942": {
+    "authors": [
+      "Stephen Chung",
+      "Wenyu Du"
+    ],
+    "canonical_id": "2611.37942",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "content_hash": "b45855aa9be5fdbf735e55b5fba2fa1acecee8a91115348058414f69a4ebd71a",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-11-27T18:58:10Z",
+    "report_count": 1,
+    "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:58:10Z"
+  },
+  "2611.37948": {
+    "authors": [
+      "Yaobo Liang",
+      "Lin Luo",
+      "Chengtang Yao",
+      "Zhenhua Liu",
+      "Xi Chen",
+      "Sicheng Xu",
+      "Xingyuming Liu",
+      "Qingwen Yang",
+      "Huizhi Liang",
+      "Lingyu Kong",
+      "Zili Lin",
+      "Huanshuo Dong",
+      "Zhiyan Zhang",
+      "Qixiu Li",
+      "ZhiYuan Feng",
+      "Yuchen Lin",
+      "Yizhong Zhang",
+      "Hao Chen",
+      "Lijun Sun",
+      "Chenren Xu",
+      "Ziqing GU",
+      "Xin Jin",
+      "Baining Guo",
+      "Jiaolong Yang"
+    ],
+    "canonical_id": "2611.37948",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "content_hash": "c3ccf6de190a4e91e809c1f3021abe2a761e0b10209da7f21e3194bce5666496",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-11-27T18:59:03Z",
+    "report_count": 1,
+    "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-11-27T18:59:03Z"
+  },
+  "2611.37952": {
+    "authors": [
+      "Lei Zhu",
+      "Zexuan Qiu",
+      "Zhiwei Li",
+      "Zhongwei Wan",
+      "Tong Che",
+      "Huayang Li",
+      "Tian Liang",
+      "Hao Gu",
+      "Zhijiang Guo",
+      "Irwin King",
+      "Leo Liang"
+    ],
+    "canonical_id": "2611.37952",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "1e4e78ee57af2ce3a834d5b46508f04dd6d7043f0880be2d0d75d01b8b59aa06",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-27T18:59:26Z",
+    "report_count": 1,
+    "title": "Native Position Reindexing for Sparse Attention",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:59:26Z"
+  },
+  "2611.37953": {
+    "authors": [
+      "Manush Sanchela",
+      "Pritam Anand"
+    ],
+    "canonical_id": "2611.37953",
+    "categories": [
+      "stat.ML",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "597f057abe480727140fc1304ac53667b09c3fa98f9999a7ab166261816760f0",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "stat.ML",
+    "priority": "unscored",
+    "published": "2026-11-27T18:59:45Z",
+    "report_count": 1,
+    "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:59:45Z"
+  },
+  "2611.37955": {
+    "authors": [
+      "Anqi Li",
+      "Yijia Weng",
+      "Yang You",
+      "Yining Hong",
+      "Leonidas Guibas"
+    ],
+    "canonical_id": "2611.37955",
+    "categories": [
+      "cs.AI",
+      "cs.RO"
+    ],
+    "content_hash": "549c8d6ea3df271d51f1425a87a2efca67163daf2455910a40fa7262d3726e5a",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-27T18:59:52Z",
+    "report_count": 1,
+    "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:59:52Z"
+  },
+  "2611.37957": {
+    "authors": [
+      "Sohee Yang",
+      "Selcuk Gun",
+      "Nora Kassner",
+      "Rafael Mosquera-Gómez",
+      "Minsuk Chang",
+      "Yennie Jun",
+      "Yuan Shangguan",
+      "Julie Liu",
+      "Idan Heimlich Shtacher",
+      "Michele Bevilacqua",
+      "Yang Song",
+      "Abhijit Rao",
+      "Sun Jae Lee",
+      "Eric Zhu",
+      "Chenmei Li",
+      "Palak Jain",
+      "Abhirut Gupta",
+      "Jifan Zhu",
+      "Shashi Narayan",
+      "Stephan Lee",
+      "Prateek Kolhar",
+      "Anirudha Rayasam",
+      "Xiaowei Li",
+      "Kurt Bollacker",
+      "Peter Mattson",
+      "Mor Geva",
+      "Max Bartolo",
+      "Sebastian Riedel"
+    ],
+    "canonical_id": "2611.37957",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "2f1db47cafc5b57efbfa477146e3f25536407f6796184c9c4870269a51c095be",
+    "first_seen_date": "2026-11-30",
+    "last_reported_date": "2026-11-30",
+    "last_seen_date": "2026-11-30",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-27T18:59:57Z",
+    "report_count": 1,
+    "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-27T18:59:57Z"
   }
 }
