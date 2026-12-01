@@ -441,7 +441,7 @@
     "first_seen_date": "2026-11-25",
     "hotness_delta": 0,
     "id": "1b3b404d-73d9-4b55-b634-fad15c86789f",
-    "last_seen_date": "2026-11-30",
+    "last_seen_date": "2026-12-01",
     "latest_hotness": 730,
     "matched_keywords": {},
     "observations": [
@@ -483,6 +483,13 @@
       },
       {
         "date": "2026-11-30",
+        "hotness": 730,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-01",
         "hotness": 730,
         "sources": [
           "weekly"
@@ -699,6 +706,42 @@
       "deep_learning_sota",
       "llm_progress"
     ]
+  },
+  "212198cb-358a-4b92-bdd4-85620e5d9e10": {
+    "authors": [
+      "Jayden Teoh",
+      "Manan Tomar",
+      "Kwangjun Ahn",
+      "Edward S. Hu",
+      "Pratyusha Sharma",
+      "Riashat Islam",
+      "Alex Lamb",
+      "John Langford"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/212198cb-358a-4b92-bdd4-85620e5d9e10",
+    "first_hotness": 399,
+    "first_seen_date": "2026-12-01",
+    "hotness_delta": 0,
+    "id": "212198cb-358a-4b92-bdd4-85620e5d9e10",
+    "last_seen_date": "2026-12-01",
+    "latest_hotness": 399,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-01",
+        "hotness": 399,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 399,
+    "priority": "unscored",
+    "published": "2025-11-08",
+    "summary": "Transformer模型以随序列长度增长的记忆机制和可对过往标记进行即席查询的自注意力机制取代了循环结构。因此，这类模型缺乏一种内在动力，去将历史信息压缩为具有稳定转移规则的紧凑潜在状态，往往导致学习出泛化能力较差的解决方案。我们提出了“下一潜在状态预测”（NextLat）方法，在标准的下一个标记预测训练基础上，引入了在潜在空间中的自监督预测任务。具体而言，NextLat训练Transformer学习这样的潜在表征：在给定下一个输出标记的条件下，该表征能够预测其下一个潜在状态。理论上，我们证明这些潜在状态能够收敛到“信念状态”——即压缩后的历史信息，恰好包含预测未来所需的信息。这一简单的辅助目标同时向Transformer注入了一种循环结构的归纳偏置，而无需改变其原有架构、并行训练方式或推理过程。NextLat有效地促使Transformer构建起包含自身信念状态和状态转移动态的紧凑内部世界模型，而这一关键特性在标准的下一个标记预测Transformer中是缺失的。实验结果表明，在面向核心序列建模能力（包括世界建模、推理、规划和语言建模）的多个基准任务上，NextLat在下游任务准确率、表征压缩效率以及前瞻性规划能力方面均显著优于标准的下一个标记预测训练方法。NextLat作为一种简单高效的范式，能够引导Transformer的表征学习朝着更强的泛化能力发展。",
+    "title": "Next-Latent Prediction Transformers Learn Compact World Models",
+    "topics": []
   },
   "22039732-ac74-4382-9f78-3bddc7371af3": {
     "authors": [
@@ -943,6 +986,44 @@
     "published": "2024-07-07",
     "summary": "在机器学习和计算机听觉领域，音乐生成和可微分音频合成方面已经取得了重大进展，但受物理定律指导的乐器振动模拟尚未得到充分探索。为了解决这个问题，我们在神经网络框架内引入了一种新模型，用于模拟非线性弦的时空运动，将模态合成和谱建模相结合。我们的模型利用物理特性和基频作为输入，输出跨时空的弦状态，解决非线性弦的偏微分方程。实证评估表明，与现有基线架构相比，所提出的架构在弦运动模拟方面具有更高的精度。代码和演示可在网上获得。",
     "title": "Differentiable Modal Synthesis for Physical Modeling of Planar String Sound and Motion Simulation",
+    "topics": []
+  },
+  "36820ac1-aa72-401d-a3a6-459cfc26f6d2": {
+    "authors": [
+      "Mingchao Zhang",
+      "Miduo Cui",
+      "Kangze He",
+      "Yuanjun Li",
+      "Dapeng Li",
+      "Ce Zhang",
+      "Chuanchen Luo",
+      "Xue Yan",
+      "Mingzhe Xing",
+      "Zhumin Chen"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/36820ac1-aa72-401d-a3a6-459cfc26f6d2",
+    "first_hotness": 201,
+    "first_seen_date": "2026-12-01",
+    "hotness_delta": 0,
+    "id": "36820ac1-aa72-401d-a3a6-459cfc26f6d2",
+    "last_seen_date": "2026-12-01",
+    "latest_hotness": 201,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-01",
+        "hotness": 201,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 201,
+    "priority": "unscored",
+    "published": "2026-11-25",
+    "summary": "强化学习在序列决策任务中已取得显著成功，但要学习到有效的策略，往往需要大量与环境的交互经验。基于模型的强化学习通过利用世界模型来缓解这一依赖关系，而这类世界模型通常被用于支持规划或策略优化。本文探讨了一种替代性范式：即由大语言模型（LLM）驱动的自主编程智能体，直接基于可读的世界模型进行推理，从而合成控制策略。这些智能体通过分析环境的源代码，将环境知识转化为可执行的决策规则，并借助在线反馈或离线数据持续迭代优化其策略，整个过程无需针对具体任务开展强化学习训练。在多种多样的决策基准任务上的实验表明，所合成的策略在性能上可比肩甚至超越传统强化学习方法，同时所需的经验数据却大幅减少。进一步的分析揭示了所生成决策规则具有良好的可解释性，并清晰展现了其如何通过反馈驱动的迭代优化过程逐步演进。此外，与无法访问源代码时生成的策略相比，以及在更具挑战性的实验条件下所开展的对照实验，均进一步验证了可读世界模型所带来的优势。上述发现表明，直接策略合成有望显著降低对“试错”式探索的依赖，从而对“必须针对特定任务开展强化学习训练”这一传统范式提出了质疑。",
+    "title": "Do We Still Need Reinforcement Learning When We Can Read the World Model?",
     "topics": []
   },
   "38647e8f-e530-4ec8-9a4b-b5a94392a82c": {
@@ -1376,6 +1457,41 @@
       "llm_progress"
     ]
   },
+  "4a8ed963-b27f-4693-854c-a9a74f4f47a9": {
+    "authors": [
+      "Sydney Levine",
+      "Elizaveta Tennant",
+      "Seth Lazar",
+      "Rasmi Elasmar",
+      "Matija Franklin",
+      "Verena Rieser",
+      "Julia Haas"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/4a8ed963-b27f-4693-854c-a9a74f4f47a9",
+    "first_hotness": 374,
+    "first_seen_date": "2026-12-01",
+    "hotness_delta": 0,
+    "id": "4a8ed963-b27f-4693-854c-a9a74f4f47a9",
+    "last_seen_date": "2026-12-01",
+    "latest_hotness": 374,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-01",
+        "hotness": 374,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 374,
+    "priority": "unscored",
+    "published": "2026-11-23",
+    "summary": "规则有助于人们协调行动、开展合作，从而实现互利共赢。为了让人工智能模型与人类及其他AI系统共存，它们必须能够有效互动并顺利应对这类规则。然而，此类互动不仅要求AI系统识别某条规则是否明确允许或禁止某一特定行为，还要求其识别出人们可能对某一行为是否恰当存在合理分歧的情形。本文提出了RULES基准测试——该基准基于纽约市各处拍摄的300张标牌图像，并辅以937个具体情境——旨在评估前沿大模型能否准确判断某项提议行为在社会层面是否可接受、不可接受，抑或会引发意见分歧。初步测试结果表明，当前前沿模型在该基准上展现出稳健的表现：它们能成功理解自然视觉环境中的真人撰写的指示性文本，并能正确判定大量日常活动在社会规范意义上的可接受性。然而，我们进一步发现，模型系统性地无法识别某些被广泛接受的规则例外情形，暴露出其对规则本质理解的关键缺陷。此外，模型在识别“人们对某条规则的具体适用存在分歧”这一情形时也表现乏力；在此类情况下，模型往往将相关提议行为简单判定为“不可接受”，而非将其识别为“合理分歧的对象”。值得指出的是，我们发现，若将一系列风格迥异的模型进行集成（ensembling），便能在一定程度上恢复对“分歧信号”的识别能力。总体而言，本研究揭示了当前AI系统在理解和遵循人类社会规则方面存在的显著局限性。",
+    "title": "Can LLMs Understand Human Rules?",
+    "topics": []
+  },
   "4ba4919c-a6c2-4f2e-ab94-0a07af7d0c2e": {
     "authors": [
       "Bharat Runwal",
@@ -1562,10 +1678,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/50888de2-09f0-42b9-afc8-fdecf3ac38ad",
     "first_hotness": 680,
     "first_seen_date": "2026-11-26",
-    "hotness_delta": 0,
+    "hotness_delta": 13,
     "id": "50888de2-09f0-42b9-afc8-fdecf3ac38ad",
-    "last_seen_date": "2026-11-30",
-    "latest_hotness": 680,
+    "last_seen_date": "2026-12-01",
+    "latest_hotness": 693,
     "matched_keywords": {},
     "observations": [
       {
@@ -1603,10 +1719,17 @@
         "sources": [
           "weekly"
         ]
+      },
+      {
+        "date": "2026-12-01",
+        "hotness": 693,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
-    "peak_hotness": 680,
+    "peak_hotness": 693,
     "priority": "unscored",
     "published": "2026-11-23",
     "summary": "循环式Transformer（Looped Transformers）通过重复使用同一组共享层来提升计算量，而无需增加模型参数，从而在推理阶段实现更强的性能与可扩展性。然而，这种能力迄今仍需从头开始训练，且对大语言模型（LLM）仅带来有限的性能提升。若改为对已有模型进行微调以引入循环机制，则成本显著降低，但相较于监督微调（SFT），其增益依然十分有限。为此，我们提出LoopRes——一种高效、可扩展且简洁的方法，能够将循环机制转化为预训练大语言模型上显著且稳定的性能提升。LoopRes基于“注意力残差”（Attention Residuals）思想构建：它使每个循环层不仅能关注当前迭代的输入，还可直接关注此前各轮循环所产生的输出。由于这些输出均来自相同层结构的反复迭代，彼此之间愈发难以区分，因此我们为每一轮循环的输出赋予一个可学习的、具备“循环感知”能力的键（key），用以编码其在循环结构中的独特身份标识。此外，允许各层关注所有先前轮次的输出，也隐含了“跳过中间轮次”的可能性；为避免信息跳跃、确保渐进式建模，我们限制每一层仅能关注最近W轮循环的输出（即设定一个残差窗口），从而强制每一轮循环都必须基于近期轮次的结果进行增量式构建。在涵盖3个模型家族、总计6个预训练大语言模型（参数量从1.7B至30B不等）及9项评测基准的广泛实验中，LoopRes均展现出显著且一致的性能提升：在计算量翻倍（2× compute）条件下，Qwen3-1.7B-Base模型在LoopRes下的表现较标准监督微调（SFT）提升达29.1%，增幅超过当前最优基线方法的两倍以上。该增益不仅在最大达30B参数量的更大模型上持续有效，且在全部三个模型家族中均稳定成立。更重要的是，在1.7B至8B参数量范围内，随着计算量增加，LoopRes的性能增长斜率明显高于SFT，最终达到更高的性能上限；同时，在生成长文本输出时，LoopRes所需计算量反而更少。上述结果充分证实：LoopRes是一种高效可行的循环建模方法，不仅能显著提升模型性能，还能实现更优的推理阶段可扩展性。",
@@ -1624,9 +1747,9 @@
     "detail_url": "https://hub.baai.ac.cn/paper/51ebaa72-d444-4c31-a3a4-9321e9232daf",
     "first_hotness": 997,
     "first_seen_date": "2026-11-27",
-    "hotness_delta": 3,
+    "hotness_delta": 0,
     "id": "51ebaa72-d444-4c31-a3a4-9321e9232daf",
-    "last_seen_date": "2026-11-30",
+    "last_seen_date": "2026-12-01",
     "latest_hotness": 1000,
     "matched_keywords": {},
     "observations": [
@@ -1654,6 +1777,13 @@
       },
       {
         "date": "2026-11-30",
+        "hotness": 1000,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-01",
         "hotness": 1000,
         "sources": [
           "weekly"
@@ -1686,7 +1816,7 @@
     "first_seen_date": "2026-11-29",
     "hotness_delta": 0,
     "id": "52454a59-3ad7-4e16-a9b7-a0e91c7c3ec6",
-    "last_seen_date": "2026-11-30",
+    "last_seen_date": "2026-12-01",
     "latest_hotness": 630,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -1707,6 +1837,13 @@
       },
       {
         "date": "2026-11-30",
+        "hotness": 630,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-01",
         "hotness": 630,
         "sources": [
           "weekly"
@@ -2066,10 +2203,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/61ece869-d4e0-457d-b08c-7e33bf5c243d",
     "first_hotness": 323,
     "first_seen_date": "2026-11-30",
-    "hotness_delta": 0,
+    "hotness_delta": -216,
     "id": "61ece869-d4e0-457d-b08c-7e33bf5c243d",
-    "last_seen_date": "2026-11-30",
-    "latest_hotness": 323,
+    "last_seen_date": "2026-12-01",
+    "latest_hotness": 107,
     "matched_keywords": {
       "llm_progress": [
         "agent"
@@ -2079,6 +2216,13 @@
       {
         "date": "2026-11-30",
         "hotness": 323,
+        "sources": [
+          "daily"
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "hotness": 107,
         "sources": [
           "daily"
         ]
@@ -2271,7 +2415,7 @@
     "first_seen_date": "2026-11-27",
     "hotness_delta": 0,
     "id": "78390d32-5092-4e88-b9f0-73fa2cc0d213",
-    "last_seen_date": "2026-11-30",
+    "last_seen_date": "2026-12-01",
     "latest_hotness": 523,
     "matched_keywords": {},
     "observations": [
@@ -2303,6 +2447,13 @@
         "sources": [
           "weekly"
         ]
+      },
+      {
+        "date": "2026-12-01",
+        "hotness": 523,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
@@ -2329,7 +2480,7 @@
     "first_seen_date": "2026-11-26",
     "hotness_delta": 0,
     "id": "7a750351-fa2b-4962-b886-0fcbf51b0419",
-    "last_seen_date": "2026-11-30",
+    "last_seen_date": "2026-12-01",
     "latest_hotness": 1751,
     "matched_keywords": {},
     "observations": [
@@ -2365,6 +2516,13 @@
       },
       {
         "date": "2026-11-30",
+        "hotness": 1751,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-01",
         "hotness": 1751,
         "sources": [
           "weekly"
@@ -2613,6 +2771,41 @@
     "title": "PhiJEPA: Denoising Latent Predictions for Visual Representation Learning",
     "topics": []
   },
+  "8b055636-64b3-46d5-b2a7-f9dafdaeb63a": {
+    "authors": [
+      "Vijay Viswanathan",
+      "Shiqi Wang",
+      "Devamanyu Hazarika",
+      "Chirag Nagpal",
+      "Tongshuang Wu",
+      "Graham Neubig",
+      "Yuning Mao"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/8b055636-64b3-46d5-b2a7-f9dafdaeb63a",
+    "first_hotness": 185,
+    "first_seen_date": "2026-12-01",
+    "hotness_delta": 0,
+    "id": "8b055636-64b3-46d5-b2a7-f9dafdaeb63a",
+    "last_seen_date": "2026-12-01",
+    "latest_hotness": 185,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-01",
+        "hotness": 185,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 185,
+    "priority": "unscored",
+    "published": "2026-06-19",
+    "summary": "尽管奖励模型已被广泛使用，但其在塑造强化学习过程中的作用仍缺乏深入理解。奖励模型提供了一种颇具吸引力的承诺：即在缺乏可验证依据或人类评判者的情况下，自动评估生成回复的质量。与通常仅输出二元评分的“可验证奖励”不同，奖励模型通常输出连续型评分，因而能够敏锐捕捉回复之间细微的质量差异。然而，我们指出，这一表面优势实则构成了严重缺陷：当前诸多主流奖励模型过度敏感，会对质量相当的回复赋予明显不同的评分。理论上，我们证明：即便看似完美的奖励模型也可能存在高度过度敏感的问题；实证上，这种过度敏感性会导致策略性能恶化。因此，我们摒弃现有以“奖励模型准确性”为核心的评估范式，转而提出采用两个相互独立的指标来评估奖励模型——即“判别能力”（discriminative ability）与“特异性”（specificity，即过度敏感性的反面）。作为应对方案，我们设计了一种无需额外训练的算法：该算法对任意基于神经网络的奖励模型应用蒙特卡洛 Dropout 技术，从而生成离散化的奖励簇。理论上，我们严格证明：存在一类离散化方法，可在几乎不损害判别能力的前提下显著降低过度敏感性；实证结果亦表明，无论在受控实验环境还是真实自然的强化学习场景中，对奖励进行离散化处理均能有效缓解奖励博弈（reward hacking）现象，并最终习得优于原始连续奖励所训练出的策略。",
+    "title": "Discretizing Reward Models",
+    "topics": []
+  },
   "8cdfe137-a192-41f8-ac44-70e645d5ccaa": {
     "authors": [
       "Shubham Singh"
@@ -2850,6 +3043,44 @@
     "title": "Deep Bundle Adjustment",
     "topics": []
   },
+  "97894cb7-183e-41ec-bc27-ebddb8c7282c": {
+    "authors": [
+      "Paul Barbaste",
+      "Tristan Darrigol",
+      "Germain Vu",
+      "Tom Wiltberger"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/97894cb7-183e-41ec-bc27-ebddb8c7282c",
+    "first_hotness": 103,
+    "first_seen_date": "2026-12-01",
+    "hotness_delta": 0,
+    "id": "97894cb7-183e-41ec-bc27-ebddb8c7282c",
+    "last_seen_date": "2026-12-01",
+    "latest_hotness": 103,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-01",
+        "hotness": 103,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 103,
+    "priority": "unscored",
+    "published": "2026-07-15",
+    "summary": "所谓“智能体”（agent），由一个模型及其配套的“运行框架”（harness）共同构成——该框架是一种运行时系统，通过闭环机制、工具集成、上下文管理、安全管控、流程编排以及可扩展接口，将大语言模型（LLM）与外部世界紧密耦合起来。“运行框架工程学”（harness engineering）作为一门独立学科，于2026年初正式确立，其核心任务即为该运行时系统的设计与持续演进。本文为这门尚处萌芽阶段的学科，迄今提供了最为全面、扎实的实证基础：一方面，对十一个已投入实际生产的代码生成类运行框架（Claude Code、Codex CLI、Gemini CLI、Mistral Vibe、OpenHands、Aider、Mini-SWE-Agent、Hermes、Pi、OpenCode、OpenClaw）进行了源代码级解剖分析；另一方面，将首个元级运行框架（meta-harness）Omnigent 作为对比参照点单独剖析。我们首先明确定义了“运行框架”的内涵，继而系统梳理其七大典型子系统，并分别标定每个子系统在实践中所呈现的最小可行实现与最大完备实现；随后，依此七维架构，对全部十一个运行框架逐一展开深度拆解。此次审计共提炼出13项贯穿多系统的共性发现，并归纳整理出29种高频复现的设计模式。值得注意的是，在三次扩大语料库规模后，仍有两项显著缺失始终存在：在总计约四百万行 Python、TypeScript 和 Rust 代码中，没有任何一个智能体运行时系统引入通用型智能体开发框架（general-purpose agentic framework），也无一采用基于向量嵌入（vector embeddings）的代码检索技术；整个领域目前仍普遍依赖手工编写的异步事件循环（hand-rolled async loops）和确定性检索（deterministic retrieval）。在技能协议层面，“SKILL.md”格式的技能定义在采用率上略高于 MCP（9/11 对比 8/11）；而 ACP（Agent Control Protocol）则已集成于六个系统之中，并由此催生出一种新角色——“运行框架托管”（harness hosting）。由于最初纳入研究的八个系统均系原版本重新固定（re-pinned），而非被新版替代，本研究亦天然包含一组受控的纵向对照样本：即同一套运行框架在相隔一个季度后的源码差异比对。该比对清晰揭示出：系统演化正从早期的功能收敛逐步转向趋同模仿；其行为策略（behavioral policy）亦正由原本依赖提示词文本（prompt prose）进行隐式表达，日益转向显式配置（configuration）驱动。上述所有线索最终汇聚于本文的核心论点：至2026年上半年，面向编程任务的运行框架已顺利完成一次关键范式跃迁——从单纯的辅助性“工具”，正式升格为支撑生态构建的“平台”。文章最后提出18条具体设计建议，并附上一份仅90行代码的“最小可行运行框架”（minimum-viable-harness）脚手架，供实践者快速上手与二次开发。",
+    "title": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "9bdbe1c3-e123-42f7-8659-f2c7df499543": {
     "authors": [
       "Surapon Nonesung",
@@ -2960,6 +3191,50 @@
     "summary": "这篇文章展示了基于Transformer的语言模型可以学习动态地将FLOPs（浮点运算数）分配给序列中的特定位置，以优化模型深度中不同层次的序列分配。通过限制每个层次中可以参与自注意力和MLP计算的令牌数量（$k$），我们的方法强制执行了总的计算预算。网络使用一种名为top-$k$路由机制来确定要处理的令牌。由于$k$是预先定义的，因此这个简单的过程使用已知张量大小的静态计算图，与其他条件计算技术不同。尽管如此，由于$k$令牌的身份是不确定的，因此该方法可以在时间和模型深度维度上非均匀地扩展FLOPs。因此，计算支出在总体上是完全可预测的，但在令牌级别上是动态和上下文敏感的。这种训练方式不仅使模型学会了动态地分配计算，而且效率很高。这些模型与基准性能相匹配，具有相同的FLOPs和训练时间，但每个前向传递需要的FLOPs却只有一小部分，并且在训练后的采样过程中可以快50\\%以上。",
     "title": "Mixture-of-Depths: Dynamically allocating compute in transformer-based language models",
     "topics": []
+  },
+  "a15816cd-a7c6-41e6-aa7b-33149ef7e570": {
+    "authors": [
+      "Dezhi Luo",
+      "Fengyuan Yu",
+      "Haotian Zhang",
+      "Zehong Zhao",
+      "Ran Ji",
+      "Siyuan An",
+      "Huayi Qin",
+      "Qingying Gao",
+      "Zhongang Cai",
+      "Lei Yang"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/a15816cd-a7c6-41e6-aa7b-33149ef7e570",
+    "first_hotness": 84,
+    "first_seen_date": "2026-12-01",
+    "hotness_delta": 0,
+    "id": "a15816cd-a7c6-41e6-aa7b-33149ef7e570",
+    "last_seen_date": "2026-12-01",
+    "latest_hotness": 84,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-01",
+        "hotness": 84,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 84,
+    "priority": "unscored",
+    "published": "2026-11-25",
+    "summary": "视频生成模型正日益被用作视觉推理能力的评估对象：给定首帧图像与一段自然语言提示，模型能否生成一段准确执行指定任务的视频？该范式被认为具有优势，因其推理过程天然内嵌于视觉媒介之中——推理直接在视频帧中展开，而非借助语言或代码进行中介表达。然而，这种“原生”路径是否确为实现视觉推理更可靠的途径，尚未经受与符号化方法在同等条件下的严格对比检验。因此，我们采用完全一致的任务设定、输入形式、输出规范及评估标准，在两种媒介上同步开展测试：编程智能体不通过像素去噪生成视频，而是编写一段可渲染出答案视频的程序，再由未经修改的基于规则的评估器对该视频进行打分。在VBVR-Pro-Bench基准测试集（Xu等，2026）上——该数据集包含500个实例，覆盖五大认知类别，且每个实例均具备明确的符号化真值标注——编程智能体与视频生成模型接收完全相同的首帧图像和自然语言提示，且不接触任何真值标签、元数据或预训练生成模型，每项任务仅允许一次生成尝试。三款闭源模型驱动的编程智能体（分别基于Codex + gpt-6-astra、Claude Code + Fable 5.1，以及Gemini CLI + Gemini 3.1 Pro）得分分别为0.923、0.894和0.893，均比性能最强的视频生成模型高出0.22以上；而在23个可实际运行的开源权重模型中，表现最佳的GLM-5得分为0.572，亦超越除经强化学习训练外的所有视频生成模型。综上，我们的实证结果表明：对于那些仅凭首帧图像与自然语言提示即可计算得出解的视觉任务而言，当前程序合成技术作为视觉推理路径，其可靠性显著高于视频生成。此外，我们进一步区分两类程序：一类是“表征性程序”（depictive programs），即通过解析图像内容自主提炼出可迁移的处理范式；另一类是“命题性程序”（propositional programs），即仅依赖硬编码数值进行运算。这一区分揭示了视觉推理在智能体所编程序中具体如何展开，并由此对视觉推理本身的一般性本质提供了重要启示。",
+    "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+    "topics": [
+      "llm_progress"
+    ]
   },
   "a15ede64-4b28-4d70-86e6-18660665c1a6": {
     "authors": [
@@ -3868,6 +4143,43 @@
       "llm_progress"
     ]
   },
+  "c83a4d6d-f4a2-40e4-aa1a-da1a74af1847": {
+    "authors": [
+      "Lukasz Olejnik",
+      "Bartosz Naskrecki"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/c83a4d6d-f4a2-40e4-aa1a-da1a74af1847",
+    "first_hotness": 186,
+    "first_seen_date": "2026-12-01",
+    "hotness_delta": 0,
+    "id": "c83a4d6d-f4a2-40e4-aa1a-da1a74af1847",
+    "last_seen_date": "2026-12-01",
+    "latest_hotness": 186,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent",
+        "rag"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-01",
+        "hotness": 186,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 186,
+    "priority": "unscored",
+    "published": "2026-08-22",
+    "summary": "我们提出了一种自主密码分析工作流，其中智能体（agents）自动生成、测试并优化假设，再交由人工审阅。该自主阶段所返回的候选攻击方案均具备可复现性，并附带精确的证据（witness）、判别性控制条件（discriminating control）、完整代码、以及详尽的运行记录。研究人员随后据此判断：相关证据是否确凿地揭示了一种实际可利用的密码破绽（break）、设计缺陷（defect），抑或仅表明某类安全覆盖存在缺口（coverage gap）。两类失败模式反复出现。第一类是：公开的代数映射（algebraic map）或输入表示方式（input representation）无意中抹除或暴露了密码构造本应隐藏的某种数学关系。典型示例包括：乘以零操作、多项式乘积的边界系数、商运算（quotients）、特征标（characters）、Schur 平方（Schur squares），以及未设置明确边界的变长字节编码（variable-length byte encodings）。第二类是：仿真器（simulator）、错误分布模型（error law）或参数认证机制所采用的概率分布，与方案声称所依赖的分布不一致。若干被分析目标同时在这两类问题上失效。每一项结果均配有精确的证据（exact witness）和具有判别力的控制条件（discriminating control）；文中所声明的每一条安全边界（boundary）均附有严格证明。另有三个目标虽未发现有效攻击，但其实际所能提供的安全性保障却比泛泛解读所得出的结论更为有限（即保障范围更窄）。八种已发表的密码构造在其所声明的安全参数或安全主张下即告失效： - 一种环上学习剩余问题（Ring-LWR）承诺方案，在概率为 1 的情况下可对任意消息成功打开； - 某一密文会泄露中间积加密（middle-product encryption）中两行密钥信息； - 一种基于格的电子投票协议丧失收据自由性（receipt-freeness）； - 针对可更新加密（updatable encryption）的一种置换恢复攻击，可通过线性代数方法进一步扩展至恢复旧版解密密钥； - 一种显式正规基（explicit normal basis）将一个次数为 63 的实例分解为七个次数均为 9 的子实例； - 一种脱离格密码框架的签名哈希函数，可将两个长度相等、仅含可打印字符的消息映射至同一摘要值； - 某种可重随机化（rerandomisable）方案的验证比特（accept bit）实质上构成了其解密噪声的一个阈值预言机（threshold oracle）； 此外，另有一项关于群环（group-ring）的判定性声明，以及一项多变量 MinRank 问题的强化方案，二者并非在整体构造层面完全崩溃，而是在底层安全假设本身，或在安全分析的归因与计数（assumption or accounting level）环节即已失效。值得注意的是，所有这些失效均恰好发生于其所依赖的安全假设之“上一层”——即假设成立的前提下，其上层推导或实现环节却未能维持应有的安全性。",
+    "title": "AI Grinding for Fun and Cryptanalysis",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "c87595b1-a524-412d-8478-b8627ab21ce8": {
     "authors": [
       "Jarvist Moore Frost"
@@ -4404,6 +4716,40 @@
       "llm_progress"
     ]
   },
+  "dfa65970-1d74-4b4c-a946-133be7591384": {
+    "authors": [
+      "Lianghui Zhu",
+      "Shijie Wang",
+      "Xinggang Wang",
+      "Jinze Bai",
+      "Bo Wang",
+      "Xiang Bai"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/dfa65970-1d74-4b4c-a946-133be7591384",
+    "first_hotness": 142,
+    "first_seen_date": "2026-12-01",
+    "hotness_delta": 0,
+    "id": "dfa65970-1d74-4b4c-a946-133be7591384",
+    "last_seen_date": "2026-12-01",
+    "latest_hotness": 142,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-01",
+        "hotness": 142,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 142,
+    "priority": "unscored",
+    "published": "2026-11-25",
+    "summary": "循环式Transformer（Looped Transformers）通过在多次循环中复用共享层来提升模型表达能力，但代价是牺牲了计算效率。要拓展其表达能力与效率的前沿边界，必须重新思考连接相邻循环的核心机制：在循环过程中，究竟应当传递哪些信息？为此，我们提出了“循环混合式Transformer”（Mixture-of-Loops Transformer, MoLT），其核心创新在于“循环混合注意力机制”（Mixture-of-Loops Attention, MoLA）——该机制将键（Key）和值（Value）张量（KV）作为跨深度与跨循环的可选择性复用记忆。在“循环残差”（loop residual）配置下，MoLT-R 保留原始残差流，并在各次循环间读取局部KV以增强表达能力；而在“循环KV”（loop KV）配置下，MoLT-KV 则从词嵌入（embeddings）重新初始化每轮循环，并在当前循环中读取局部KV的同时，在序列靠前位置引入上一轮循环的记忆KV，从而兼顾效率。MoLT-KV 消除了同一位置在不同循环间的依赖关系；结合“循环强制”（loop forcing）策略实现并行化训练，更进一步支持在推理阶段突破训练时设定的循环次数上限，实现单次前向遍历的“循环混合解码”（Mixture-of-Loops, MoL decoding）。为在效率与生成质量之间取得更好平衡，我们进一步提出“U形MoLT”（U-shaped MoLT, U-MoLT）：该架构将记忆构建过程与预测输出过程解耦分离，并跳过未被使用的解码器遍历步骤，且完全不改变最终预测结果。在4000亿token规模的预训练实验中，U-MoLT 在7亿/15亿参数的稠密模型及30亿参数的稀疏专家混合（MoE）模型上全面超越OLMo3：在7亿参数模型上，验证集交叉熵（CE）的token效率提升达1.7倍；在30亿参数MoE模型上，10个领域的平均困惑度（perplexity）降低0.75，10项下游任务的平均准确率提升2.1个百分点。在对Qwen3.5-0.8B-Base模型开展的1000亿token续训实验中，采用U-MoLT改进后的版本在全部11个领域上的交叉熵均低于匹配基线模型，平均token效率提升1.4倍。在推理阶段，配备MoL-Hybrid-2解码策略的U-MoLT，在S尺寸（约1.13亿参数）模型上达到996.6毫秒的端到端延迟，与非循环式OLMo3的1000.6毫秒基本持平。代码已开源：https://github.com/hustvl/MoLT",
+    "title": "Mixture-of-Loops Transformer",
+    "topics": []
+  },
   "e1290a30-2c68-4469-9be1-4b5f9b5b66dc": {
     "authors": [
       "Xin Yu",
@@ -4693,6 +5039,39 @@
     "topics": [
       "llm_progress"
     ]
+  },
+  "ee7b5792-6e35-43d3-a642-3a96641bb7dd": {
+    "authors": [
+      "Paula Cordero Encinar",
+      "Taylan Cemgil",
+      "Arnaud Doucet",
+      "Virginia Aglietti",
+      "Silvia Chiappa"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/ee7b5792-6e35-43d3-a642-3a96641bb7dd",
+    "first_hotness": 99,
+    "first_seen_date": "2026-12-01",
+    "hotness_delta": 0,
+    "id": "ee7b5792-6e35-43d3-a642-3a96641bb7dd",
+    "last_seen_date": "2026-12-01",
+    "latest_hotness": 99,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-01",
+        "hotness": 99,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 99,
+    "priority": "unscored",
+    "published": "2026-07-29",
+    "summary": "在各类基准测试中评估大型生成式模型耗时且计算成本高昂，这促使研究者寻求一种方法：仅需在部分测试项（即“核心集”，coreset）上评估模型，即可准确估计其在完整基准测试中的整体性能。当前主流方法大多要求使用者预先指定核心集的规模；然而，当评估结果的可靠性优先于效率时，理想的评估方法还应能自动确定一个与该优先级相匹配的核心集规模。为此，我们提出了贝叶斯自适应核心集选取框架（BayesAME），这是一种专为自动确定核心集规模而设计的序贯贝叶斯方法。BayesAME 将模型性能建模为随机变量：针对每一组具有相同历史模型表现的测试项，定义一个潜在能力（latent ability），并通过联合先验分布编码如下信念——目标模型的行为与这些历史模型高度相似。基于观测数据更新后所得的能力后验分布，被用于构建性能估计量、量化性能不确定性，并依据信息增益准则（information-gain criterion）动态选择待加入核心集的新测试项。核心集将被迭代扩充，直至性能估计值的波动幅度与性能不确定性均低于各自预设的用户阈值为止。为进一步压缩核心集规模，我们还提出了一种多目标扩展版本，通过建模多个目标模型之间性能表现的相关性，实现更高效的样本利用。我们在多种异构基准测试上开展了大量实验，结果表明：BayesAME 在各项指标上均持续优于现有方法的各类序贯化改进版本。尤为关键的是，我们通过全面深入的分析回应了近期文献中对核心集方法的质疑，确凿证实了非随机的核心集选取策略相较纯随机采样具有显著优势。最后，我们强调：相较于传统二元评分（如正确/错误），采用连续型响应的对数似然值（continuous response log-likelihoods）作为建模基础，可大幅提升性能估计的精度。",
+    "title": "BayesAME: Bayesian Active Model Evaluation",
+    "topics": []
   },
   "f1326e5e-adfa-495e-8073-1710bca063b2": {
     "authors": [

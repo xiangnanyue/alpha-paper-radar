@@ -95865,5 +95865,577 @@
       "llm_progress"
     ],
     "updated": "2026-11-27T18:59:57Z"
+  },
+  "2611.39911": {
+    "authors": [
+      "Joshua Muthu"
+    ],
+    "canonical_id": "2611.39911",
+    "categories": [
+      "q-fin.PM",
+      "cs.LG",
+      "q-fin.ST",
+      "stat.ML"
+    ],
+    "content_hash": "3882e1ae822d35d6cb8b05147aa8fc6c7af9782c886458a4d25191618c7f3bea",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "q-fin.PM",
+    "priority": "unscored",
+    "published": "2026-11-29T17:34:25Z",
+    "report_count": 1,
+    "title": "Portfolio Optimisation with Causal Networks",
+    "topics": [
+      "quant_finance"
+    ],
+    "updated": "2026-11-29T17:34:25Z"
+  },
+  "2611.41189": {
+    "authors": [
+      "Antoine Allain",
+      "Florian Kogelbauer"
+    ],
+    "canonical_id": "2611.41189",
+    "categories": [
+      "q-fin.PM"
+    ],
+    "content_hash": "e535897ba96ac0ee946202f291ca928e87fb47f978fa3c4d823d9864433b3608",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "q-fin.PM",
+    "priority": "unscored",
+    "published": "2026-11-30T13:42:57Z",
+    "report_count": 1,
+    "title": "Anchored Identification of Market Regimes for Dynamic Asset Allocation",
+    "topics": [
+      "quant_finance"
+    ],
+    "updated": "2026-11-30T13:42:57Z"
+  },
+  "2611.41794": {
+    "authors": [
+      "Tzu-Yuan Huang",
+      "Yi Yue",
+      "Dai-Jie Wu",
+      "Stefan Sosnowski",
+      "Shih-Hsin Wang",
+      "Kenneth Marino",
+      "Armin Lederer",
+      "Sandra Hirche"
+    ],
+    "canonical_id": "2611.41794",
+    "categories": [
+      "cs.RO",
+      "cs.LG",
+      "eess.SY"
+    ],
+    "content_hash": "826d5f4a42b88eea5bc6cee95512460fc90cb74596c3fdc6437995281598f334",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-11-30T18:19:41Z",
+    "report_count": 1,
+    "title": "ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:19:41Z"
+  },
+  "2611.41804": {
+    "authors": [
+      "Caio Theodoro",
+      "Matheus Theodoro"
+    ],
+    "canonical_id": "2611.41804",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "dc47824ade485fb105a8be55f742a7186ebcef4090054dd84fc4ff153ae9b546",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-30T18:22:51Z",
+    "report_count": 1,
+    "title": "Priced, not passed: what accounting agents actually lose in a SPED-native audit environment",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:22:51Z"
+  },
+  "2611.41807": {
+    "authors": [
+      "Dimitrios Andreakis",
+      "Robert E. Blackwell",
+      "Anthony G. Cohn",
+      "Manolis Koubarakis"
+    ],
+    "canonical_id": "2611.41807",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "933dd85fb7256330fe5ee0ade306fe7abb24a7ff98134bdb8afa629c2bd1c05f",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-11-30T18:24:02Z",
+    "report_count": 1,
+    "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:24:02Z"
+  },
+  "2611.41809": {
+    "authors": [
+      "Lee Marom",
+      "Markus J. Buehler"
+    ],
+    "canonical_id": "2611.41809",
+    "categories": [
+      "cs.AI",
+      "cond-mat.mtrl-sci",
+      "cs.LO"
+    ],
+    "content_hash": "16db8dfd1c4c01c94678b24d5129d04503b803be0d3e639bbe173bb54c689b8f",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-30T18:24:26Z",
+    "report_count": 1,
+    "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:24:26Z"
+  },
+  "2611.41820": {
+    "authors": [
+      "Ke Zhang",
+      "Pengzhen Lin",
+      "Zhouxing Shi",
+      "Maziar Raissi"
+    ],
+    "canonical_id": "2611.41820",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "a61ef95a4fecfaf8fe07267441892a4c0f3df7473ad21b8c031433389d5a0c6b",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-30T18:27:01Z",
+    "report_count": 1,
+    "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:27:01Z"
+  },
+  "2611.41822": {
+    "authors": [
+      "Shuitsu Koyama",
+      "Hiroki Nishimaki",
+      "Koki Seno",
+      "Yusuke Takagi",
+      "Hina Kogure",
+      "Yuiga Wada",
+      "Shunya Nagashima"
+    ],
+    "canonical_id": "2611.41822",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "ff5550980a4ba579c62e3c6a5d6825a86456900b12b925afd851fc322ffa7229",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-11-30T18:28:05Z",
+    "report_count": 1,
+    "title": "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:28:05Z"
+  },
+  "2611.41827": {
+    "authors": [
+      "Yifei Dong",
+      "Fengyi Wu",
+      "Yetong Sha",
+      "Lingdong Kong",
+      "Wei Chow",
+      "Qi Dai",
+      "Jiachen Li",
+      "Karen Leung",
+      "Zhi-Qi Cheng"
+    ],
+    "canonical_id": "2611.41827",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "content_hash": "b7fcd79b388081f3668d16b3b73f1c831f06ec786e8e44895da2583004e43103",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-30T18:30:56Z",
+    "report_count": 1,
+    "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:30:56Z"
+  },
+  "2611.41836": {
+    "authors": [
+      "Stavros Anangou",
+      "Christoph Salge"
+    ],
+    "canonical_id": "2611.41836",
+    "categories": [
+      "cs.AI",
+      "cs.CY",
+      "cs.MA"
+    ],
+    "content_hash": "501324f9c0208a28b27b8615d9d810ae507a335299f155030bd66015fa85df34",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-30T18:34:57Z",
+    "report_count": 1,
+    "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:34:57Z"
+  },
+  "2611.41840": {
+    "authors": [
+      "Faisal Ahmed"
+    ],
+    "canonical_id": "2611.41840",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "content_hash": "b82a0d048c72617627c0a2b3a6a0fd223d05fc06cf263595198e9fd6176e0994",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-11-30T18:36:36Z",
+    "report_count": 1,
+    "title": "ABD-TDA:Attention-Based Deep and Topological Feature Fusion for Histopathological Cancer Classification",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-11-30T18:36:36Z"
+  },
+  "2611.41869": {
+    "authors": [
+      "Lyuxin David Zhang",
+      "Dan Roth",
+      "Tomer Wolfson"
+    ],
+    "canonical_id": "2611.41869",
+    "categories": [
+      "cs.AI",
+      "cs.IR"
+    ],
+    "content_hash": "f9305434a67876c19c75fe3200a33dfb7d3955daeed9d745a198d074c61a8943",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-30T18:48:23Z",
+    "report_count": 1,
+    "title": "MExAS: Measuring Exhaustive Agentic Search",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:48:23Z"
+  },
+  "2611.41870": {
+    "authors": [
+      "Engin Deniz Alpman",
+      "Hüseyin Oktay Altun"
+    ],
+    "canonical_id": "2611.41870",
+    "categories": [
+      "cs.LG",
+      "cs.CL",
+      "cs.CR"
+    ],
+    "content_hash": "a2a6d27131d72c4820008f523f072ee44339c6e00ed10d1cd98ae6ad1d34f2b3",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-11-30T18:48:34Z",
+    "report_count": 1,
+    "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:48:34Z"
+  },
+  "2611.41871": {
+    "authors": [
+      "Tobias Möltner",
+      "Peter Manzl",
+      "Sebastian Weyrer",
+      "Michael Pieber"
+    ],
+    "canonical_id": "2611.41871",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "b07b27d738fc5318d65aac99e5379d74b4073e3a26c3da6b005066e1987fc745",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-30T18:48:37Z",
+    "report_count": 1,
+    "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:48:37Z"
+  },
+  "2611.41874": {
+    "authors": [
+      "Ben Krause"
+    ],
+    "canonical_id": "2611.41874",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "content_hash": "d40478cf56c693ac75579ef665d049a75fcd92244e85a59add9c1674306ab5ee",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-11-30T18:49:24Z",
+    "report_count": 1,
+    "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:49:24Z"
+  },
+  "2611.41883": {
+    "authors": [
+      "Donghua Zhang"
+    ],
+    "canonical_id": "2611.41883",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "56db37f8a9745ff1e90b2d6e750fe6cf0a6c1282b22d6b7816737dfdf2ee733f",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-11-30T18:52:13Z",
+    "report_count": 1,
+    "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:52:13Z"
+  },
+  "2611.41884": {
+    "authors": [
+      "Nasma Chaoui",
+      "Richard Khoury"
+    ],
+    "canonical_id": "2611.41884",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "93a5bfbfd168fcfeaf8bff6be6c5f30c9998677651da34c8cb49adaf1d1c544c",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-11-30T18:52:48Z",
+    "report_count": 1,
+    "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:52:48Z"
+  },
+  "2611.41888": {
+    "authors": [
+      "Dengzhe Hou",
+      "Fangzhou Lin",
+      "Xueying Zhan",
+      "Kazunori D Yamada"
+    ],
+    "canonical_id": "2611.41888",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "f6ccaa00af71658d468bc7a52fab7c41596868b7977198086aa65b0c1b0a5253",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-11-30T18:54:08Z",
+    "report_count": 1,
+    "title": "The Emergence of Action Spaces in Reinforcement Learning",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:54:08Z"
+  },
+  "2611.41893": {
+    "authors": [
+      "Guy Levy",
+      "Dana Cohen-Bar",
+      "Dor Verbin",
+      "Or Patashnik",
+      "Daniel Cohen-Or"
+    ],
+    "canonical_id": "2611.41893",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "content_hash": "31c79060bc01a3589603fddd7504e6253c3e5aa797197a5951e1c80cdacaaf87",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-11-30T18:55:21Z",
+    "report_count": 1,
+    "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-11-30T18:55:21Z"
+  },
+  "2611.41901": {
+    "authors": [
+      "Zisu Huang",
+      "Zicong Zhang",
+      "Jingwen Xu",
+      "Rui Wang",
+      "Yifan Yang",
+      "Muzhao Tian",
+      "Xuemei Gao",
+      "Qi Dai",
+      "Bei Liu",
+      "Kai Qiu",
+      "Dongdong Chen",
+      "Xiaoqing Zheng",
+      "Chong Luo"
+    ],
+    "canonical_id": "2611.41901",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "5a8520625abdab0474ae6ef6673e4fd9a3069874f9b9d1896cfdb467a96d5231",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-30T18:59:23Z",
+    "report_count": 1,
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:59:23Z"
+  },
+  "2611.41910": {
+    "authors": [
+      "Chenchen Jing",
+      "Hongli Guo",
+      "Huarong Jia",
+      "Tianwei Bai",
+      "Che Sun",
+      "Yang Liu",
+      "Chunhua Shen"
+    ],
+    "canonical_id": "2611.41910",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "7df44040c35838e271f8f97e6176e721ea71fe8563a6720d9f352a30cc68ea1c",
+    "first_seen_date": "2026-12-01",
+    "last_reported_date": "2026-12-01",
+    "last_seen_date": "2026-12-01",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-11-30T18:59:51Z",
+    "report_count": 1,
+    "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-11-30T18:59:51Z"
   }
 }
