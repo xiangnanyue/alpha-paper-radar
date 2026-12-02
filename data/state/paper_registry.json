@@ -95904,7 +95904,7 @@
     "content_hash": "e535897ba96ac0ee946202f291ca928e87fb47f978fa3c4d823d9864433b3608",
     "first_seen_date": "2026-12-01",
     "last_reported_date": "2026-12-01",
-    "last_seen_date": "2026-12-01",
+    "last_seen_date": "2026-12-02",
     "latest_version": 1,
     "primary_category": "q-fin.PM",
     "priority": "unscored",
@@ -96437,5 +96437,777 @@
       "llm_progress"
     ],
     "updated": "2026-11-30T18:59:51Z"
+  },
+  "2612.01061": {
+    "authors": [
+      "Xiaoyu Li",
+      "Zhizhou Sha",
+      "Shuozhe Li"
+    ],
+    "canonical_id": "2612.01061",
+    "categories": [
+      "math.ST",
+      "q-fin.PM",
+      "q-fin.RM",
+      "q-fin.ST"
+    ],
+    "content_hash": "45bde56de2475aad93f2f8716eab9f6f2907a5b20f7cab704329dab8ee1ae61c",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "math.ST",
+    "priority": "unscored",
+    "published": "2026-12-01T06:09:49Z",
+    "report_count": 1,
+    "title": "Uniform Estimation of Portfolio Fourth Moments in a Basis of Sign Symmetry",
+    "topics": [
+      "quant_finance"
+    ],
+    "updated": "2026-12-01T06:09:49Z"
+  },
+  "2612.02021": {
+    "authors": [
+      "Christian Abou Hamad",
+      "Dorian Delacour",
+      "Theodore Gourgues-Nassans",
+      "Carl Handouka",
+      "Lucien Pena",
+      "Christian Bongiorno"
+    ],
+    "canonical_id": "2612.02021",
+    "categories": [
+      "q-fin.PM",
+      "cs.LG",
+      "q-fin.ST"
+    ],
+    "content_hash": "ecec1a5d5b5b4fa44257d2851e74aada16cd4ca46f728c945f9c0e5a1a75a07b",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "q-fin.PM",
+    "priority": "unscored",
+    "published": "2026-12-01T15:23:33Z",
+    "report_count": 1,
+    "title": "Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?",
+    "topics": [
+      "quant_finance"
+    ],
+    "updated": "2026-12-01T15:23:33Z"
+  },
+  "2612.02346": {
+    "authors": [
+      "Chengyi Zhang",
+      "Xuanxi Zhang",
+      "Weizhou Wang"
+    ],
+    "canonical_id": "2612.02346",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "7e949685e25cfb08e66859c9fef3cc9f1369b0910e76f5f0b2d602dd18ae0bcb",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-01T18:07:37Z",
+    "report_count": 1,
+    "title": "Learned Handed Frames for Chirality-Aware Equivariant Molecular Diffusion",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-01T18:07:37Z"
+  },
+  "2612.02350": {
+    "authors": [
+      "Bum Jun Kim",
+      "Taiki Miyanishi",
+      "Yusuke Iwasawa"
+    ],
+    "canonical_id": "2612.02350",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "content_hash": "4b86e56fd3f4f175dde8e420dacabb41b85399cf0f66b93d75770354647ede39",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-01T18:10:46Z",
+    "report_count": 1,
+    "title": "Image Robustness Does Not Imply Video Robustness: The Limits of Single-Frame Evaluation",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-01T18:10:46Z"
+  },
+  "2612.02353": {
+    "authors": [
+      "Weichen Winston Yin",
+      "Jacob M. Taylor",
+      "Dirk R. Englund",
+      "Frank H. L. Koppens"
+    ],
+    "canonical_id": "2612.02353",
+    "categories": [
+      "quant-ph",
+      "cs.AI",
+      "cs.LO"
+    ],
+    "content_hash": "a9cafd189e30acb35b7668a75f5f90ab30e053e91255fffdf1e6b7efd49a17a6",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "quant-ph",
+    "priority": "unscored",
+    "published": "2026-12-01T18:11:44Z",
+    "report_count": 1,
+    "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:11:44Z"
+  },
+  "2612.02354": {
+    "authors": [
+      "Akshat Choube",
+      "Mohsen Sharifi Renani",
+      "Meysam Ghaffari",
+      "Junda Wang",
+      "Varun Mishra",
+      "Carlos Morato"
+    ],
+    "canonical_id": "2612.02354",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "6921138629864629955f5b0706c62988b9c3cbd5aea9da27a3636e754a0ed52a",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-01T18:12:05Z",
+    "report_count": 1,
+    "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:12:05Z"
+  },
+  "2612.02356": {
+    "authors": [
+      "Jiashi Lin",
+      "Jianghan Shen",
+      "Chenyu Wang",
+      "Jie Huang",
+      "Yiling Zhou",
+      "Junzhi Ning",
+      "Lu Lu",
+      "Mouxiao Bian",
+      "Yun Zhong",
+      "Shaocong Wei",
+      "Min Cen",
+      "Jiawei Chen",
+      "Ye Du",
+      "Sida Song",
+      "Huihui Xu",
+      "Tianbin Li",
+      "Diping Song",
+      "Jin Ye",
+      "Weiqian Zhao",
+      "Wei Li",
+      "Cheng Tang",
+      "Qiujuan Yan",
+      "Jinru Ding",
+      "Kangkun Mao",
+      "Zheng Yuan",
+      "Rongzhao Zhang",
+      "Fang Yan",
+      "Minghui Zhang",
+      "Ming Hu",
+      "Junjun He",
+      "Na Zou",
+      "Jie Xu",
+      "Yirong Chen",
+      "Ziyan Huang"
+    ],
+    "canonical_id": "2612.02356",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "ea86a1115336ce322d6822f75bde77ede008e002b5928346dc86d225beafda22",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-01T18:12:53Z",
+    "report_count": 1,
+    "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:12:53Z"
+  },
+  "2612.02370": {
+    "authors": [
+      "Chenghao Yue",
+      "Yu Luo",
+      "Yuanlong Zhang"
+    ],
+    "canonical_id": "2612.02370",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "a8592f1dff9f93f37e5f8e15e9644fffbdeb9e618d05d0d59d0c1db9fa4afbaa",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-01T18:24:22Z",
+    "report_count": 1,
+    "title": "Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:24:22Z"
+  },
+  "2612.02373": {
+    "authors": [
+      "Yuhang He",
+      "Chenyu Wu",
+      "Boyu Pan",
+      "Xiao Zhang",
+      "Dingzhou Cai",
+      "Fang Fang",
+      "Si Wu"
+    ],
+    "canonical_id": "2612.02373",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "e24b444c6c3374c1a9d64f3bb27a80345e00925478b90ba98dff6b5aef20eac4",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-01T18:26:41Z",
+    "report_count": 1,
+    "title": "Cognitive Map as Reference Path Measure: The Hippocampus as a Schrödinger Bridge Sampler",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:26:41Z"
+  },
+  "2612.02376": {
+    "authors": [
+      "Tarık Ege Bilsel",
+      "Ekin Şahin",
+      "Ender Enes Tan",
+      "Ece Elcin Oztekin",
+      "Paul Pu Liang",
+      "Sinan Kalkan",
+      "Jiaee Cheong"
+    ],
+    "canonical_id": "2612.02376",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "d90b4db8d6f7e3ca07406a9425a3f804ab60d36ddc7444e8a265a3789fa2ba48",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-01T18:28:10Z",
+    "report_count": 1,
+    "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:28:10Z"
+  },
+  "2612.02380": {
+    "authors": [
+      "Liang Yue",
+      "Eric A. Vance"
+    ],
+    "canonical_id": "2612.02380",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "645eb2f84351b45ff1b6e62dc57cd22bd0714c2ef88c753e2779d3f0b4cbb933",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-01T18:31:19Z",
+    "report_count": 1,
+    "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-01T18:31:19Z"
+  },
+  "2612.02381": {
+    "authors": [
+      "Lukas Mulzer",
+      "Tomás Arias-Vergara",
+      "Andreas Maier",
+      "Christian Bergler",
+      "Paula Andrea Pérez-Toro"
+    ],
+    "canonical_id": "2612.02381",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "0e962e2a70cb1ece41bdfdd13fce000b64580a4da2a2a97ddf695ec10dc85073",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-01T18:32:11Z",
+    "report_count": 1,
+    "title": "Explainable Modeling of Picture Description Behavior with Vision-Language Alignment for Alzheimer's Detection",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:32:11Z"
+  },
+  "2612.02385": {
+    "authors": [
+      "Weiwei Gu",
+      "Prabin Kumar Rath",
+      "Prabhath Adireddi",
+      "Kartikay Milind Pangaonkar",
+      "Anmol Gupta",
+      "Anant Sah",
+      "Anudeep Sai Gottapu",
+      "Nakul Gopalan"
+    ],
+    "canonical_id": "2612.02385",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "content_hash": "ce77f60f316a3af1787293d859d3ebbd2b8012132282e9782f61e480e1e1c688",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-01T18:35:23Z",
+    "report_count": 1,
+    "title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:35:23Z"
+  },
+  "2612.02402": {
+    "authors": [
+      "Felix Baastad Berg",
+      "Ulrik Unneberg"
+    ],
+    "canonical_id": "2612.02402",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "content_hash": "485ce2d4ec5af50f9865a65e43c0a4b5859a61241cbd85aea0616a3bfd6aba04",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-01T18:45:43Z",
+    "report_count": 1,
+    "title": "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-01T18:45:43Z"
+  },
+  "2612.02409": {
+    "authors": [
+      "Maciej Besta",
+      "Robert Gerstenberger",
+      "Iris Zoder",
+      "Konrad Patyński",
+      "Tommaso Kilian Sciolla",
+      "Felix Zimmer",
+      "Hubert Niewiadomski",
+      "Torsten Hoefler"
+    ],
+    "canonical_id": "2612.02409",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.CY",
+      "cs.LG"
+    ],
+    "content_hash": "e7258fe537845cb78190670d0777136e22d390c4b8429ecba1584d469f181e67",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-01T18:47:45Z",
+    "report_count": 1,
+    "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:47:45Z"
+  },
+  "2612.02419": {
+    "authors": [
+      "Tinghan Ye",
+      "Pascal Van Hentenryck"
+    ],
+    "canonical_id": "2612.02419",
+    "categories": [
+      "cs.LG",
+      "cs.CL",
+      "math.OC"
+    ],
+    "content_hash": "6af511a0c0de08a0df8076880e0db603b8e06789432e78f8f2e1615fe8b19183",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-01T18:53:13Z",
+    "report_count": 1,
+    "title": "TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-01T18:53:13Z"
+  },
+  "2612.02421": {
+    "authors": [
+      "Xiaobo Chen",
+      "Yan Mo",
+      "Sihong He"
+    ],
+    "canonical_id": "2612.02421",
+    "categories": [
+      "cs.SE",
+      "cs.AI"
+    ],
+    "content_hash": "b8ff809fc259a5cddb8b734b5da0eb7c0c5e1f6c744bc779bff7f9a8eee3fc0a",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.SE",
+    "priority": "unscored",
+    "published": "2026-12-01T18:54:17Z",
+    "report_count": 1,
+    "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:54:17Z"
+  },
+  "2612.02425": {
+    "authors": [
+      "Prateek Humane",
+      "Supriyo Chakraborty",
+      "Atharv Naphade",
+      "Sabmit Sahu",
+      "Irina Rish"
+    ],
+    "canonical_id": "2612.02425",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "e1c769d8cdb04299ada62d1b9b9f3ac8fbb5339d9b615df6ce82b9ef25b8af65",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-01T18:56:32Z",
+    "report_count": 1,
+    "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:56:32Z"
+  },
+  "2612.02432": {
+    "authors": [
+      "Yanqing Liu",
+      "Letian Zhang",
+      "Huaxiu Yao",
+      "Zeyu Zheng",
+      "Yuyin Zhou",
+      "Cihang Xie"
+    ],
+    "canonical_id": "2612.02432",
+    "categories": [
+      "cs.CV",
+      "cs.CL",
+      "cs.IR"
+    ],
+    "content_hash": "41ea5221dfdd7a27caa95b42e49711108a613f91ab11a8041cf266c87953f5eb",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-01T18:58:11Z",
+    "report_count": 1,
+    "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:58:11Z"
+  },
+  "2612.02436": {
+    "authors": [
+      "Luis Leal"
+    ],
+    "canonical_id": "2612.02436",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "e76d28f4f56645d9910a3bf06009cfa73ba0a0432e3ef21c1ed5181109cd7071",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-01T18:58:48Z",
+    "report_count": 1,
+    "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:58:48Z"
+  },
+  "2612.02437": {
+    "authors": [
+      "Caroline Choi",
+      "Neil Band",
+      "Nick Rui",
+      "Sandra Yang",
+      "Zeyneb Kaya",
+      "Ludwig Schmidt",
+      "Tengyu Ma"
+    ],
+    "canonical_id": "2612.02437",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "content_hash": "3b8c72fa25fc3fac111c32a0695673e978f888237ebd25343fa1f4ee9f468f91",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-01T18:58:55Z",
+    "report_count": 1,
+    "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:58:55Z"
+  },
+  "2612.02442": {
+    "authors": [
+      "Zezi Zeng",
+      "Yuke Zhao",
+      "Muzhao Tian",
+      "Yifan Yang",
+      "Qi Dai",
+      "Bei Liu",
+      "Kai Qiu",
+      "Bohan Zhuang",
+      "Jihua Zhu",
+      "Chong Luo"
+    ],
+    "canonical_id": "2612.02442",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.SE"
+    ],
+    "content_hash": "314b4aa0dc0caf1f39743cd3d9ef9b1fdcb5636e1dd69779496f409a4e69e30e",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-01T18:59:11Z",
+    "report_count": 1,
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:59:11Z"
+  },
+  "2612.02446": {
+    "authors": [
+      "Xi Lin",
+      "Zhixu Li",
+      "Wenqian Zhang",
+      "Zhenghao Ni",
+      "Dayong Fang",
+      "Jiachen Li"
+    ],
+    "canonical_id": "2612.02446",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "7d18ba6a1c2bbda35930071a687a556af5fd69f99f283f2d8487335fcdfdf4e0",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-01T18:59:27Z",
+    "report_count": 1,
+    "title": "WASD: Writing Agents Steer Dreams",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:59:27Z"
+  },
+  "2612.02447": {
+    "authors": [
+      "Minkyeong Jeon",
+      "Seokju Cho",
+      "Eunju Yang",
+      "Donghwan Shin",
+      "Honggyu An",
+      "Seojeong Park",
+      "Wooseok Jang",
+      "Jaewoo Jung",
+      "Mungyeom Kim",
+      "Min-Hung Chen",
+      "Hyunjung Shim",
+      "Seungryong Kim"
+    ],
+    "canonical_id": "2612.02447",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "36fec2e1203be1c230da901a4b7e7ff84b46767588e1881c606c6d8c87955f74",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-01T18:59:27Z",
+    "report_count": 1,
+    "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:59:27Z"
+  },
+  "2612.02448": {
+    "authors": [
+      "Ruixiang Zhang"
+    ],
+    "canonical_id": "2612.02448",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "83da2a3500436312a694139eb57d7f7d48431b29f066f2798964dab71128cf35",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-01T18:59:31Z",
+    "report_count": 1,
+    "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-01T18:59:31Z"
+  },
+  "2612.02456": {
+    "authors": [
+      "John Lau",
+      "Ziheng Tan",
+      "Chenyu Lu",
+      "Sing Wing Shu",
+      "Ben Fei",
+      "Qiushi Sun",
+      "Hao Zhu",
+      "Qifeng Chen"
+    ],
+    "canonical_id": "2612.02456",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "3f2e28c0bb51fec7d165fea407bc97c37d0046c8dd4a5d121728cf7a59620210",
+    "first_seen_date": "2026-12-02",
+    "last_reported_date": "2026-12-02",
+    "last_seen_date": "2026-12-02",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-01T18:59:57Z",
+    "report_count": 1,
+    "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-01T18:59:57Z"
   }
 }
