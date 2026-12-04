@@ -1006,7 +1006,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "3543ea42-97ac-4396-81c1-f33b6ea30aa1",
-    "last_seen_date": "2026-12-02",
+    "last_seen_date": "2026-12-04",
     "latest_hotness": 524,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -1019,6 +1019,13 @@
         "hotness": 524,
         "sources": [
           "daily",
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "hotness": 524,
+        "sources": [
           "weekly"
         ]
       }
@@ -1875,7 +1882,7 @@
     "first_seen_date": "2026-11-29",
     "hotness_delta": 0,
     "id": "52454a59-3ad7-4e16-a9b7-a0e91c7c3ec6",
-    "last_seen_date": "2026-12-02",
+    "last_seen_date": "2026-12-04",
     "latest_hotness": 630,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -1910,6 +1917,13 @@
       },
       {
         "date": "2026-12-02",
+        "hotness": 630,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-04",
         "hotness": 630,
         "sources": [
           "weekly"
@@ -2807,7 +2821,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "84ef4e60-d4bf-41c8-a119-fa75448db5db",
-    "last_seen_date": "2026-12-02",
+    "last_seen_date": "2026-12-04",
     "latest_hotness": 524,
     "matched_keywords": {},
     "observations": [
@@ -2816,6 +2830,13 @@
         "hotness": 524,
         "sources": [
           "daily",
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "hotness": 524,
+        "sources": [
           "weekly"
         ]
       }
@@ -2843,7 +2864,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "85add2ed-66ab-4682-b3ce-db4a970f3cfe",
-    "last_seen_date": "2026-12-02",
+    "last_seen_date": "2026-12-04",
     "latest_hotness": 1313,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -2856,6 +2877,13 @@
         "hotness": 1313,
         "sources": [
           "daily",
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "hotness": 1313,
+        "sources": [
           "weekly"
         ]
       }
@@ -3540,10 +3568,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/a4a99420-2d1a-4f4b-b639-128bcef95906",
     "first_hotness": 241,
     "first_seen_date": "2026-12-02",
-    "hotness_delta": 0,
+    "hotness_delta": 1112,
     "id": "a4a99420-2d1a-4f4b-b639-128bcef95906",
-    "last_seen_date": "2026-12-02",
-    "latest_hotness": 241,
+    "last_seen_date": "2026-12-04",
+    "latest_hotness": 1353,
     "matched_keywords": {},
     "observations": [
       {
@@ -3552,10 +3580,17 @@
         "sources": [
           "daily"
         ]
+      },
+      {
+        "date": "2026-12-04",
+        "hotness": 1353,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
-    "peak_hotness": 241,
+    "peak_hotness": 1353,
     "priority": "unscored",
     "published": "2026-11-27",
     "summary": "目前，利用可验证奖励进行强化学习（RLVR）对大语言模型开展后训练已十分普遍，但其巨大的内存开销——进而导致高昂的训练成本——已成为RLVR研究的重要瓶颈，也是训练前沿模型时的一项主要支出。为此，我们推出了PocketRL：一个低成本、内存高效、专为RLVR设计的开源代码库。该代码库仅需一块RTX 5090显卡即可完成7B参数模型的训练，仅需四块RTX 5090即可训练27B参数模型，且全程无需将任何数据卸载至CPU内存。PocketRL融合了两项关键技术：第一，我们提出“激活引导梯度与优化器状态压缩”（ActGRA）方法，即针对每一层的输入激活特征，通过QR分解拟合出一个极小维度的正交基，并将该层的梯度及优化器状态全部投影至该基上；实验表明，相较于以往工作中采用的随机投影，这种基于激活特征构造的基能保留显著更多的梯度信息。第二，我们提出一种16位权重训练方案：在标准16位权重基础上，每个权重额外使用半字节（half a byte）存储其量化舍入误差，从而避免微小参数更新在低精度计算中被完全丢失；同时，推理阶段也直接复用这些16位权重，进一步节省显存。上述两项技术协同作用，使7B模型训练所需的显存总量降低84%。得益于此，我们仅需不到8小时，便可在单块RTX 5090上以4.71美元的成本训练出一个性能具备竞争力的7B模型，成本不足同类模型训练费用的9%。相比功能相近的其他代码库，PocketRL还将27B模型单步训练的成本降低了逾77%。我们已将PocketRL代码库完全开源。",
