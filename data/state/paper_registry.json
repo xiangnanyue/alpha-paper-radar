@@ -97278,7 +97278,7 @@
     "content_hash": "c0264f1fe9db3d18591786049e6f7e98015c94c872609febdcb87b58bb415f3c",
     "first_seen_date": "2026-12-04",
     "last_reported_date": "2026-12-04",
-    "last_seen_date": "2026-12-04",
+    "last_seen_date": "2026-12-05",
     "latest_version": 1,
     "primary_category": "q-fin.CP",
     "priority": "unscored",
@@ -98220,5 +98220,664 @@
       "llm_progress"
     ],
     "updated": "2026-12-02T18:59:45Z"
+  },
+  "2612.05536": {
+    "authors": [
+      "Stephanie Ettmeier",
+      "Chi Hyun Kim",
+      "Frank Schorfheide"
+    ],
+    "canonical_id": "2612.05536",
+    "categories": [
+      "econ.EM"
+    ],
+    "content_hash": "97f57602ef3081a2c9cfda2b2a25ae42dc1b5601c16f6ccb868b9f06dd8fd190",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "econ.EM",
+    "priority": "unscored",
+    "published": "2026-12-03T11:52:34Z",
+    "report_count": 1,
+    "title": "Mixed-Frequency Considerations for Functional VARs",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-03T11:52:34Z"
+  },
+  "2612.06207": {
+    "authors": [
+      "Jian Zhang",
+      "Bangya Liu",
+      "Nuo Chen",
+      "Hao Wang",
+      "Sisong Bei",
+      "Xinyu Gong",
+      "Gordon Wetzstein",
+      "Yipeng Wang",
+      "Zhiwen Fan"
+    ],
+    "canonical_id": "2612.06207",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "content_hash": "4e14f8d29b303bcdb29a5afe9f627cf55a752cb60efb55e18655512f81e5cba2",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-03T18:18:46Z",
+    "report_count": 1,
+    "title": "Diffusion-Based View Synthesis Revisited",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-03T18:18:46Z"
+  },
+  "2612.06223": {
+    "authors": [
+      "Andy Zeyi Liu",
+      "Haoran Sun",
+      "Yagiz Devre",
+      "Lukas Kuhn",
+      "Michael Li",
+      "Lucas Maes",
+      "Lucas Baker",
+      "Randall Balestriero",
+      "John Sous"
+    ],
+    "canonical_id": "2612.06223",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CV",
+      "stat.ML"
+    ],
+    "content_hash": "3cb8cbff0b9553648ff90a5952e4b25510d5d9e3637b9a5799884ad87d3998c6",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-03T18:29:31Z",
+    "report_count": 1,
+    "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-03T18:29:31Z"
+  },
+  "2612.06225": {
+    "authors": [
+      "Mehrnaz Asadi",
+      "Parsa Razmara",
+      "Saba A. Farahani",
+      "S. Alireza Seyyed Mousavi",
+      "Hung Cao",
+      "Amir M. Rahmani",
+      "Terence D. Sanger"
+    ],
+    "canonical_id": "2612.06225",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "adfbd0779f819a4f80f78d5e725edf32dee5c710dc876a9913803ff8c2796dcd",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-03T18:30:10Z",
+    "report_count": 1,
+    "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-03T18:30:10Z"
+  },
+  "2612.06227": {
+    "authors": [
+      "Disha Maheshwari",
+      "Yong Liu",
+      "Yingyan Celine Lin"
+    ],
+    "canonical_id": "2612.06227",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "4dc45b06f4fd7cf1fcec3e15adad9e1d46f4fcfb5030cc477acf2968e4b13103",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-03T18:31:56Z",
+    "report_count": 1,
+    "title": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-03T18:31:56Z"
+  },
+  "2612.06230": {
+    "authors": [
+      "Arnab Auddy",
+      "T. Tony Cai",
+      "Abhinav Chakraborty"
+    ],
+    "canonical_id": "2612.06230",
+    "categories": [
+      "math.ST",
+      "stat.ME",
+      "stat.ML"
+    ],
+    "content_hash": "8bb553a678306e0dc0b7a9204c2355c6f9b0e483040ef880191cceb5fd3cb7e3",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "math.ST",
+    "priority": "unscored",
+    "published": "2026-12-03T18:32:58Z",
+    "report_count": 1,
+    "title": "Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-03T18:32:58Z"
+  },
+  "2612.06233": {
+    "authors": [
+      "Can Gümeli",
+      "Weihang Li",
+      "Luca Collorone",
+      "Benjamin Busam"
+    ],
+    "canonical_id": "2612.06233",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "content_hash": "0884ef4e1eae7afa6ba4214a9b9818c32b0c9c2ee94b3c9945b8432010005dc3",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-03T18:34:32Z",
+    "report_count": 1,
+    "title": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-03T18:34:32Z"
+  },
+  "2612.06251": {
+    "authors": [
+      "Ijay Narang",
+      "Jia Deng"
+    ],
+    "canonical_id": "2612.06251",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "content_hash": "9adf5110f94bfb156219edf860c90d85e22c0bf02100f8f96ad9f3b852958e30",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-03T18:43:32Z",
+    "report_count": 1,
+    "title": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-03T18:43:32Z"
+  },
+  "2612.06258": {
+    "authors": [
+      "Sara Rosenthal",
+      "Siva Sankalp Patel",
+      "Kshitij Fadnis",
+      "Sadhana Kumaravel",
+      "Danish Contractor"
+    ],
+    "canonical_id": "2612.06258",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "9d9d93fe4c0ef3eb8f4622e639626273ef54baef9fb1919b8134b4c485553e65",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-03T18:46:05Z",
+    "report_count": 1,
+    "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-03T18:46:05Z"
+  },
+  "2612.06276": {
+    "authors": [
+      "Aviv Bick",
+      "Arshia Afzal",
+      "Roger Waleffe",
+      "Aakash Lahoti",
+      "Mostofa Patwary",
+      "Mohammad Shoeybi",
+      "Bryan Catanzaro",
+      "Eric P. Xing",
+      "Albert Gu"
+    ],
+    "canonical_id": "2612.06276",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "bf7ca8dea26c32bcef1fd2146cb220ab7ccf8fc0687047ff7157c2cf9bfc7e7b",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-03T18:52:12Z",
+    "report_count": 1,
+    "title": "Not Every Token Deserves Softmax",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-03T18:52:12Z"
+  },
+  "2612.06285": {
+    "authors": [
+      "Amir Jalalirad",
+      "Tribhuvanesh Orekondy",
+      "Aleix Torres-Camps",
+      "Alex Batlle Casellas",
+      "Aleksandr Ermolov",
+      "Arnau Padres Masdemont",
+      "Motasem Alfarra",
+      "Dharmesh Tailor",
+      "Corrado Rainone",
+      "Davide Belli",
+      "Suparna S Nair",
+      "Christos Louizos",
+      "Jordi Ros-Giralt",
+      "Ork de Rooij",
+      "Arash Behboodi",
+      "Bence Major"
+    ],
+    "canonical_id": "2612.06285",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "0f820ecf0799ccf23402ed12a08de669882964510d5e09100f640930928a7976",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-03T18:54:57Z",
+    "report_count": 1,
+    "title": "FireAnt: Efficient on-device agentic phone control",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-03T18:54:57Z"
+  },
+  "2612.06289": {
+    "authors": [
+      "Aditya Dutt",
+      "Rong Xue",
+      "Benjamin J Kolligs",
+      "Junjie Ye",
+      "Yuliang Guo"
+    ],
+    "canonical_id": "2612.06289",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "content_hash": "c9fe89fb770391bfdbbe8f7a0e48a7ba72acfcc5c49866d6785f542777433391",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-03T18:55:48Z",
+    "report_count": 1,
+    "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-03T18:55:48Z"
+  },
+  "2612.06293": {
+    "authors": [
+      "Saman Motamed",
+      "Minghao Chen",
+      "Luc Van Gool",
+      "Iro Laina"
+    ],
+    "canonical_id": "2612.06293",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "998932e4d94677145db4f8bcd5979a86134844c51d3b11b51a593ac2b7b2d2f5",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-03T18:56:49Z",
+    "report_count": 1,
+    "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-03T18:56:49Z"
+  },
+  "2612.06297": {
+    "authors": [
+      "Mingfei Chen",
+      "Amrita Mazumdar",
+      "Elie Aljalbout",
+      "Alperen Degirmenci",
+      "Shengze Wang",
+      "Claudia D'Arpino",
+      "Christian Jacobsen",
+      "Yashraj Narang",
+      "Eli Shlizerman",
+      "Shalini De Mello",
+      "Koki Nagano"
+    ],
+    "canonical_id": "2612.06297",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.HC"
+    ],
+    "content_hash": "e5837bc0f99748023999539e4589caeb98d6cc9969d5aa6ee3fa1e1a0d4d7c0a",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-03T18:57:03Z",
+    "report_count": 1,
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-03T18:57:03Z"
+  },
+  "2612.06298": {
+    "authors": [
+      "Jinbin Bai",
+      "Yuanzhi Zhu",
+      "Zheng Lu",
+      "Aosong Feng",
+      "Zijian Zhou",
+      "Jason Li",
+      "Ming-Hsuan Yang"
+    ],
+    "canonical_id": "2612.06298",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "content_hash": "39934af7bb99be5d84a88c11b7c30cf9bbc996a2b307f6906000eaf1604bfc06",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-03T18:57:07Z",
+    "report_count": 1,
+    "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-03T18:57:07Z"
+  },
+  "2612.06302": {
+    "authors": [
+      "Maya Vishnevsky",
+      "Shelly Golan",
+      "Guy Ohayon",
+      "Daniel Cohen-Or",
+      "Or Patashnik"
+    ],
+    "canonical_id": "2612.06302",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "content_hash": "b7fc738c78e372ccc994bdb425ade9082dd933acb129c94e936a5b9ed60d3941",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-03T18:58:47Z",
+    "report_count": 1,
+    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-03T18:58:47Z"
+  },
+  "2612.06304": {
+    "authors": [
+      "Florent Chiaroni",
+      "Ola Ahmad"
+    ],
+    "canonical_id": "2612.06304",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "efdce936f6c09b494d78207ea8523c7a8aac1986ed92ddce2deb23a58fcc9a9b",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-03T18:59:00Z",
+    "report_count": 1,
+    "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-03T18:59:00Z"
+  },
+  "2612.06311": {
+    "authors": [
+      "Ruchit Rawal",
+      "Menglin Jia",
+      "Kaiyu Yue",
+      "Tom Goldstein"
+    ],
+    "canonical_id": "2612.06311",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "content_hash": "ed18893a634056b5a35a6d24b461af5882768382526f02faa9c154b87f32057e",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-03T18:59:22Z",
+    "report_count": 1,
+    "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-03T18:59:22Z"
+  },
+  "2612.06312": {
+    "authors": [
+      "Jerry Xiong",
+      "Ying Shen",
+      "Ismini Lourentzou"
+    ],
+    "canonical_id": "2612.06312",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "113164da68749f8f009f569ecc1a50a92f3510be97895ece8b4d2082d3fb5b08",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-03T18:59:23Z",
+    "report_count": 1,
+    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-03T18:59:23Z"
+  },
+  "2612.06318": {
+    "authors": [
+      "Mian-Heng Shan",
+      "Cheng-De Fan",
+      "Cheng-Yu Yang",
+      "Cheng-Kuan Lin",
+      "Yu-Chee Tseng",
+      "Yu-Lun Liu"
+    ],
+    "canonical_id": "2612.06318",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "c90466cc09c041e0ed022e3e93370b4948516db3fc776ce4b2949eeab3a5e5f7",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-03T18:59:52Z",
+    "report_count": 1,
+    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-03T18:59:52Z"
+  },
+  "2612.06319": {
+    "authors": [
+      "Tong Chen",
+      "Teng Xiao",
+      "Mohan Cao",
+      "Chuanyang Jin",
+      "Faeze Brahman",
+      "Akari Asai",
+      "Hannaneh Hajishirzi",
+      "Luke Zettlemoyer"
+    ],
+    "canonical_id": "2612.06319",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "content_hash": "6892a548cdfcdc75a9c5a0ab334fc4bd0bcca8f89daed1041696e9d5f84488d1",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-03T18:59:55Z",
+    "report_count": 1,
+    "title": "Learning to Learn Experiential Knowledge",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-03T18:59:55Z"
+  },
+  "2612.06322": {
+    "authors": [
+      "Seokju Cho",
+      "Chan Hee Song",
+      "Abhishek Badki",
+      "Hang Su",
+      "Bowen Wen",
+      "Ryo Hachiuma",
+      "Byung-Kwan Lee",
+      "Siyi Chen",
+      "Valts Blukis",
+      "Chiao-An Yang",
+      "Sifei Liu",
+      "Stan Birchfield",
+      "Jan Kautz",
+      "Seungryong Kim",
+      "Yu-Chiang Frank Wang",
+      "Min-Hung Chen"
+    ],
+    "canonical_id": "2612.06322",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "cbd0e87ba50a6628dff63a30f582afca43f449b4ffc669eff36e2c5a3da41e7e",
+    "first_seen_date": "2026-12-05",
+    "last_reported_date": "2026-12-05",
+    "last_seen_date": "2026-12-05",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-03T18:59:57Z",
+    "report_count": 1,
+    "title": "Agentic Geometric Perception",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-03T18:59:57Z"
   }
 }

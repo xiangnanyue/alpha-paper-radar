@@ -1006,7 +1006,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "3543ea42-97ac-4396-81c1-f33b6ea30aa1",
-    "last_seen_date": "2026-12-04",
+    "last_seen_date": "2026-12-05",
     "latest_hotness": 524,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -1024,6 +1024,13 @@
       },
       {
         "date": "2026-12-04",
+        "hotness": 524,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-05",
         "hotness": 524,
         "sources": [
           "weekly"
@@ -1882,7 +1889,7 @@
     "first_seen_date": "2026-11-29",
     "hotness_delta": 0,
     "id": "52454a59-3ad7-4e16-a9b7-a0e91c7c3ec6",
-    "last_seen_date": "2026-12-04",
+    "last_seen_date": "2026-12-05",
     "latest_hotness": 630,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -1924,6 +1931,13 @@
       },
       {
         "date": "2026-12-04",
+        "hotness": 630,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-05",
         "hotness": 630,
         "sources": [
           "weekly"
@@ -2821,7 +2835,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "84ef4e60-d4bf-41c8-a119-fa75448db5db",
-    "last_seen_date": "2026-12-04",
+    "last_seen_date": "2026-12-05",
     "latest_hotness": 524,
     "matched_keywords": {},
     "observations": [
@@ -2835,6 +2849,13 @@
       },
       {
         "date": "2026-12-04",
+        "hotness": 524,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-05",
         "hotness": 524,
         "sources": [
           "weekly"
@@ -2864,7 +2885,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "85add2ed-66ab-4682-b3ce-db4a970f3cfe",
-    "last_seen_date": "2026-12-04",
+    "last_seen_date": "2026-12-05",
     "latest_hotness": 1313,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -2882,6 +2903,13 @@
       },
       {
         "date": "2026-12-04",
+        "hotness": 1313,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-05",
         "hotness": 1313,
         "sources": [
           "weekly"
@@ -3568,9 +3596,9 @@
     "detail_url": "https://hub.baai.ac.cn/paper/a4a99420-2d1a-4f4b-b639-128bcef95906",
     "first_hotness": 241,
     "first_seen_date": "2026-12-02",
-    "hotness_delta": 1112,
+    "hotness_delta": 0,
     "id": "a4a99420-2d1a-4f4b-b639-128bcef95906",
-    "last_seen_date": "2026-12-04",
+    "last_seen_date": "2026-12-05",
     "latest_hotness": 1353,
     "matched_keywords": {},
     "observations": [
@@ -3583,6 +3611,13 @@
       },
       {
         "date": "2026-12-04",
+        "hotness": 1353,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-05",
         "hotness": 1353,
         "sources": [
           "weekly"
