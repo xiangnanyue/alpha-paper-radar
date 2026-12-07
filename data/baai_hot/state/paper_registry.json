@@ -1006,7 +1006,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "3543ea42-97ac-4396-81c1-f33b6ea30aa1",
-    "last_seen_date": "2026-12-06",
+    "last_seen_date": "2026-12-07",
     "latest_hotness": 524,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -1038,6 +1038,13 @@
       },
       {
         "date": "2026-12-06",
+        "hotness": 524,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-07",
         "hotness": 524,
         "sources": [
           "weekly"
@@ -2842,7 +2849,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "84ef4e60-d4bf-41c8-a119-fa75448db5db",
-    "last_seen_date": "2026-12-06",
+    "last_seen_date": "2026-12-07",
     "latest_hotness": 524,
     "matched_keywords": {},
     "observations": [
@@ -2874,6 +2881,13 @@
         "sources": [
           "weekly"
         ]
+      },
+      {
+        "date": "2026-12-07",
+        "hotness": 524,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
@@ -2899,7 +2913,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "85add2ed-66ab-4682-b3ce-db4a970f3cfe",
-    "last_seen_date": "2026-12-06",
+    "last_seen_date": "2026-12-07",
     "latest_hotness": 1313,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -2931,6 +2945,13 @@
       },
       {
         "date": "2026-12-06",
+        "hotness": 1313,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-07",
         "hotness": 1313,
         "sources": [
           "weekly"
@@ -3619,7 +3640,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "a4a99420-2d1a-4f4b-b639-128bcef95906",
-    "last_seen_date": "2026-12-06",
+    "last_seen_date": "2026-12-07",
     "latest_hotness": 1353,
     "matched_keywords": {},
     "observations": [
@@ -3646,6 +3667,13 @@
       },
       {
         "date": "2026-12-06",
+        "hotness": 1353,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-07",
         "hotness": 1353,
         "sources": [
           "weekly"

@@ -97278,7 +97278,7 @@
     "content_hash": "c0264f1fe9db3d18591786049e6f7e98015c94c872609febdcb87b58bb415f3c",
     "first_seen_date": "2026-12-04",
     "last_reported_date": "2026-12-04",
-    "last_seen_date": "2026-12-06",
+    "last_seen_date": "2026-12-07",
     "latest_version": 1,
     "primary_category": "q-fin.CP",
     "priority": "unscored",
@@ -98879,5 +98879,698 @@
       "llm_progress"
     ],
     "updated": "2026-12-03T18:59:57Z"
+  },
+  "2612.07814": {
+    "authors": [
+      "Xiangyi Li",
+      "Bingran You",
+      "Bo Liu",
+      "Wenjun Ke",
+      "Shuyi Wang",
+      "Felix Schwarzfischer",
+      "Ria Rosenauer",
+      "Min Chen",
+      "Carrie Chen",
+      "Patrick Butler",
+      "Binxu Li",
+      "Wenbo Chen",
+      "Hanchung Lee"
+    ],
+    "canonical_id": "2612.07814",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "2cdd99684f8af7cda85f133a7c619e3acb6954a18a3b0244ead472c41ee5ffda",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-04T17:00:55Z",
+    "report_count": 1,
+    "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-04T17:00:55Z"
+  },
+  "2612.07818": {
+    "authors": [
+      "Asmidisha Ghosh",
+      "Aditya Sharma"
+    ],
+    "canonical_id": "2612.07818",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "63b59551ef6a308e0869278cf562acb817ed5f434f04ef19a3f9b38730680954",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-04T17:03:50Z",
+    "report_count": 1,
+    "title": "Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-04T17:03:50Z"
+  },
+  "2612.07822": {
+    "authors": [
+      "Siddhant Agarwal",
+      "Caleb Chuck",
+      "Harshit Sikchi",
+      "Jiaheng Hu",
+      "Max Rudolph",
+      "Scott Niekum",
+      "Peter Stone",
+      "Amy Zhang"
+    ],
+    "canonical_id": "2612.07822",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "c27261fcc0db7c9b959eb91e9ed6126f21a3377d8607bd30898abfeaa726bc1b",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-04T17:10:24Z",
+    "report_count": 1,
+    "title": "A Successor-Measure-Based Framework for Unsupervised RL",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T17:10:24Z"
+  },
+  "2612.07826": {
+    "authors": [
+      "Matteo Vezzoli",
+      "Matteo Farnè"
+    ],
+    "canonical_id": "2612.07826",
+    "categories": [
+      "stat.ME",
+      "econ.EM",
+      "stat.ML"
+    ],
+    "content_hash": "6f8595b1791111733dcbca6e4585c17b2bbf8cd474d8b10b60d20bae01ac96d8",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "stat.ME",
+    "priority": "unscored",
+    "published": "2026-12-04T17:11:49Z",
+    "report_count": 1,
+    "title": "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-04T17:11:49Z"
+  },
+  "2612.07830": {
+    "authors": [
+      "Stavroula Alexandropoulou",
+      "Prokopis Prokopidis"
+    ],
+    "canonical_id": "2612.07830",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "4a13375e2826c1ddb206a7bbc469d56d8ec23ae6c29239d324ac78af1fc4256f",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-04T17:13:16Z",
+    "report_count": 1,
+    "title": "Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T17:13:16Z"
+  },
+  "2612.07834": {
+    "authors": [
+      "Md Shadman Aadeeb",
+      "Riasat Azim",
+      "Swakkhar Shatabda"
+    ],
+    "canonical_id": "2612.07834",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "23a1bb5ed5255d00391f9274d70afc6951213de1ac9a8ccfdf176f030d9d672b",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-04T17:14:27Z",
+    "report_count": 1,
+    "title": "PhysioBind: Multimodal Alignment and Generation of 3D Keypoints Sequence, IMU, EMG, and Text with Explainable AI Support",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-04T17:14:27Z"
+  },
+  "2612.07837": {
+    "authors": [
+      "Alyx Liao",
+      "Vaclav Volhejn",
+      "Amelie Royer"
+    ],
+    "canonical_id": "2612.07837",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "304a20ea6bee6ffdacdb40c29fb26f34fc28f45a5e0fdd3bfcebe32e8e2ce6f4",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-04T17:17:02Z",
+    "report_count": 1,
+    "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-04T17:17:02Z"
+  },
+  "2612.07853": {
+    "authors": [
+      "Adrian Rodriguez",
+      "Angelica Kim",
+      "Yunhui Guo",
+      "Yilun Du"
+    ],
+    "canonical_id": "2612.07853",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "eb86e376bb763a6af985f96820c9c965e638ca76358b104dddaa17153b3d8c7b",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-04T17:32:43Z",
+    "report_count": 1,
+    "title": "Unifying Reasoning and Planning through Energy Minimization",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T17:32:43Z"
+  },
+  "2612.07855": {
+    "authors": [
+      "Vishnu Jejjala",
+      "Brandon Robinson"
+    ],
+    "canonical_id": "2612.07855",
+    "categories": [
+      "hep-th",
+      "cs.LG",
+      "hep-lat"
+    ],
+    "content_hash": "9198af9b9693ef4ba60629de6be3ab5fb0d78307c9c402d96cd7bc72226217f8",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "hep-th",
+    "priority": "unscored",
+    "published": "2026-12-04T17:34:05Z",
+    "report_count": 1,
+    "title": "Lattice $φ^4$ theory from neural networks",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T17:34:05Z"
+  },
+  "2612.07856": {
+    "authors": [
+      "Mehmet Tutar",
+      "Serdar Ciftci"
+    ],
+    "canonical_id": "2612.07856",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "content_hash": "4b16192bdffdbcdd7807c09e16df5c486b45bed256029534ba84ce21f82cdfdf",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-04T17:35:19Z",
+    "report_count": 1,
+    "title": "Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-04T17:35:19Z"
+  },
+  "2612.07857": {
+    "authors": [
+      "Faouzi El Yagoubi",
+      "Alejandro Quintero",
+      "Ranwa Al Mallah"
+    ],
+    "canonical_id": "2612.07857",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "content_hash": "d2d3e99ea75df960b76e779fa7117b66eabd2245fa860b56ddf5fb0ab1bbc0e9",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.CR",
+    "priority": "unscored",
+    "published": "2026-12-04T17:36:43Z",
+    "report_count": 1,
+    "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T17:36:43Z"
+  },
+  "2612.07862": {
+    "authors": [
+      "José-María Gutiérrez-Martínez",
+      "Luis de-Marcos",
+      "Manuel Goyanes"
+    ],
+    "canonical_id": "2612.07862",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "0660f666698410072400219a965d3dfd23f16eca61654fdf72fae5e802315d66",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-04T17:40:19Z",
+    "report_count": 1,
+    "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T17:40:19Z"
+  },
+  "2612.07863": {
+    "authors": [
+      "Jamshed Kaikaus",
+      "Robert J. Brunner"
+    ],
+    "canonical_id": "2612.07863",
+    "categories": [
+      "cs.CL",
+      "q-fin.GN"
+    ],
+    "content_hash": "27ac17b90acaeb1af019ff05fc2a1cedd70e332f03d3df95bc4a922939a05522",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-04T17:40:23Z",
+    "report_count": 1,
+    "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T17:40:23Z"
+  },
+  "2612.07865": {
+    "authors": [
+      "Albert Dorador",
+      "Christophe Pérignon",
+      "Flore Sentenac"
+    ],
+    "canonical_id": "2612.07865",
+    "categories": [
+      "cs.LG",
+      "cs.CY"
+    ],
+    "content_hash": "ccb77343b94e2acf0816a26464cac77e75769d6a8b0e4202dbcef02ac4fb2cca",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-04T17:42:18Z",
+    "report_count": 1,
+    "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T17:42:18Z"
+  },
+  "2612.07866": {
+    "authors": [
+      "Guglielmo Pescatore",
+      "Greta Iapalucci"
+    ],
+    "canonical_id": "2612.07866",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "2f28b22b5cab2e4884399cad1cef5e17c807f05c38c0885adf6dadc2229086fb",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-04T17:42:30Z",
+    "report_count": 1,
+    "title": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T17:42:30Z"
+  },
+  "2612.07869": {
+    "authors": [
+      "Sameer Ambekar",
+      "Gexin Huang",
+      "Myeongkyun Kang",
+      "Beidi Zhao",
+      "Zu-hua Gao",
+      "Daniel M. Lang",
+      "Julia A. Schnabel",
+      "Xiaoxiao Li"
+    ],
+    "canonical_id": "2612.07869",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "e01027a46396d757593bf499a8cf14d31e5ed27788ed5420f707e24a74baf2c1",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-04T17:43:30Z",
+    "report_count": 1,
+    "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T17:43:30Z"
+  },
+  "2612.07874": {
+    "authors": [
+      "Yanjie Huang",
+      "Mengyan Chen",
+      "Yunpeng Xia",
+      "Antonia Panescu",
+      "Yueyang Tang",
+      "Junxi Wang",
+      "Yi Zhu",
+      "Xi Chen",
+      "Xuefeng Liu",
+      "Li Erran Li",
+      "Shuangjia Zheng",
+      "Rex Ying"
+    ],
+    "canonical_id": "2612.07874",
+    "categories": [
+      "cs.AI",
+      "q-bio.QM"
+    ],
+    "content_hash": "68795cf18aacca5f236ebf0e06c272e3cb5e0e5180dbdf5703774753a178b280",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-04T17:48:34Z",
+    "report_count": 1,
+    "title": "General-purpose language models predict variant effects across molecular systems",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T17:48:34Z"
+  },
+  "2612.07885": {
+    "authors": [
+      "Yi-Chia Chen",
+      "Simon Frieder"
+    ],
+    "canonical_id": "2612.07885",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "153a9ac2e0778d4b59bbd9af2b034f4c76f893c511c2e8d371c84af968db7342",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-04T17:55:23Z",
+    "report_count": 1,
+    "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T17:55:23Z"
+  },
+  "2612.07891": {
+    "authors": [
+      "Duong The Do",
+      "Duong Tung Nguyen"
+    ],
+    "canonical_id": "2612.07891",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "quant-ph"
+    ],
+    "content_hash": "4f111cfd2a3a8df3fb011dbffe29a7be5a04f4cbcd3009bf4bdbe97447a84d10",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-04T17:58:54Z",
+    "report_count": 1,
+    "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-04T17:58:54Z"
+  },
+  "2612.07894": {
+    "authors": [
+      "Jungwon Choi",
+      "Juho Lee"
+    ],
+    "canonical_id": "2612.07894",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "52496d0113b501a98adbf5d9b1aefe2332f56af112d365e6cab5813af901a8e9",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-04T18:01:50Z",
+    "report_count": 1,
+    "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-04T18:01:50Z"
+  },
+  "2612.07908": {
+    "authors": [
+      "Davide Paglieri",
+      "Dmitry Nikulin",
+      "Michael Dennis",
+      "Atoosa Kasirzadeh",
+      "Logan Cross",
+      "Simon Osindero",
+      "Nenad Tomasev",
+      "Joel Z. Leibo",
+      "Alexander Sasha Vezhnevets"
+    ],
+    "canonical_id": "2612.07908",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "7a47260b171639ece13d7218682b0928cd3d1232d3274ad5230fe9182601a7eb",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-04T18:11:45Z",
+    "report_count": 1,
+    "title": "AI Agents Can Self-Govern",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T18:11:45Z"
+  },
+  "2612.07926": {
+    "authors": [
+      "Xinyu Guo",
+      "Zelin Zhao",
+      "Cassie S. Mitchell",
+      "Yongxin Chen"
+    ],
+    "canonical_id": "2612.07926",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "4c706b4a5ecc14312de4c89a82267756c520d6018af45c7cc44dc53787dfe998",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-04T18:31:24Z",
+    "report_count": 1,
+    "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T18:31:24Z"
+  },
+  "2612.07929": {
+    "authors": [
+      "Jinrui Fang",
+      "Mingke Tian",
+      "Zijie Liu",
+      "Zihao Zhu",
+      "Zhiwen Fan",
+      "Ying Ding",
+      "Song Wang",
+      "Gengwei Zhang",
+      "Tianlong Chen"
+    ],
+    "canonical_id": "2612.07929",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "content_hash": "2f00b104bbf639a2a3079ddc74f062d3236d040858aff51ea20c1c0fb651fd41",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-04T18:32:25Z",
+    "report_count": 1,
+    "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T18:32:25Z"
+  },
+  "2612.07941": {
+    "authors": [
+      "Dongwon Kim",
+      "Yeho Gwon",
+      "Gawon Seo",
+      "Ying Wang",
+      "Gaoyue Zhou",
+      "Jeany Son",
+      "Suha Kwak"
+    ],
+    "canonical_id": "2612.07941",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.RO"
+    ],
+    "content_hash": "d3982c2b266c9d028337056b8e5e5ee231df28811e106600a8176ecb9201426a",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-04T18:41:07Z",
+    "report_count": 1,
+    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-04T18:41:07Z"
+  },
+  "2612.07984": {
+    "authors": [
+      "George Stoica",
+      "Yashas Samaga",
+      "Ali Farhadi",
+      "Ranjay Krishna",
+      "Judy Hoffman"
+    ],
+    "canonical_id": "2612.07984",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "content_hash": "70a9502a438f901c9c2e68ceb1501a7081fdb2d664ba01d80e7a4c3e4a33d81d",
+    "first_seen_date": "2026-12-07",
+    "last_reported_date": "2026-12-07",
+    "last_seen_date": "2026-12-07",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-04T18:59:56Z",
+    "report_count": 1,
+    "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-04T18:59:56Z"
   }
 }
