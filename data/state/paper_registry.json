@@ -99572,5 +99572,626 @@
       "deep_learning_sota"
     ],
     "updated": "2026-12-04T18:59:56Z"
+  },
+  "2612.09376": {
+    "authors": [
+      "Minyi Hu",
+      "Yan Liu",
+      "Zheyuan Yang",
+      "Wu Zhu"
+    ],
+    "canonical_id": "2612.09376",
+    "categories": [
+      "q-fin.ST",
+      "q-fin.GN"
+    ],
+    "content_hash": "7193ac268eff2eeddfb20479b89a4da009616af7826ce2b758ef3ffd11281c75",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "q-fin.ST",
+    "priority": "unscored",
+    "published": "2026-12-06T04:14:41Z",
+    "report_count": 1,
+    "title": "Structural Attention and Sentiment",
+    "topics": [
+      "quant_finance"
+    ],
+    "updated": "2026-12-06T04:14:41Z"
+  },
+  "2612.11415": {
+    "authors": [
+      "Ulrich Matter"
+    ],
+    "canonical_id": "2612.11415",
+    "categories": [
+      "stat.CO",
+      "cs.HC",
+      "cs.SE",
+      "econ.EM"
+    ],
+    "content_hash": "f235ffeb5f5efae26548c9b9ed5dfce256d1821c3cea14538434b2c4a3e643a3",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "stat.CO",
+    "priority": "unscored",
+    "published": "2026-12-07T16:28:03Z",
+    "report_count": 1,
+    "title": "Chat-First Data Analytics",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-07T16:28:03Z"
+  },
+  "2612.11626": {
+    "authors": [
+      "Mohammad Jaminur Islam",
+      "Saminur Islam"
+    ],
+    "canonical_id": "2612.11626",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "3c803d0c4fe56234aadd59237a03269fba0a11bf55f122007813d0b17767931d",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-07T18:24:20Z",
+    "report_count": 1,
+    "title": "Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:24:20Z"
+  },
+  "2612.11630": {
+    "authors": [
+      "Kazi Mahathir Rahman",
+      "Kazi Yeasir Arafat"
+    ],
+    "canonical_id": "2612.11630",
+    "categories": [
+      "cs.LG",
+      "quant-ph"
+    ],
+    "content_hash": "ce96a24e3f7da512f941f9757ac728ae6d7cf8adf432968733b21b45fc0fd56f",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-07T18:27:20Z",
+    "report_count": 1,
+    "title": "Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:27:20Z"
+  },
+  "2612.11634": {
+    "authors": [
+      "Uksang Yoo",
+      "Shamak Gowda",
+      "Nikhil Jain",
+      "Daehwa Kim",
+      "Shutong Jin",
+      "Ziyang Chen",
+      "Holly Dinkel",
+      "Yuki Shirai",
+      "Devesh Jha",
+      "Kris Hauser",
+      "Ken Goldberg"
+    ],
+    "canonical_id": "2612.11634",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "content_hash": "2da3f107e2d7b2fbabcffa8b880ee2d9153e9e96e1299e590079dba7306335b0",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-07T18:29:10Z",
+    "report_count": 1,
+    "title": "R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:29:10Z"
+  },
+  "2612.11641": {
+    "authors": [
+      "Litao Hu",
+      "Yutong Tang"
+    ],
+    "canonical_id": "2612.11641",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "bdf30bcb54475b641493d9e5ef4e1dd0b94003a9f124d193f975e83ce96354a3",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-07T18:32:17Z",
+    "report_count": 1,
+    "title": "The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:32:17Z"
+  },
+  "2612.11642": {
+    "authors": [
+      "Alexander Möllers",
+      "Marvin Sextro",
+      "Cornelius Böhm",
+      "Ari Angelo",
+      "Christina Embacher",
+      "Marija Pezer",
+      "Recepcan Adigüzel",
+      "Suhas Pandhe",
+      "Sophie Laturnus",
+      "Rosemarie Krupar",
+      "Kai Standvoss",
+      "Timo Milbich",
+      "Gerrit Erdmann",
+      "Roman Schulte-Sasse",
+      "Klaus-Robert Müller",
+      "Verena Aumiller",
+      "Maximilian Alber",
+      "Frederick Klauschen",
+      "Simon Schallenberg",
+      "Lukas Ruff"
+    ],
+    "canonical_id": "2612.11642",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "q-bio.QM"
+    ],
+    "content_hash": "dfbba0be6cb6da811ec9e801aa3870f0e0b5e42ea10205b0cc9ccab78792a9c0",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-07T18:33:47Z",
+    "report_count": 1,
+    "title": "Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-07T18:33:47Z"
+  },
+  "2612.11646": {
+    "authors": [
+      "Jinyuan Zhang"
+    ],
+    "canonical_id": "2612.11646",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "content_hash": "35243a1661d66f3f8fe9d84e5dfbfd2a6ae1aef307005a95322f0054bc0064dc",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-07T18:37:06Z",
+    "report_count": 1,
+    "title": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:37:06Z"
+  },
+  "2612.11651": {
+    "authors": [
+      "Mubashir Ali Jamali",
+      "Danish Mahdi"
+    ],
+    "canonical_id": "2612.11651",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "2c990541cfb9f9d9cba1e38f882501f112732e7f7aff5c190c2f9a63ce8a165a",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-07T18:40:21Z",
+    "report_count": 1,
+    "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:40:21Z"
+  },
+  "2612.11654": {
+    "authors": [
+      "Tom Rossa",
+      "Sahel Iqbal",
+      "Tom Rainforth"
+    ],
+    "canonical_id": "2612.11654",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "content_hash": "4b6bc3833dca6623c8c938136ceec7a2335c96cce8b4ed6798f78e161663a51f",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "stat.ML",
+    "priority": "unscored",
+    "published": "2026-12-07T18:41:45Z",
+    "report_count": 1,
+    "title": "Beyond Terminal Objectives: Bayesian Experimental Design with Multistep Actions & Losses",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:41:45Z"
+  },
+  "2612.11657": {
+    "authors": [
+      "Alexandre Caro",
+      "Spiros Georgakopoulos",
+      "Sotiris Tasoulis",
+      "Vassilis Plagianakos"
+    ],
+    "canonical_id": "2612.11657",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "f03a2aa15bff0380185f45e74b842efcb639cd21acb4ecffe473783fe47a927f",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-07T18:45:03Z",
+    "report_count": 1,
+    "title": "Towards a new topological stopping criterion for Neural Networks using Ricci Flow: The Gap Rule",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-07T18:45:03Z"
+  },
+  "2612.11660": {
+    "authors": [
+      "Ningzhi Tang",
+      "Runxiang Cheng",
+      "Alan Ross",
+      "Andrew Macvean",
+      "Tao Dong"
+    ],
+    "canonical_id": "2612.11660",
+    "categories": [
+      "cs.SE",
+      "cs.AI",
+      "cs.HC"
+    ],
+    "content_hash": "7cde80491d280127868843ce960eaa38d3f3068ec7662f6e499e52fbc1c6e3ea",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.SE",
+    "priority": "unscored",
+    "published": "2026-12-07T18:46:04Z",
+    "report_count": 1,
+    "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:46:04Z"
+  },
+  "2612.11664": {
+    "authors": [
+      "Jayanth Shreekumar",
+      "Sabine Brunswicker"
+    ],
+    "canonical_id": "2612.11664",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "078f2cdd29453f91bb469b2d97c6ea655a77983e57136a1e9044b9dfa0bdae27",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-07T18:46:18Z",
+    "report_count": 1,
+    "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-07T18:46:18Z"
+  },
+  "2612.11675": {
+    "authors": [
+      "Omer Haq"
+    ],
+    "canonical_id": "2612.11675",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL",
+      "stat.ML"
+    ],
+    "content_hash": "1391e8be83d633a974a36e95b322b594b1ce8c4c8d3b3074f2e44873fccc27cb",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-07T18:50:24Z",
+    "report_count": 1,
+    "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:50:24Z"
+  },
+  "2612.11677": {
+    "authors": [
+      "Surbhi Goel",
+      "Meena Jagadeesan",
+      "Michael Kearns",
+      "Sophia Pi",
+      "Aaron Roth"
+    ],
+    "canonical_id": "2612.11677",
+    "categories": [
+      "cs.AI",
+      "cs.LG",
+      "econ.TH"
+    ],
+    "content_hash": "f95d867cb762b41158518c6473feb5651bebdb773de9171f06a0aecff821fef8",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-07T18:51:25Z",
+    "report_count": 1,
+    "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:51:25Z"
+  },
+  "2612.11681": {
+    "authors": [
+      "Md Nabi Newaz Khan",
+      "Yu Bi"
+    ],
+    "canonical_id": "2612.11681",
+    "categories": [
+      "cs.LG",
+      "cs.CR"
+    ],
+    "content_hash": "222a3a437031d1bfe7e2a2427110ef4b27b9d7dc4ca9623e0fcadfe8ac32d0e0",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-07T18:52:31Z",
+    "report_count": 1,
+    "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-07T18:52:31Z"
+  },
+  "2612.11687": {
+    "authors": [
+      "Amir Aghdam",
+      "Shawn Bonk",
+      "Mahdi Alizadeh"
+    ],
+    "canonical_id": "2612.11687",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "e56548ed9e190d07c65aabf2fd10308608e176f0be7b8e0e32e58e8f4990b7bf",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-07T18:53:35Z",
+    "report_count": 1,
+    "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:53:35Z"
+  },
+  "2612.11688": {
+    "authors": [
+      "Arjun Rao",
+      "Nishant Gopinath"
+    ],
+    "canonical_id": "2612.11688",
+    "categories": [
+      "cs.IR",
+      "cs.AI",
+      "cs.DB"
+    ],
+    "content_hash": "ae3d4724d2a8ed2f90c84a7f9f969bfa78b3366fe6a132f1c876d36b52a03b85",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.IR",
+    "priority": "unscored",
+    "published": "2026-12-07T18:54:03Z",
+    "report_count": 1,
+    "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-07T18:54:03Z"
+  },
+  "2612.11691": {
+    "authors": [
+      "Liang Yue",
+      "Lekai Chen",
+      "Alvaro Velasquez",
+      "Eric A. Vance",
+      "Ashutosh Trivedi"
+    ],
+    "canonical_id": "2612.11691",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "ca72d228318dc1b917934d613854609113f9494359941a36c9e3791e674617d8",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-07T18:54:29Z",
+    "report_count": 1,
+    "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:54:29Z"
+  },
+  "2612.11704": {
+    "authors": [
+      "Margarida Ferreira",
+      "Inês Lynce",
+      "Ruben Martins",
+      "Alessandro Gianola"
+    ],
+    "canonical_id": "2612.11704",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "fcbbf19448175520c35fba81c571431b0aec87ab5ce3edd5da5d54af4631a01d",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-07T18:58:19Z",
+    "report_count": 1,
+    "title": "Data-Aware Inductive Miner (Extended Version)",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:58:19Z"
+  },
+  "2612.11710": {
+    "authors": [
+      "Shantanu Jaiswal",
+      "Mihir Prabhudesai",
+      "Nikash Bhardwaj",
+      "Zheyang Qin",
+      "Amir Zadeh",
+      "Chuan Li",
+      "Katerina Fragkiadaki",
+      "Deepak Pathak"
+    ],
+    "canonical_id": "2612.11710",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "content_hash": "e850dac9e568d48247c1809ef653b39db99d1b94d401ee53582bc8bdea1858b9",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-07T18:59:22Z",
+    "report_count": 1,
+    "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-07T18:59:22Z"
+  },
+  "2612.11711": {
+    "authors": [
+      "Zixian Ma",
+      "Piotr Teterwak",
+      "David An",
+      "Jiayuan Yan",
+      "Qijia He",
+      "Xunmei Liu",
+      "Arijit Ray",
+      "Shaoxuan Li",
+      "Linxin Song",
+      "Bryan A. Plummer",
+      "Kate Saenko",
+      "Zihan Wang",
+      "Jason Ren",
+      "Ranjay Krishna"
+    ],
+    "canonical_id": "2612.11711",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "3fe8120c3167af64d980d29a915edea543a7decd289ddb7fac8598ed46f8f66e",
+    "first_seen_date": "2026-12-08",
+    "last_reported_date": "2026-12-08",
+    "last_seen_date": "2026-12-08",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-07T18:59:22Z",
+    "report_count": 1,
+    "title": "Action Decision Models for Computer Use",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-07T18:59:22Z"
   }
 }

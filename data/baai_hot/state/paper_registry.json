@@ -1006,7 +1006,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "3543ea42-97ac-4396-81c1-f33b6ea30aa1",
-    "last_seen_date": "2026-12-07",
+    "last_seen_date": "2026-12-08",
     "latest_hotness": 524,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -1045,6 +1045,13 @@
       },
       {
         "date": "2026-12-07",
+        "hotness": 524,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-08",
         "hotness": 524,
         "sources": [
           "weekly"
@@ -2849,7 +2856,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "84ef4e60-d4bf-41c8-a119-fa75448db5db",
-    "last_seen_date": "2026-12-07",
+    "last_seen_date": "2026-12-08",
     "latest_hotness": 524,
     "matched_keywords": {},
     "observations": [
@@ -2888,6 +2895,13 @@
         "sources": [
           "weekly"
         ]
+      },
+      {
+        "date": "2026-12-08",
+        "hotness": 524,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
@@ -2913,7 +2927,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "85add2ed-66ab-4682-b3ce-db4a970f3cfe",
-    "last_seen_date": "2026-12-07",
+    "last_seen_date": "2026-12-08",
     "latest_hotness": 1313,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -2952,6 +2966,13 @@
       },
       {
         "date": "2026-12-07",
+        "hotness": 1313,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-08",
         "hotness": 1313,
         "sources": [
           "weekly"
@@ -3554,6 +3575,36 @@
     "title": "Mixture-of-Depths: Dynamically allocating compute in transformer-based language models",
     "topics": []
   },
+  "a07aadfe-ecc3-45d1-91f4-988c76abb27e": {
+    "authors": [
+      "Bojie Li",
+      "Noah Shi"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/a07aadfe-ecc3-45d1-91f4-988c76abb27e",
+    "first_hotness": 81,
+    "first_seen_date": "2026-12-08",
+    "hotness_delta": 0,
+    "id": "a07aadfe-ecc3-45d1-91f4-988c76abb27e",
+    "last_seen_date": "2026-12-08",
+    "latest_hotness": 81,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-08",
+        "hotness": 81,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 81,
+    "priority": "unscored",
+    "published": "2026-07-14",
+    "summary": "前沿模型仅凭其自身参数权重（即在执行任何检索步骤之前）所“回忆”出的关于某个人物或工具的信息，往往决定了人类用户所看到的第一段描述，因此这种内生于参数中的知识表征本身便构成了一个亟待测量与评估的问题。引文信息仅能解释约三分之一的模型对研究人员的识别能力；我们聚焦于剩余部分，构建了NameRank——一种取值范围为[0,1]的识别得分体系：针对54个研究者群体中的4685个实体，我们向36种不同模型各提出一个开放式问题，并由独立评审员依据精心构建的黄金标准（gold standard）给出二元判断——模型是否陈述了一个关于该特定实体的确切、不可推测的事实？——由此，幻觉生成、上下文复述（context echo）以及随意猜测均不得分。人工构造的“空值”（synthetic-null）实体得分稳定地趋近于零，且评分结果反映的是实体本身的可识别性，而非模型的能力差异。本文提出一个核心论点：模型的识别能力主要赋予那些具有明确名称、可被索引的具体成果（named, indexable artifacts），而非研究者的资历（credentials）或头衔（titles）。所有类奥运奖牌式的荣誉头衔（如“奥林匹克金牌得主”等）在识别得分上均低于一线活跃研究者的基准线，原因在于：奖牌本身并不附带任何具名成果；然而，在顶级荣誉层级（marquee tier），这一排序发生反转——诺贝尔奖、图灵奖与菲尔兹奖得主几乎全员达到识别饱和状态。对于独立创作者而言，其所开发的工具之识别度反而高于其本人；而真正得以传播并获得识别的资历，是某一具名方法（named method）或获奖论文（awarded paper）。相较之下，若仅作为一项广受赞誉成果的众多署名贡献者之一，则几乎无法获得任何识别度——例如旗舰级大模型技术报告或系统卡片（system card）中列出的全部作者，其识别得分普遍处于最低水平——因为识别锚定于成果自身独有的名称，而非其背后长长的署名名单。没有任何传统文献计量指标能够良好预测识别得分：在引用量相当的前提下，机构“高密度产出”（top-density institutions）的学者比同行获得更高识别度；而在258起新闻事件中，识别度主要取决于事件峰值时期的公众关注度（peak salience），而非其长期持续性（persistence）。一项自我报告式探针实验进一步表明：模型的内省式回答所反映的，是其训练语料库的先验分布（corpus prior），而非其自身习得的知识。",
+    "title": "The Model Knows Your Project, Not You: Measuring Recognition in LLMs with NameRank",
+    "topics": []
+  },
   "a15816cd-a7c6-41e6-aa7b-33149ef7e570": {
     "authors": [
       "Dezhi Luo",
@@ -3640,7 +3691,7 @@
     "first_seen_date": "2026-12-02",
     "hotness_delta": 0,
     "id": "a4a99420-2d1a-4f4b-b639-128bcef95906",
-    "last_seen_date": "2026-12-07",
+    "last_seen_date": "2026-12-08",
     "latest_hotness": 1353,
     "matched_keywords": {},
     "observations": [
@@ -3674,6 +3725,13 @@
       },
       {
         "date": "2026-12-07",
+        "hotness": 1353,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-08",
         "hotness": 1353,
         "sources": [
           "weekly"
@@ -4936,6 +4994,44 @@
     "summary": "利用三维时序显微镜图像重建细胞谱系，需区分细胞运动与细胞分裂，并推断在时间上保持一致的连接关系。然而，当仅有部分细胞被人工标注时，若训练过程将未标注区域简单视为背景或错误对应关系，则可能导致模型性能下降。为此，我们提出了一套细胞追踪流程，该流程整合了基于稀疏标注的细胞检测、利用图像特征对候选连接关系进行校准，以及对谱系图中各类事件（如细胞分裂、普通连接、节点存在性等）进行联合优化选择。在检测阶段，我们融合了两种模型的输出结果：一种是针对2.5维图像训练的模型，另一种是针对3维图像训练的模型；二者均经过专门设计，以抑制因未标注细胞区域引入的错误背景监督信号。随后，我们利用多种图像特征对常规连接概率和分裂概率进行校准：包括基于稠密光流提取的运动特征、由学习所得的细胞匹配模型提供的对应特征，以及分别用于识别“即将分裂前的细胞”“正在分裂的母细胞”和“刚完成分裂后的子细胞”的多个专用模型所提取的特征。在此基础上，我们将常规连接、以子细胞对形式表示的分裂事件，以及节点是否应被纳入谱系图这三类决策，在一个由最终评估指标导出的代理目标函数下进行联合优化；之后再执行空缺填补（gap filling）与时间坐标精调（temporal coordinate refinement）。该流程在来自2枚斑马鱼胚胎的199段视频上进行了五折交叉验证，整体得分达0.9762。在候选连接与校准后的概率值保持固定的前提下，上述联合优化策略相较一种允许动态替换已有分裂事件并重新优化常规连接的顺序式方法，性能提升达0.0105；该提升主要源于对遗漏分裂事件的更好恢复能力。",
     "title": "Learning to Track Cells from Sparse Annotations in 3D Time-Lapse Microscopy",
     "topics": []
+  },
+  "d615f81a-64a7-4097-9add-72787810d57a": {
+    "authors": [
+      "Weichen Winston Yin",
+      "Jacob M. Taylor",
+      "Dirk R. Englund",
+      "Frank H. L. Koppens"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/d615f81a-64a7-4097-9add-72787810d57a",
+    "first_hotness": 72,
+    "first_seen_date": "2026-12-08",
+    "hotness_delta": 0,
+    "id": "d615f81a-64a7-4097-9add-72787810d57a",
+    "last_seen_date": "2026-12-08",
+    "latest_hotness": 72,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-08",
+        "hotness": 72,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 72,
+    "priority": "unscored",
+    "published": "2026-12-01",
+    "summary": "在证明辅助工具中进行形式化，可为数学赋予机器可验证的严谨性；而人工智能（AI）目前已能大规模实现此类自动形式化。相比之下，物理学在此方面的发展则缓慢得多，尽管从理论上讲，物理学从中获益的空间可能更为广阔。一个形式化的物理学知识库，能够将每一项结论都追溯至其最基础的原理，显式揭示非形式化推导中隐含的各类假设与近似条件，可靠地发现并定位错误，并为AI生成的物理学内容提供一个双重验证器——该验证器不仅检验其数学推导的正确性，更核查其是否与基本物理原理保持一致。对物理学知识库实施自动形式化，其要求远不止于验证单个结论的数学正确性（如近期针对若干数学猜想所开展的新证明之自动形式化工作）；它还必须确保所采用的数学表述准确传达了原始文本中的物理含义，明确区分物理概念本身与其数学表征，并切实支撑各类实际应用场景。本文提出了一种基于智能体（agentic）的AI系统：该系统仅需输入原始教材文本、数学基础框架以及量子力学的基本公设，即可自主完成规划、编写、审阅与修复等全部环节，构建出一套基于Lean 4的形式化有限维量子力学知识库；整个过程中，各智能体通过实时更新的知识图谱协同工作。作为概念验证，我们以尼尔森与庄（Nielsen & Chuang）的经典教材为对象对该系统进行了测试。在整个过程中，未对任何条目的具体内容施加人工干预；系统在其覆盖范围内成功形式化了全部509个条目中的505个，并主动修正了教材中存在的24处错误。此后，同一套形式化知识库又进一步成为拓展形式化工作的坚实基础，成功完成了三篇前沿研究论文及28项标志性定理的形式化。据我们所知，这是首个完全自主实现的、覆盖整本教材规模的物理学领域自动形式化成果，亦是首个在结构上严格分离物理学与数学、且通过形式化手段强制保障公设层完整性的物理学知识库。该系统原则上可推广至任何具备明确形式化公设体系的物理学分支。",
+    "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations",
+    "topics": [
+      "llm_progress"
+    ]
   },
   "d7e29c03-b729-4a55-8810-bb6f1286e7bd": {
     "authors": [
