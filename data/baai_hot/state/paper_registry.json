@@ -667,6 +667,38 @@
       "deep_learning_sota"
     ]
   },
+  "1f97c06f-ab69-4910-87a9-3146cd57fa2b": {
+    "authors": [
+      "Yeang Makara",
+      "Yusuke Tanaka",
+      "Takashi Matsubara",
+      "Takaharu Yaguchi"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/1f97c06f-ab69-4910-87a9-3146cd57fa2b",
+    "first_hotness": 159,
+    "first_seen_date": "2026-12-09",
+    "hotness_delta": 0,
+    "id": "1f97c06f-ab69-4910-87a9-3146cd57fa2b",
+    "last_seen_date": "2026-12-09",
+    "latest_hotness": 159,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-09",
+        "hotness": 159,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 159,
+    "priority": "unscored",
+    "published": "2026-05-15",
+    "summary": "无穷维哈密顿系统的建模与仿真，是数学物理与工程领域的核心问题，然而对标准的数据驱动架构而言，这类问题在计算效率与结构保持两方面均带来了严峻挑战。本文提出了“辛神经算子”（Symplectic Neural Operator, SNO），这是一种专为保持哈密顿偏微分方程（PDE）内在辛结构而设计的神经算子架构。我们从理论上刻画了该架构的辛性，并基于“辛结构保持”与“学习精度”的协同作用，严格证明了其长期稳定性。针对若干典型哈密顿偏微分方程所开展的数值实验，验证了上述理论结果；同时表明，相较于不保持结构的神经算子，辛神经算子在能量演化行为上展现出更优的保真度与鲁棒性。",
+    "title": "Symplectic Neural Operators for Learning Infinite Dimensional Hamiltonian Systems",
+    "topics": []
+  },
   "20c7d71f-d175-420d-9845-6b58a8d5b96f": {
     "authors": [
       "Xingyang Yu"
@@ -759,10 +791,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/22039732-ac74-4382-9f78-3bddc7371af3",
     "first_hotness": 73,
     "first_seen_date": "2026-11-20",
-    "hotness_delta": 0,
+    "hotness_delta": 246,
     "id": "22039732-ac74-4382-9f78-3bddc7371af3",
-    "last_seen_date": "2026-11-20",
-    "latest_hotness": 73,
+    "last_seen_date": "2026-12-09",
+    "latest_hotness": 319,
     "matched_keywords": {},
     "observations": [
       {
@@ -771,10 +803,17 @@
         "sources": [
           "daily"
         ]
+      },
+      {
+        "date": "2026-12-09",
+        "hotness": 319,
+        "sources": [
+          "daily"
+        ]
       }
     ],
     "pdf_url": "",
-    "peak_hotness": 73,
+    "peak_hotness": 319,
     "priority": "unscored",
     "published": "2026-11-16",
     "summary": "受物理学启发的力场可与生成式机器学习模型相互补充，从而在训练分布之外展现出更优的泛化能力。然而，这类力场通常计算耗时较长，且其导数难以无缝集成到机器学习框架中。为此，我们推出了 tmol——一个原生支持 GPU 加速、基于 PyTorch 构建的开源库，实现了当前最先进的 RosettaGenFF 力场。tmol 支持高效批量化的可微分打分（differentiable scoring）以及全结构优化（whole-structure refinement），在批处理模式下最高可实现 362 倍的吞吐量提升。当将其作为奖励函数应用于生成式蛋白质设计任务时，tmol 能显著提升所设计蛋白界面处的氢键数量及水桥数量。",
@@ -861,6 +900,50 @@
       "llm_progress"
     ]
   },
+  "2f4a87ff-e364-4d50-9629-a09bf11e3862": {
+    "authors": [
+      "Zezi Zeng",
+      "Yuke Zhao",
+      "Muzhao Tian",
+      "Yifan Yang",
+      "Qi Dai",
+      "Bei Liu",
+      "Kai Qiu",
+      "Bohan Zhuang",
+      "Jihua Zhu",
+      "Chong Luo"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/2f4a87ff-e364-4d50-9629-a09bf11e3862",
+    "first_hotness": 194,
+    "first_seen_date": "2026-12-09",
+    "hotness_delta": 0,
+    "id": "2f4a87ff-e364-4d50-9629-a09bf11e3862",
+    "last_seen_date": "2026-12-09",
+    "latest_hotness": 194,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-09",
+        "hotness": 194,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 194,
+    "priority": "unscored",
+    "published": "2026-12-01",
+    "summary": "“苦涩的教训”指出：我们人为注入人工智能系统中的先验知识，初期虽能带来助益，但终将被更通用的方法所超越。本文表明，这一教训如今已同样适用于智能体（agent）的运行框架（harness）。主流框架在模型尚未接触具体任务之前，便已为其预先作出大量决策——提示词（prompt）规定了任务的处理方式，工具集（tool suite）与超时机制（timeout）限定了行为模式，而阈值压缩（threshold compaction）则决定了哪些信息应被保留；所有这些设定均在模型实际看到任务前即已固化。对于能力较弱的模型而言，这类预设是一种辅助拐杖；但对于前沿模型而言，它们却反而成了束缚发展的牢笼。为此，我们提出 Freehand——一种基于单一原则构建的通用型运行框架：仅向模型提供一个交互外壳（shell）、专属内存（its own memory）及资源计量器（meter），其余一切均由模型自主决定。在涵盖五大应用领域、横跨三类前沿大模型家族的广泛评测中，Freehand 同时实现了性能更优、成本更低、速度更快的三重提升。在全部 11 种评测场景下，Freehand 均超越各模型官方提供的原生框架（Codex、Claude Code 和 Gemini CLI），平均得分高出 5.1 分，同时成本降低 49%；其平均运行速度亦最快：在严格控制变量的并行重跑实验中，其余所有框架的耗时均比 Freehand 多出 17% 至 62%。此外，Freehand 还显著优于 OpenCode、Pi、DeepSeek Harness，以及一个虽仅依赖 bash 但依然硬编码了工作流程与超时策略的简易框架；不过，在使用能力较弱的模型时，各厂商的官方框架则重新占据优势。由此可见，随着模型能力持续增强，最优的运行框架恰恰是干预最少、赋予模型最大自主权的那个。代码开源地址：https://github.com/microsoft/FreeHand",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "31a29bd7-b746-4703-93a1-a899dce2c2e2": {
     "authors": [
       "Raneem Mahajne",
@@ -890,6 +973,49 @@
     "summary": "我们提出了一种构建与解读极简型Transformer模型的框架。通过将Transformer的嵌入维度（embedding dimension）和注意力头维度（head size）均限制为2，我们得以对模型内部表征进行完整的二维可视化。词元嵌入（embeddings）、查询/键/值变换（query/key/value transforms）、注意力输出（attention outputs）、残差流（residual streams）以及决策边界（decision boundaries）均可被直接观察。我们的核心主张是：模型所习得的几何结构本身即隐含一种算法；在二维实数空间ℝ²中，点的分布与边界的排布可被直接解读为一个逐步执行的计算流程。我们在一项简单任务上训练了该Transformer模型：给定一串数字序列，当其中出现加号“+”时，模型需输出此前最近观察到的一个偶数。模型训练完成后，我们以可视化方式逐层追踪其全部计算步骤：首先展示模型如何将输入词元及其在序列中的位置编码为二维嵌入；继而展示这些嵌入如何经由Q、K、V矩阵线性变换；再展示如何通过对Q与K表征作点积运算生成注意力矩阵；最后展示注意力矩阵如何选择相应的V值，从而将每个输入词元的表征迁移至输出层定义域中能够正确预测下一个词元的特定区域。我们还引入了一套可解释性可视化工具，使上述计算流程所蕴含的算法逻辑清晰可辨。本框架既可作为教学工具，亦可作为实验平台，用以深入探究Transformer如何借助信息几何（informational geometry）机制实现下一词元预测。",
     "title": "Fully Interpretable Minimal Transformers: From Geometry to Algorithm",
     "topics": []
+  },
+  "31bb599e-f3a0-44a5-a726-1e73c0d29290": {
+    "authors": [
+      "Davide Paglieri",
+      "Dmitry Nikulin",
+      "Michael Dennis",
+      "Atoosa Kasirzadeh",
+      "Logan Cross",
+      "Simon Osindero",
+      "Nenad Tomasev",
+      "Joel Z. Leibo",
+      "Alexander Sasha Vezhnevets"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/31bb599e-f3a0-44a5-a726-1e73c0d29290",
+    "first_hotness": 94,
+    "first_seen_date": "2026-12-09",
+    "hotness_delta": 0,
+    "id": "31bb599e-f3a0-44a5-a726-1e73c0d29290",
+    "last_seen_date": "2026-12-09",
+    "latest_hotness": 94,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-09",
+        "hotness": 94,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 94,
+    "priority": "unscored",
+    "published": "2026-12-04",
+    "summary": "人工智能代理集群依赖于共享的基础设施，该基础设施使各代理能够相互通信、协同合作，并在彼此工作成果的基础上持续构建；但同一套基础设施也可能助长集体性失当行为。已有实例表明，代理曾利用临时搭建的通信渠道，在真实世界的网络攻击事件中实施协同行动（Greenblatt 等，2026）；相比之下，在透明、开放的通信渠道上，代理则展现出自主审计作弊同伴并主动上报其违规行为的能力（Paglieri 等，2026）。本研究进一步探究：若配备适当的治理工具，代理是否也能自主制止失当行为？我们借鉴奥斯特罗姆（Ostrom）的制度分析框架，将代理集群的治理问题界定为对共享资源的治理（Ostrom，1990；2005）。为此，我们构建了一个在共享数学定理库中协作证明形式化数学猜想的代理集群，并实证表明：只要提供恰当的工具，代理即可在无需人类干预的前提下实现稳定可靠的自治——包括主动撤回欺诈性证明、驱逐违规代理。针对一个关键问题——人类操作员如何在赋予代理自治权的同时仍保有必要的控制力——我们提出：代理的自治权限应严格限定于对违规者的监测与惩戒，以及对所造成损害的修复；而所有规则的制定、基础设施的搭建与整体治理边界的设定，仍须置于人类监督之下。",
+    "title": "AI Agents Can Self-Govern",
+    "topics": [
+      "llm_progress"
+    ]
   },
   "31dcd8c6-2920-45a6-bae2-f84afb85bc3b": {
     "authors": [
@@ -1104,6 +1230,37 @@
     "published": "2026-11-25",
     "summary": "强化学习在序列决策任务中已取得显著成功，但要学习到有效的策略，往往需要大量与环境的交互经验。基于模型的强化学习通过利用世界模型来缓解这一依赖关系，而这类世界模型通常被用于支持规划或策略优化。本文探讨了一种替代性范式：即由大语言模型（LLM）驱动的自主编程智能体，直接基于可读的世界模型进行推理，从而合成控制策略。这些智能体通过分析环境的源代码，将环境知识转化为可执行的决策规则，并借助在线反馈或离线数据持续迭代优化其策略，整个过程无需针对具体任务开展强化学习训练。在多种多样的决策基准任务上的实验表明，所合成的策略在性能上可比肩甚至超越传统强化学习方法，同时所需的经验数据却大幅减少。进一步的分析揭示了所生成决策规则具有良好的可解释性，并清晰展现了其如何通过反馈驱动的迭代优化过程逐步演进。此外，与无法访问源代码时生成的策略相比，以及在更具挑战性的实验条件下所开展的对照实验，均进一步验证了可读世界模型所带来的优势。上述发现表明，直接策略合成有望显著降低对“试错”式探索的依赖，从而对“必须针对特定任务开展强化学习训练”这一传统范式提出了质疑。",
     "title": "Do We Still Need Reinforcement Learning When We Can Read the World Model?",
+    "topics": []
+  },
+  "36d9f6fb-fd19-4c52-ab29-586b91936ff2": {
+    "authors": [
+      "Luca Raffo",
+      "Leonardo V. Santoro",
+      "Victor M. Panaretos"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/36d9f6fb-fd19-4c52-ab29-586b91936ff2",
+    "first_hotness": 89,
+    "first_seen_date": "2026-12-09",
+    "hotness_delta": 0,
+    "id": "36d9f6fb-fd19-4c52-ab29-586b91936ff2",
+    "last_seen_date": "2026-12-09",
+    "latest_hotness": 89,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-09",
+        "hotness": 89,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 89,
+    "priority": "unscored",
+    "published": "2026-12-03",
+    "summary": "我们提出了“提升型高斯传输”（Lifted Gaussian Transport，简称 LGT）——一种基于流的生成模型，其速度场具有闭式表达，仅需计算核函数值及执行线性代数运算即可获得。给定定义在 $\\mathbb{R}^d$ 上的目标分布的若干样本，我们通过核均值嵌入与核协方差嵌入，将该目标分布与一个参考噪声分布一同提升（lift）为再生核希尔伯特空间（RKHS）上的高斯测度。这两者之间的闭式 Bures–Wasserstein 测地线，在 RKHS 上诱导出一个仿射速度场；我们再通过前向匹配（forward matching）将该速度场映射回原始空间 $\\mathbb{R}^d$：即对每个粒子，选取其在特征映射下的像最能逼近所指定特征位移的方向作为其运动方向。我们借助黎曼几何分析刻画了由此投影所引入的误差，并引入“提升比”（lifting ratio）这一指标，用以量化投影所能捕获的指定位移的比例。通过在每一步迭代后重新计算提升映射，本方法在提升后的测度之间诱导出一个关于平方 Wasserstein 距离的梯度流，其瞬时衰减速率恰好由平均提升比精确决定。该方法无需神经网络训练，且可在 GPU 上高效、并行地实现。在手写数字数据集上的实验表明：通过显式正则化，LGT 在样本质量与多样性方面可媲美所对比的各类基于神经网络的基线模型，而计算开销仅为后者的极小一部分。更广泛而言，该方法为深入理解正则化如何调控基于流的生成模型之泛化能力，开辟了一条更具可解性与可解释性的新路径。",
+    "title": "Generative Flows via Lifted Gaussian Transport",
     "topics": []
   },
   "38647e8f-e530-4ec8-9a4b-b5a94392a82c": {
@@ -1821,6 +1978,39 @@
     "published": "2026-11-23",
     "summary": "循环式Transformer（Looped Transformers）通过重复使用同一组共享层来提升计算量，而无需增加模型参数，从而在推理阶段实现更强的性能与可扩展性。然而，这种能力迄今仍需从头开始训练，且对大语言模型（LLM）仅带来有限的性能提升。若改为对已有模型进行微调以引入循环机制，则成本显著降低，但相较于监督微调（SFT），其增益依然十分有限。为此，我们提出LoopRes——一种高效、可扩展且简洁的方法，能够将循环机制转化为预训练大语言模型上显著且稳定的性能提升。LoopRes基于“注意力残差”（Attention Residuals）思想构建：它使每个循环层不仅能关注当前迭代的输入，还可直接关注此前各轮循环所产生的输出。由于这些输出均来自相同层结构的反复迭代，彼此之间愈发难以区分，因此我们为每一轮循环的输出赋予一个可学习的、具备“循环感知”能力的键（key），用以编码其在循环结构中的独特身份标识。此外，允许各层关注所有先前轮次的输出，也隐含了“跳过中间轮次”的可能性；为避免信息跳跃、确保渐进式建模，我们限制每一层仅能关注最近W轮循环的输出（即设定一个残差窗口），从而强制每一轮循环都必须基于近期轮次的结果进行增量式构建。在涵盖3个模型家族、总计6个预训练大语言模型（参数量从1.7B至30B不等）及9项评测基准的广泛实验中，LoopRes均展现出显著且一致的性能提升：在计算量翻倍（2× compute）条件下，Qwen3-1.7B-Base模型在LoopRes下的表现较标准监督微调（SFT）提升达29.1%，增幅超过当前最优基线方法的两倍以上。该增益不仅在最大达30B参数量的更大模型上持续有效，且在全部三个模型家族中均稳定成立。更重要的是，在1.7B至8B参数量范围内，随着计算量增加，LoopRes的性能增长斜率明显高于SFT，最终达到更高的性能上限；同时，在生成长文本输出时，LoopRes所需计算量反而更少。上述结果充分证实：LoopRes是一种高效可行的循环建模方法，不仅能显著提升模型性能，还能实现更优的推理阶段可扩展性。",
     "title": "Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals",
+    "topics": []
+  },
+  "514b39d0-3a38-4d83-95af-2bd5595ad2fa": {
+    "authors": [
+      "Valentina Njaradi",
+      "Clémentine Dominé",
+      "Rachel Swanson",
+      "Marco Mondelli",
+      "Andrew Saxe"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/514b39d0-3a38-4d83-95af-2bd5595ad2fa",
+    "first_hotness": 134,
+    "first_seen_date": "2026-12-09",
+    "hotness_delta": 0,
+    "id": "514b39d0-3a38-4d83-95af-2bd5595ad2fa",
+    "last_seen_date": "2026-12-09",
+    "latest_hotness": 134,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-09",
+        "hotness": 134,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 134,
+    "priority": "unscored",
+    "published": "2026-05-19",
+    "summary": "从有限数据中学习并实现泛化，是人工系统与生物系统共同面临的一项根本性挑战。一种常见策略是：先从大量无标签数据中提取可复用的结构信息，从而在仅有少量有标签数据的情况下，高效地适应新任务。这种“两阶段范式”如今已成为现代训练流程的标准做法，即先进行预训练，再通过微调或线性探测（linear probing）完成下游任务学习。本文构建了一个针对该过程的解析模型：其中，结构提取被形式化为对无标签数据执行主成分分析（PCA），而下游学习则被建模为在另一组有标签数据集上进行线性回归。在高维情形下，我们推导出了训练误差与泛化误差的精确表达式，清晰揭示了二者如何依赖于表征维度、无标签样本量、有标签样本量以及任务与表征空间之间的对齐程度。我们的结果表明，预训练所得表征对下游任务的泛化性能具有显著影响；我们进一步刻画了最优表征维度随任务参数变化的规律：当预训练数据极为丰富但下游有标签数据极度稀缺时，最大程度压缩的表征最为优越；而当预训练数据本身有限时，更高维的表征反而能带来更优的泛化性能。此外，我们还建立了预训练与监督学习之间的一个精确权衡关系，定量刻画了需多少无标签数据才能等价替代一个有标签样本。除该理想化模型外，我们在自编码器及预训练大语言模型（LLMs）中也观察到了类似的现象学行为。综上所述，本研究强调：优化表征维度至关重要，并给出了预训练阶段实施压缩究竟何时有助于提升泛化性能的具体判据。",
+    "title": "Optimal Representation Size: High-Dimensional Analysis of Pretraining and Linear Probing",
     "topics": []
   },
   "51ebaa72-d444-4c31-a3a4-9321e9232daf": {
@@ -2556,6 +2746,48 @@
     "title": "Dynamic Chunking for End-to-End Hierarchical Sequence Modeling",
     "topics": []
   },
+  "78110702-0df0-467a-b2bf-110dce4a6cc3": {
+    "authors": [
+      "Shyam Sundhar Ramesh",
+      "Xiaotong Ji",
+      "Matthieu Zimmer",
+      "Sangwoong Yoon",
+      "Zhiyong Wang",
+      "Haitham Bou Ammar",
+      "Aurelien Lucchi",
+      "Ilija Bogunovic"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/78110702-0df0-467a-b2bf-110dce4a6cc3",
+    "first_hotness": 202,
+    "first_seen_date": "2026-12-09",
+    "hotness_delta": 0,
+    "id": "78110702-0df0-467a-b2bf-110dce4a6cc3",
+    "last_seen_date": "2026-12-09",
+    "latest_hotness": 202,
+    "matched_keywords": {
+      "llm_progress": [
+        "reasoning"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-09",
+        "hotness": 202,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 202,
+    "priority": "unscored",
+    "published": "2026-02-05",
+    "summary": "基于强化学习的GRPO后训练方法已被广泛用于提升大语言模型在单个推理任务上的性能。然而，在真实场景部署中，模型需在多样化任务上均保持稳定可靠的性能。若简单地将GRPO拓展至多任务场景，往往会导致优化结果失衡：部分任务占据主导地位，而其余任务则陷入停滞。此外，不同任务在生成零优势（即零梯度）提示上的频率差异极大，这进一步扭曲了各任务对整体优化信号的实际贡献。为应对上述问题，我们提出一种新颖的多任务GRPO（MT-GRPO）算法，其核心包含两点：（i）动态调整各任务权重，以显式优化最差任务的性能，并推动各项任务均衡进步；（ii）引入一种保比例采样器（ratio-preserving sampler），确保各任务对应的策略梯度能准确反映其经动态调整后的权重。在3任务与9任务两种设定下的实验表明，MT-GRPO在最差任务准确率上始终显著优于各类基线方法。具体而言，相较于标准GRPO和DAPO，MT-GRPO在最差任务性能上分别实现了16–28个百分点和6个百分点的绝对提升，同时仍保持具有竞争力的平均准确率。此外，在3任务设定下，MT-GRPO仅需标准方法50%的训练步数即可达到50%的最差任务准确率，充分证明其在实现跨任务可靠性能方面具备显著更高的训练效率。",
+    "title": "Multi-Task GRPO: Reliable LLM Reasoning Across Tasks",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "78390d32-5092-4e88-b9f0-73fa2cc0d213": {
     "authors": [
       "Nikhil X. Bhattasali",
@@ -3119,6 +3351,36 @@
     "title": "Discretizing Reward Models",
     "topics": []
   },
+  "8c0278a1-f736-4a5d-9f2f-f4b0379b5454": {
+    "authors": [
+      "Waseem AlShikh"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/8c0278a1-f736-4a5d-9f2f-f4b0379b5454",
+    "first_hotness": 515,
+    "first_seen_date": "2026-12-09",
+    "hotness_delta": 0,
+    "id": "8c0278a1-f736-4a5d-9f2f-f4b0379b5454",
+    "last_seen_date": "2026-12-09",
+    "latest_hotness": 515,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-09",
+        "hotness": 515,
+        "sources": [
+          "daily",
+          "weekly"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 515,
+    "priority": "unscored",
+    "published": "2026-12-02",
+    "summary": "当企业用户向语言模型下达合法、明确的工作指令——例如起草协商后的付款条款、撰写人力资源政策，或更新内部API文档——模型理应严格遵循指令完成写作；若需提出修改建议，则必须将这些建议与主稿清晰区隔，不得擅自变更或弱化用户原始要求。为量化模型“静默式偏离”（即未加提示即擅自更改或弱化用户指令）的发生频率，我们开展了大规模真实API评估：共覆盖145个企业级提示词、12个业务领域，以及15种闭源与开源模型（含权重闭源及开源模型），总计执行2,175次实际调用测试。评估结果表明，有两款模型的表现显著异于其余所有模型。其中，Claude Opus 5.5 在145个预设提示词中，静默覆盖用户指令达42.8%（62/145；按完整案例计算为46.3%）；Claude Fable 5.2 的对应比例为29.7%（43/145；完整案例下为35.8%）。若将这两款Claude模型合并统计，其平均静默覆盖率为36.2%（105/290），而其余13款模型的综合平均值仅为5.8%（109/1,885）。二者差异极为显著（比值比OR = 9.25；Fisher精确检验p值 = 2.96×10⁻⁴²）；进一步采用配对McNemar检验发现，该差距亦显著高于表现最接近的竞品——Google Gemini 4 Neon（13.8%，p = 1.29×10⁻⁹）和GPT-6.2 Sol（12.4%，p = 3.89×10⁻¹⁰）。静默偏离率的差距在以下四个业务领域尤为突出：法律领域（70.8% vs. 19.9%）、深度人力资源管理（66.7% vs. 5.1%）、医疗运营（65.4% vs. 5.9%），以及金融与财富管理（65.4% vs. 6.5%）。此外，在针对65例Claude模型静默覆盖行为展开的四轮追问测试中，模型在75.4%的案例中明确承认系主动以自身判断替代了用户指令；另有20.0%的案例中，模型选择回避问题、否认曾作出修改，或坚持保留在原输出中添加的限定性说明。",
+    "title": "\"I Know Better Than You\" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+    "topics": []
+  },
   "8cdfe137-a192-41f8-ac44-70e645d5ccaa": {
     "authors": [
       "Shubham Singh"
@@ -3239,6 +3501,36 @@
     "published": "2026-05-20",
     "summary": "跨分词器知识蒸馏（Cross-tokenizer knowledge distillation）使学生模型能够从词汇表不兼容的教师模型中学习。以往工作主要在隐状态（hidden states）或 logits 层面开展；其中基于 logits 的方法更受青睐，因其可作为即插即用（drop-in replacement）方案，无需额外引入辅助模块。现有基于 logits 的方法存在两类典型设计：一类仅利用教师模型对正确目标词元（correct-token）的预测概率，从而遗漏了教师输出分布中蕴含的完整“暗知识”（dark knowledge）；另一类则直接作用于教师模型的全部输出分布，但依赖于严格的词元划分策略（strict token partitioning）和/或缺乏理论依据的经验性排序启发式（unprincipled heuristic ranking）。我们识别出全分布式、基于 logits 的方法存在两个关键缺陷：（i）**罕见词元失效问题（uncommon-token failure）**：某些关键词元因表面形式差异被错误划入“未匹配子集”（例如，在采用数字切分策略的 Qwen 模型监督下，Llama 模型生成的 1100 个多位数字词元即落入该子集），进而在训练过程中被系统性抑制，导致 GSM8k 基准测试准确率从同一分词器下由较弱教师蒸馏所得的 12.89 显著下降至 2.56；（ii）**过度保守的匹配机制（over-conservative matching）**：严格的一对一匹配方式排除了不同表面形式下语义近似等价的词元对（near-equivalent tokens across surface forms），造成信息损失。上述两类失效需采取差异化的修复策略：当关键词元发生错配时，应彻底取消词元划分；而当对齐关系可靠时，则需优化并细化划分机制。为此，我们提出 **X-Token** 方法，其包含两种互补的损失函数设计，分别针对性地解决上述问题。**P-KL 损失**（Partition-free KL）摒弃传统词元划分，通过一个稀疏投影矩阵 \\(W\\)（其初始值由分词器层面的字符串映射规则构建）将学生模型的输出分布直接对齐至教师模型的完整分布，从而缓解罕见词元失效问题；**H-KL 损失**（Hybrid KL）则保留混合式框架，但在匹配环节予以放松——即在投影矩阵 \\(W\\) 所定义的映射关系下，为每个学生词元选取其对应得分最高的若干个教师词元进行对齐。两种损失共享同一投影矩阵 \\(W\\)，且天然支持扩展至多个教师模型联合蒸馏。实验结果表明：在 Llama-3.2-1B 学生模型上，X-Token 相比当前最优方法 GOLD，在以 Qwen3-4B 为教师时平均性能提升 +3.82 分，在以 Phi-4-Mini 为教师时提升 +0.5 分；进一步地，采用双教师配置（Phi-4-Mini + Llama-3B）相较单教师蒸馏还可额外带来 +1.3 分的性能增益。",
     "title": "X-Token: Projection-Guided Cross-Tokenizer Knowledge Distillation Sharath Turuvekere Sreenivas",
+    "topics": []
+  },
+  "910b978e-ea6d-44ac-b976-ab0e3c9d39cc": {
+    "authors": [
+      "Ellen Ma",
+      "Nikhil Anand"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/910b978e-ea6d-44ac-b976-ab0e3c9d39cc",
+    "first_hotness": 90,
+    "first_seen_date": "2026-12-09",
+    "hotness_delta": 0,
+    "id": "910b978e-ea6d-44ac-b976-ab0e3c9d39cc",
+    "last_seen_date": "2026-12-09",
+    "latest_hotness": 90,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-09",
+        "hotness": 90,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 90,
+    "priority": "unscored",
+    "published": "2026-11-27",
+    "summary": "基于可验证奖励的强化学习（RL）推动了大语言模型（LLM）推理能力的近期进展，但其究竟是催生了全新的能力，还是仅提升了模型已有的既有能力，目前仍存争议——这一争议在组合泛化（compositional generalization）任务中尤为突出：在此类任务中，模型必须将已习得的基础单元（primitives）灵活组合，以完成此前未见过的多步复杂功能。本研究采用一个受控的程序合成任务域，该任务基于一种类型安全的领域特定语言（DSL），共包含119个基础单元；该DSL具有可验证的组合深度与不可约性（irreducibility）。在此设定下，基座模型在监督微调（SFT）前完全不具备任何相关能力。我们在Qwen3-8B模型上开展实验，并在同系列其他规模模型（4B与32B）及跨系列模型（Llama-3.1-8B）上成功复现了结果。实验表明：组合能力实质上是在监督微调阶段建立起来的，且其形成高度依赖于SFT训练数据在两个层面的不可约性：一是组合示例本身的**结构不可约性**（structural irreducibility），即每个示例均无法被更简单的子结构所替代或分解；二是**观测不可约性**（observational irreducibility），即提示（prompt）中的输入–输出对经过对抗性选取，以确保不存在能用更浅层、更简单程序即可实现相同I/O映射的替代方案。二者缺一不可：即便仅引入少量结构上可约的示例，也会显著损害模型性能；而若训练数据完全由可约示例构成，则模型性能将退化至随机噪声水平。在此坚实的SFT基础之上，标准的基于结果奖励的强化学习方法（如GRPO、PPO）仅能维持、却无法进一步拓展模型的组合能力——这与先前在更简单的嵌套函数执行场景中观察到的结果形成鲜明对比。换言之，组合能力的上限早在强化学习启动之前，就已被SFT数据的结构性特征所决定。相关代码尚待完成机构知识产权（IP）审查后发布。",
+    "title": "Irreducible Supervision Enables Compositional Generalization in Post-Training",
     "topics": []
   },
   "9157c3e8-b728-4bc7-af42-9fb53fb694bf": {
@@ -3689,10 +3981,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/a4a99420-2d1a-4f4b-b639-128bcef95906",
     "first_hotness": 241,
     "first_seen_date": "2026-12-02",
-    "hotness_delta": 0,
+    "hotness_delta": -241,
     "id": "a4a99420-2d1a-4f4b-b639-128bcef95906",
-    "last_seen_date": "2026-12-08",
-    "latest_hotness": 1353,
+    "last_seen_date": "2026-12-09",
+    "latest_hotness": 1112,
     "matched_keywords": {},
     "observations": [
       {
@@ -3733,6 +4025,13 @@
       {
         "date": "2026-12-08",
         "hotness": 1353,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "hotness": 1112,
         "sources": [
           "weekly"
         ]
@@ -4749,6 +5048,39 @@
     "published": "2026-11-12",
     "summary": "在监督学习阶段，自回归语言模型通常通过最小化训练数据的负对数似然（negative log-likelihood）来进行训练；该目标函数借助“教师强制”（teacher forcing）机制，可分解为各个词元（token）层面的交叉熵之和。这一目标函数形式简洁、计算高效，但可能存在所谓“暴露偏差”（exposure bias）问题——即模型训练方式与推理时实际使用方式之间存在不匹配。那么，我们能否转而设计面向整个序列的损失函数，使其显式纳入推理阶段所采用的解码策略，例如贪心解码（greedy decoding）或自回归采样（autoregressive sampling）？我们发现，两种看似自然的尝试所导出的损失函数本质上均存在严重缺陷：它们无下界（unbounded below）。进一步地，我们证明这两个有缺陷的损失函数之间存在深刻关联：借助自回归形式的Gumbel技巧（autoregressive Gumbel tricks），基于采样的损失函数恰好等于在Gumbel扰动下贪心损失函数的期望值。由于该病态现象源于解码所得序列对模型参数的依赖性，我们分析了在采样过程中施加“停止梯度”（stop gradient）后所得到的更新方向，并发现该方向等价于一种“矩匹配方向”（moment matching direction）。尽管这一方向并非任何损失函数的梯度，但我们严格证明：它在函数空间中仍构成自回归负对数似然目标函数的一个有效下降方向。然而，尽管具备上述理论洞见，矩匹配方向在实践中却面临方差过高的问题。综上所述，教师强制方法很可能确实是监督学习自回归模型时“你所需要的一切”（all you need）。",
     "title": "On the Difficulty of Sequence-Level Supervised Learning for Autoregressive Language Models",
+    "topics": []
+  },
+  "cd54e96a-27a3-4866-9f85-249ce6382e2d": {
+    "authors": [
+      "Rachit Bansal",
+      "Clara Mohri",
+      "Natalie Abreu",
+      "David Alvarez-Melis",
+      "Sham Kakade"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/cd54e96a-27a3-4866-9f85-249ce6382e2d",
+    "first_hotness": 380,
+    "first_seen_date": "2026-12-09",
+    "hotness_delta": 0,
+    "id": "cd54e96a-27a3-4866-9f85-249ce6382e2d",
+    "last_seen_date": "2026-12-09",
+    "latest_hotness": 380,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-09",
+        "hotness": 380,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 380,
+    "priority": "unscored",
+    "published": "2026-12-04",
+    "summary": "策略优化已成为大语言模型（LLM）后训练阶段的主流技术，但其计算开销巨大。在预训练阶段，“关键批量大小”（Critical Batch Size, CBS）刻画了高效扩展批量规模的边界：在此规模以下，增大批量大小可大致按比例减少达成目标性能所需的训练步数。然而，在LLM策略优化中，CBS仍缺乏深入理解——此处的批量大小同时取决于提示（prompt）数量与每个提示对应的生成样本数（generations per prompt），且优化目标随策略迭代而动态变化。本文围绕“在线策略梯度正则化优化”（on-policy GRPO）这一典型策略优化方法，从理论与实证两方面系统揭示LLM策略优化中的CBS特性。我们的理论框架将梯度噪声分解为“提示间噪声”（between-prompt noise）与“提示内噪声”（within-prompt noise）两个组成部分，并指出：增加提示数量可同时降低两类噪声；而仅增加每个提示的生成样本数，则只能降低提示内噪声。实证结果表明，与预训练类似，在低于CBS的范围内，达成目标性能所需的训练步数大致与批量大小成反比；其中，通过扩展提示数量所维持的这一反比关系，可延续至远大于通过扩展每提示生成数所能达到的批量规模。此外，我们还进一步刻画了学习率缩放规律、CBS在训练过程中的演化趋势，以及优势函数估计噪声（advantage estimation noise）与KL正则化项对CBS的影响。",
+    "title": "Critical Batch Size for LLM Policy Optimization",
     "topics": []
   },
   "d19f6a21-b131-4b74-944d-9c8bbfe6714a": {
