@@ -100234,7 +100234,7 @@
     "content_hash": "8c307c5043e2f4a2ef68f92fe66c256cfb4e06d543c105bb3f7c50a9c42fc718",
     "first_seen_date": "2026-12-09",
     "last_reported_date": "2026-12-09",
-    "last_seen_date": "2026-12-09",
+    "last_seen_date": "2026-12-10",
     "latest_version": 1,
     "primary_category": "q-fin.PM",
     "priority": "unscored",
@@ -100838,5 +100838,719 @@
       "llm_progress"
     ],
     "updated": "2026-12-08T18:56:50Z"
+  },
+  "2612.15145": {
+    "authors": [
+      "Florian Heinrichs",
+      "Martin Schumann"
+    ],
+    "canonical_id": "2612.15145",
+    "categories": [
+      "econ.EM"
+    ],
+    "content_hash": "a1193588ec823367ff5fa6a450ab996f152f6c7df3ed699e54b33a11bdc43d97",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "econ.EM",
+    "priority": "unscored",
+    "published": "2026-12-09T15:26:22Z",
+    "report_count": 1,
+    "title": "Functional Difference-in-Differences",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-09T15:26:22Z"
+  },
+  "2612.15204": {
+    "authors": [
+      "Jan Ditzen",
+      "Christina Maschmann",
+      "Ovidijus Stauskas"
+    ],
+    "canonical_id": "2612.15204",
+    "categories": [
+      "econ.EM"
+    ],
+    "content_hash": "ea74cd3ab571a9d97ff097af7aa8f49b8d0283a74ac7f5711f10e9ec2c3ad343",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "econ.EM",
+    "priority": "unscored",
+    "published": "2026-12-09T15:57:55Z",
+    "report_count": 1,
+    "title": "Joint Selection of Cross-Section Averages and Predictors in Factor-Augmented Forecasts",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-09T15:57:55Z"
+  },
+  "2612.15362": {
+    "authors": [
+      "Giovanni S. Franco",
+      "Felipe Mahlow",
+      "Rafael Simões do Carmo",
+      "Pedro M. Prado",
+      "Renato Dias de Souza",
+      "Felipe Fernandes Fanchini"
+    ],
+    "canonical_id": "2612.15362",
+    "categories": [
+      "quant-ph",
+      "cs.AI"
+    ],
+    "content_hash": "a7fce68e84466f4ff1f0b15da260f77adb36b5def4afebd321eda24616c6b19b",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "quant-ph",
+    "priority": "unscored",
+    "published": "2026-12-09T17:44:03Z",
+    "report_count": 1,
+    "title": "Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-09T17:44:03Z"
+  },
+  "2612.15367": {
+    "authors": [
+      "Jinhao Chen",
+      "Xinyu Li",
+      "Qinyi Jiang",
+      "Tianyu Wo"
+    ],
+    "canonical_id": "2612.15367",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "c4268b972732cabc3c8c27c2bf7d3f915a4eb17497258e6a41eb718807e1595e",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-09T17:45:27Z",
+    "report_count": 1,
+    "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T17:45:27Z"
+  },
+  "2612.15369": {
+    "authors": [
+      "Di Zhu",
+      "Zihan Chen",
+      "Lei Nico Zheng"
+    ],
+    "canonical_id": "2612.15369",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG",
+      "cs.MA"
+    ],
+    "content_hash": "4f58156819203e13f7a8ced9def582a641aaca1de018faeb876de7f1f668f3a7",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-09T17:46:54Z",
+    "report_count": 1,
+    "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T17:46:54Z"
+  },
+  "2612.15377": {
+    "authors": [
+      "Jie Chu",
+      "Ying Wen",
+      "Muning Wen"
+    ],
+    "canonical_id": "2612.15377",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "651d8091ac8292d5593a3af3ba6aff8a1de731b471430142bbd016a4a41c10f4",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-09T17:51:22Z",
+    "report_count": 1,
+    "title": "SpectroBench: Can Vision-Language Models Read and Draw Voice?",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-09T17:51:22Z"
+  },
+  "2612.15379": {
+    "authors": [
+      "Swastik Bhattacharya",
+      "Dipali Jain",
+      "Amisha Srivastava",
+      "Shamik Kundu",
+      "Sanjay Das",
+      "Samit Shahnawaz Miftah",
+      "Arnab Raha",
+      "Kanad Basu"
+    ],
+    "canonical_id": "2612.15379",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.AR"
+    ],
+    "content_hash": "58b04c04fbb522df5df5509e582696995e17c944095432c57fe43efe1b57106b",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-09T17:52:40Z",
+    "report_count": 1,
+    "title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T17:52:40Z"
+  },
+  "2612.15388": {
+    "authors": [
+      "Shiwali Mohan",
+      "Nate Derbinsky"
+    ],
+    "canonical_id": "2612.15388",
+    "categories": [
+      "cs.AI",
+      "cs.SC"
+    ],
+    "content_hash": "cd75ffe3f8a2e782448daae8db8cde935df263799edc1ea87ce5c814aeeb1d21",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-09T17:57:29Z",
+    "report_count": 1,
+    "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T17:57:29Z"
+  },
+  "2612.15391": {
+    "authors": [
+      "Mohammed Ayalew Belay",
+      "Amirshayan Haghipour"
+    ],
+    "canonical_id": "2612.15391",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "9c345d5abc30772c0bc0201fce20bc1cc9cb32aecd15b575c8b20ff6e9adb40d",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-09T18:00:19Z",
+    "report_count": 1,
+    "title": "Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:00:19Z"
+  },
+  "2612.15395": {
+    "authors": [
+      "Avinash Goutham Aluguvelly"
+    ],
+    "canonical_id": "2612.15395",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "49e80eb5b3da34823a203f247a47b6cdc36f3921e078af3184e9a99bfd4fd760",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-09T18:06:25Z",
+    "report_count": 1,
+    "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:06:25Z"
+  },
+  "2612.15396": {
+    "authors": [
+      "Luis Vasquez-Reina"
+    ],
+    "canonical_id": "2612.15396",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "d4babb11545a63a86674618b6c9343c1e3109c449f0d0321f652b42a30a0fb96",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-09T18:06:55Z",
+    "report_count": 1,
+    "title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:06:55Z"
+  },
+  "2612.15402": {
+    "authors": [
+      "Ruoxi Liu",
+      "Philipp Koehn"
+    ],
+    "canonical_id": "2612.15402",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "a6ed96b329adf6a54409a00eada4459b03ed19a6149181a749c5935b4d240164",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-09T18:11:18Z",
+    "report_count": 1,
+    "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:11:18Z"
+  },
+  "2612.15405": {
+    "authors": [
+      "Mohamed Seif",
+      "Radwa Sultan"
+    ],
+    "canonical_id": "2612.15405",
+    "categories": [
+      "cs.IT",
+      "cs.ET",
+      "cs.LG"
+    ],
+    "content_hash": "6b13d61d207537a2a0bca41800eaacf718111773d5cb9b190e818d8f8a65d046",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.IT",
+    "priority": "unscored",
+    "published": "2026-12-09T18:13:21Z",
+    "report_count": 1,
+    "title": "On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-09T18:13:21Z"
+  },
+  "2612.15411": {
+    "authors": [
+      "Sourish Dey"
+    ],
+    "canonical_id": "2612.15411",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "43347b89c63082ca71c34e1e7d1f18b9f9fa898f7a538cad22a7cbc8233ae06e",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-09T18:15:47Z",
+    "report_count": 1,
+    "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:15:47Z"
+  },
+  "2612.15417": {
+    "authors": [
+      "Yixuan Wang",
+      "Yujie Tang",
+      "Guannan He"
+    ],
+    "canonical_id": "2612.15417",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "51ead2ed3c38e48c055d58a7f92033edded6e0a3da9fa27f0fb40b0f02506ded",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-09T18:19:53Z",
+    "report_count": 1,
+    "title": "A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:19:53Z"
+  },
+  "2612.15424": {
+    "authors": [
+      "Yuanhao Ban",
+      "Hengguang Zhou",
+      "Jiaqi Feng",
+      "Xiaohuan Pei",
+      "Justin Cui",
+      "Cho-Jui Hsieh"
+    ],
+    "canonical_id": "2612.15424",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "8dd9e456d01975e8e7d5f53a12a3f40156d000b349d59a9e5e4718851d2c7a7a",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-09T18:24:07Z",
+    "report_count": 1,
+    "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:24:07Z"
+  },
+  "2612.15426": {
+    "authors": [
+      "Melis Ocal",
+      "Alexander Timans",
+      "Putri A. van der Linden",
+      "Christian A. Naesseth",
+      "Eric Nalisnick",
+      "Sezer Karaoglu",
+      "Theo Gevers"
+    ],
+    "canonical_id": "2612.15426",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "content_hash": "62f1d84bf923f6f61d5c162880954242a3f5dcdae549037183d337591b76e26f",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-09T18:27:21Z",
+    "report_count": 1,
+    "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:27:21Z"
+  },
+  "2612.15428": {
+    "authors": [
+      "Yong-Hyun Park",
+      "Guande He",
+      "Jiatao Gu",
+      "Xun Huang"
+    ],
+    "canonical_id": "2612.15428",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "content_hash": "8cf083600e3fe74e1ee2c45b97ae696e4029316ec55cbf58e2814f75b8c3a023",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-09T18:29:36Z",
+    "report_count": 1,
+    "title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-09T18:29:36Z"
+  },
+  "2612.15449": {
+    "authors": [
+      "Md Mizanur Rahaman Nayan",
+      "Azad J Naeemi"
+    ],
+    "canonical_id": "2612.15449",
+    "categories": [
+      "cs.LG",
+      "cs.AR"
+    ],
+    "content_hash": "12729f75538527616c036f2d5631e9da58861122c070db387590f1029daadf7f",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-09T18:43:20Z",
+    "report_count": 1,
+    "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:43:20Z"
+  },
+  "2612.15466": {
+    "authors": [
+      "Hongzhou Lin",
+      "Mikhail Belkin"
+    ],
+    "canonical_id": "2612.15466",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "28a99b4c88ed00d5924ada2c7bbd8c0a3561a4eba38a3b31f120a7973cfbde62",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-09T18:50:10Z",
+    "report_count": 1,
+    "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:50:10Z"
+  },
+  "2612.15467": {
+    "authors": [
+      "Yongjun He",
+      "Boran Han",
+      "Annan Yu",
+      "Yu Huang",
+      "Xiyuan Zhang",
+      "Bernie Wang",
+      "Shuai Zhang"
+    ],
+    "canonical_id": "2612.15467",
+    "categories": [
+      "cs.LG",
+      "cs.DC"
+    ],
+    "content_hash": "447d6f500d1b0f9b1fe15ab7013f445fc3ad536348358004c685e60ac5e3f3ec",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-09T18:50:22Z",
+    "report_count": 1,
+    "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-09T18:50:22Z"
+  },
+  "2612.15470": {
+    "authors": [
+      "Xvyuan Liu",
+      "Honglin Zhang",
+      "Zhiheng Zheng",
+      "Zhaolu Wang",
+      "Zhuohang Li",
+      "Jingbo Xu",
+      "Yuwei Du",
+      "Jianjie Fang",
+      "Xin Zhang",
+      "Rongze Tang",
+      "Wentao Jiang",
+      "Zinuo Zhang",
+      "Changxi Wen",
+      "Xinchang Zhang",
+      "Zekai Chen",
+      "Lihong Wang",
+      "Liangwei Qin",
+      "Yiping Ma",
+      "Shuohang Zhang",
+      "Haisheng Su",
+      "Fengli Xu",
+      "Chen Gao",
+      "Wei Wu",
+      "Yong Li"
+    ],
+    "canonical_id": "2612.15470",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "content_hash": "82bfa69c2a852500ad9300323440ba0ea7e56a2b7e7449feb3f611e4b9fb4be3",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-09T18:51:44Z",
+    "report_count": 1,
+    "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:51:44Z"
+  },
+  "2612.15475": {
+    "authors": [
+      "Nidhal Jegham",
+      "Chan Young Koh",
+      "Boris Gamazaychikov",
+      "Sasha Luccioni"
+    ],
+    "canonical_id": "2612.15475",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "e8d3e1bb444f9478837a4bdd5a7cdac4243482fa0fc46a5755ee19e720e77312",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-09T18:54:52Z",
+    "report_count": 1,
+    "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-09T18:54:52Z"
+  },
+  "2612.15487": {
+    "authors": [
+      "Congrong Xu",
+      "Siyuan Bian",
+      "Jun Gao"
+    ],
+    "canonical_id": "2612.15487",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR"
+    ],
+    "content_hash": "cf2276335f47ed9393685fbd831a8ba004425852d4050607a36e8a1166c370bc",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-09T18:58:34Z",
+    "report_count": 1,
+    "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:58:34Z"
+  },
+  "2612.15488": {
+    "authors": [
+      "Tianze Jiang",
+      "Dayal Singh Kalra",
+      "Dhruva Karkada",
+      "Ethan Lake",
+      "Noam Levi",
+      "Boris Shigida",
+      "Sanae Lotfi",
+      "Andrey Gromov"
+    ],
+    "canonical_id": "2612.15488",
+    "categories": [
+      "cs.AI",
+      "cond-mat.dis-nn",
+      "cs.LG",
+      "cs.MA"
+    ],
+    "content_hash": "5423f0c7a7b5af3104a057cdf31da7b4b9dc7e5da3e43bdde6dbbbe8d17389f8",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-09T18:59:03Z",
+    "report_count": 1,
+    "title": "On the science of autonomous research and discovery I",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:59:03Z"
+  },
+  "2612.15491": {
+    "authors": [
+      "Yunjae Won",
+      "Hyeonbin Hwang",
+      "Minjoon Seo",
+      "Seong Joon Oh"
+    ],
+    "canonical_id": "2612.15491",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "89488a36b046290859d20cc35348fb4e823fc6701544f9b0026af792ea7aef14",
+    "first_seen_date": "2026-12-10",
+    "last_reported_date": "2026-12-10",
+    "last_seen_date": "2026-12-10",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-09T18:59:52Z",
+    "report_count": 1,
+    "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-09T18:59:52Z"
   }
 }
