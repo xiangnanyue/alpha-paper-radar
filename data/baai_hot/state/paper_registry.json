@@ -243,6 +243,35 @@
     "title": "GitFarm: Git as a Service for Large-Scale Monorepos",
     "topics": []
   },
+  "0dadfa18-6182-4a2f-a966-aec7e9edb25f": {
+    "authors": [
+      "Sebastien Krier"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/0dadfa18-6182-4a2f-a966-aec7e9edb25f",
+    "first_hotness": 237,
+    "first_seen_date": "2026-12-13",
+    "hotness_delta": 0,
+    "id": "0dadfa18-6182-4a2f-a966-aec7e9edb25f",
+    "last_seen_date": "2026-12-13",
+    "latest_hotness": 237,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-13",
+        "hotness": 237,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 237,
+    "priority": "unscored",
+    "published": "2026-12-02",
+    "summary": "当前关于人工智能安全、经济学与治理的大量研究与讨论，仍深受近几十年来所形成的概念体系与术语词汇的深刻影响。然而，这种主流本体论（ontology）有时会引导研究者将人工智能系统类比为具有类生物或类外星智慧的生命体，抑或将其视作单一、统一的理性行动主体。尽管此类隐喻在某些情境下确有启发价值，但它们往往不自觉地引入了若干关于人工智能系统本质的预设前提，从而扭曲了对风险的建模、对经济影响的分析以及对治理路径的设计。本文深入剖析了K. 埃里克·德雷克斯勒（K. Eric Drexler）提出的“综合性人工智能服务”（Comprehensive AI Services）框架，他与马克·S·米勒（Mark S. Miller）合作发展的“阿哥里克开放式系统”（agoric open systems）理论，以及更广泛关联的制度经济学、认知科学、模块化工程学和进化生物学等领域的相关学术成果。本文旨在阐明并发展一种替代性本体论：该本体论将“智能”视作一种可供调用与整合的资源，而非一个需与之共存或竞争的独立物种。笔者主张，当代人工智能系统更宜被理解为由众多模块化、任务边界清晰的服务所构成的生态体系；正如制度及其他复杂系统一样，这一理解赋予开发者远超当前普遍认知的调控能力——例如，可通过多智能体分段部署、由运行环境（harnesses）所强制实施的抽象边界，以及迭代式系统工程方法实现有效管控。在此基础上，本文重新审视若干经典概念，包括“单一体”（singleton）、工具性趋同（instrumental convergence）、偏好稳定性（preference stability）、进化式竞争（evolutionary competition）、递归式自我改进（recursive self-improvement），以及所谓“解决”对齐问题（“solving” alignment）。本文最终指出：一种以工程实践与制度设计为中心的本体论，不仅能更准确地刻画前沿人工智能的实际运行逻辑，而且天然地为人类保留了远较其他本体论更为广阔、更具实质意义的治理主导权与能动空间。",
+    "title": "Intelligence as a Resource",
+    "topics": []
+  },
   "0eb5b606-5523-46db-849c-9f565bc9156e": {
     "authors": [
       "Jingang Qu",
@@ -526,6 +555,43 @@
     "title": "From joint attention to shared symbols: A free-energy principle account",
     "topics": []
   },
+  "198a107c-8b61-4c93-8370-5a296e6c72dc": {
+    "authors": [
+      "Hiromu Nishiuchi",
+      "Tazro Ohta"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/198a107c-8b61-4c93-8370-5a296e6c72dc",
+    "first_hotness": 634,
+    "first_seen_date": "2026-12-13",
+    "hotness_delta": 0,
+    "id": "198a107c-8b61-4c93-8370-5a296e6c72dc",
+    "last_seen_date": "2026-12-13",
+    "latest_hotness": 634,
+    "matched_keywords": {
+      "deep_learning_sota": [
+        "mixture-of-experts"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-13",
+        "hotness": 634,
+        "sources": [
+          "daily",
+          "weekly"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 634,
+    "priority": "unscored",
+    "published": "2026-12-09",
+    "summary": "Qwen3.8-Flash-Next 混合专家（MoE）模型的 188 GB 8 位量化版本，其体积已超出 DGX Spark 平台所配备的 128 GB 统一内存容量。尽管每个输入词元（token）仅需激活全部专家中的一小部分，但若从固态硬盘（SSD）按需加载这些专家，则极易导致 GPU 处于空闲等待状态。此外，CPU 与 GPU 共享 DRAM 带宽；若在 DRAM 中为同一专家保留第二份副本，便会挤占其他专家的缓存空间。为此，我们在 Strata 推理引擎中实现了“单副本专家分层存储”（single-copy expert tier）机制：在解码过程中，每个已被缓存的专家仅占用 DRAM 中一个固定位置，GPU 则直接对所有被路由到的专家执行计算；与此同时，当 GPU 正在计算某一层中驻留于 DRAM 的专家时，系统即通过非缓冲式读取（unbuffered reads），将尚未载入的专家直接从 SSD 加载至主机端已注册的内存槽位（registered host slots）——这些槽位可被 GPU 原地读取、无需额外拷贝；更进一步，下一层的专家路由预测会提前一个网络层启动，从而预先触发对应专家的加载操作。在专家驻留率（resident rate）达 60% 且启用多词元预测（Multi-Token Prediction, MTP）草稿机制的条件下，本分层方案实现了解码吞吐量 30.0 词元/秒；若关闭 MTP 草稿，则吞吐量降至 17.6 词元/秒，此时显存与内存合计占用为 82 GiB。作为对比，在相同内存占用水平（86 GiB）下，我们测试了当前最快的精确推理版 Strata 0.2.6 配置（强制启用非缓冲式读取）：启用 MTP 时吞吐量为 11.6 词元/秒，未启用时为 10.2 词元/秒；而 llama.cpp 在 CPU 上全量计算所有专家（即不依赖专家卸载或分层加载）时，借助其自有的 MTP 草稿机制仅达到 8.8 词元/秒，关闭草稿后则进一步下降至 5.2 词元/秒。我们在六组不同提示（prompt）上各运行两次，结果表明：全部六种分层配置所生成的输出文本字符串，均与“专家驻留率 45% 且完全禁用 MTP 草稿”的基准运行结果完全一致。此外，我们还移除了 Strata 验证窗口（verification window）中一项原有设计限制——该限制曾导致部分 MTP 草稿未能命中（missed）的专家被转发至 CPU 执行；同时，我们系统刻画了 GB10 硬件平台的内存数据通路特性，并实测量化了专家路由过程中的局部性（routing locality），该局部性从根本上界定了专家缓存的有效性与最优规模。",
+    "title": "Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model on a 128 GB GPU Workstation",
+    "topics": [
+      "deep_learning_sota"
+    ]
+  },
   "1b3b404d-73d9-4b55-b634-fad15c86789f": {
     "authors": [
       "Michael Gastegger",
@@ -727,6 +793,37 @@
     "published": "2026-11-23",
     "summary": "长期以来，Android 内核一直深受上游 Linux 主线内核补丁传播缓慢之苦，相关修复往往远晚于常规 Linux 发行版抵达终端设备。直至近期，这一延迟在很大程度上仍仅被视为补丁管理问题；而随着大语言模型（LLM）智能体能力的快速提升，它正日益演变为一个可被主动利用的安全威胁：公开的上游补丁如今可直接作为蓝图，用于在下游设备完成修复之前，快速构建出可实际运行的“n日漏洞”（n-day）利用程序。为端到端验证这一威胁，我们构建了一条自动化流水线：该流水线首先筛选上游 Linux 补丁，继而在 Android 目标设备上复现内存安全类漏洞，并驱动一个 LLM 智能体，从不受信任的应用程序出发，自主构造本地提权（LPE）利用代码。在涵盖 33 个月内报告的 152 个候选 CVE 的测试中，我们成功复现了其中 38 个漏洞，并在真实生产环境防护措施下生成了 17 个经独立验证有效的利用程序。整个利用过程耗时中位数为 14.3 小时（以智能体运行时间计），API 调用成本中位数为 321 美元，利用成功率中位数达 90%；在面向 Pixel 9 和 Pixel 10 设备开展的 14 次试验中，有 12 次取得成功。值得注意的是，该流水线所依赖的全部模型均为公开可得、开箱即用的商用模型。更令人意外的是，在这 17 个被成功利用的 CVE 中，仅有 3 个曾出现在 Android 安全公告（Android Security Bulletin）中，表明业界对上游补丁中究竟有哪些真正修复了影响 Android 内核的安全漏洞，尚缺乏足够可见性。而这 17 个 CVE 对应的上游补丁，抵达 Pixel 设备的中位延迟高达 181 天。综上所述，这些结果揭示了一种严峻的攻防不对称性：攻击者正日益具备在数小时内完成自动化利用的能力，而防御方识别漏洞并部署修复方案的过程，却仍停留在以数月为单位的时间尺度上。",
     "title": "Aftershock: Yesterday's Linux Kernel Bugs, Tomorrow's Android Exploits",
+    "topics": []
+  },
+  "1e66d84c-dd1e-44b4-91ec-25156e8ffb95": {
+    "authors": [
+      "Wataru Nakata",
+      "Yuki Saito",
+      "Hiroshi Saruwatari"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/1e66d84c-dd1e-44b4-91ec-25156e8ffb95",
+    "first_hotness": 126,
+    "first_seen_date": "2026-12-13",
+    "hotness_delta": 0,
+    "id": "1e66d84c-dd1e-44b4-91ec-25156e8ffb95",
+    "last_seen_date": "2026-12-13",
+    "latest_hotness": 126,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-13",
+        "hotness": 126,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 126,
+    "priority": "unscored",
+    "published": "2026-12-10",
+    "summary": "口语对话建模需要干净的、按说话人分离的音频。然而，从真实场景下的单声道录音中采集此类数据极具挑战性。这不仅是因为语音本身往往存在失真，更在于说话人数目通常未知。因此，要从这类录音中提取出每位说话人各自清晰纯净的音频，我们需要一种语音分离与重建模型，该模型必须对真实场景下说话人数未知的录音具备强鲁棒性。为此，我们提出了MT-Sidon模型。MT-Sidon在语音重建模型Sidon的基础上进行了扩展，实现了由说话人活动状态引导的联合目标语音提取与重建；其中，说话人活动状态由声纹分割（说话人日志）模型进行估计。为实现这一目标，我们引入了“说话人核”（speaker kernels），使其根据所估计的说话人活动状态来调控语音重建模型，从而在每次前向传播过程中仅重建一位说话人的语音轨道。我们在多项任务上对MT-Sidon进行了评估，涵盖单说话人语音重建，直至多说话人对话中的语音提取。实验结果表明：在单说话人语音重建任务上，MT-Sidon性能达到同类方法的先进水平；而在多说话人对话中的语音提取任务上，其性能较以往方法显著提升。",
+    "title": "MT-Sidon: Speaker-Activity-Guided Joint Target Speech Extraction and Restoration",
     "topics": []
   },
   "1f4aaa06-af3c-4364-abc2-b7019a2d7666": {
@@ -956,6 +1053,49 @@
     "summary": "受物理学启发的力场可与生成式机器学习模型相互补充，从而在训练分布之外展现出更优的泛化能力。然而，这类力场通常计算耗时较长，且其导数难以无缝集成到机器学习框架中。为此，我们推出了 tmol——一个原生支持 GPU 加速、基于 PyTorch 构建的开源库，实现了当前最先进的 RosettaGenFF 力场。tmol 支持高效批量化的可微分打分（differentiable scoring）以及全结构优化（whole-structure refinement），在批处理模式下最高可实现 362 倍的吞吐量提升。当将其作为奖励函数应用于生成式蛋白质设计任务时，tmol 能显著提升所设计蛋白界面处的氢键数量及水桥数量。",
     "title": "tmol: a GPU-accelerated implementation of the Rosetta energy function for machine learning",
     "topics": []
+  },
+  "22db5ac7-d502-451e-9601-aed20bcac7f0": {
+    "authors": [
+      "Sayash Kapoor",
+      "Benedikt Stroebl",
+      "Zachary S. Siegel",
+      "Nitya Nadgir",
+      "Arvind Narayanan"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/22db5ac7-d502-451e-9601-aed20bcac7f0",
+    "first_hotness": 63,
+    "first_seen_date": "2026-12-13",
+    "hotness_delta": 0,
+    "id": "22db5ac7-d502-451e-9601-aed20bcac7f0",
+    "last_seen_date": "2026-12-13",
+    "latest_hotness": 63,
+    "matched_keywords": {
+      "deep_learning_sota": [
+        "sota"
+      ],
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-13",
+        "hotness": 63,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 63,
+    "priority": "unscored",
+    "published": "2024-07-01",
+    "summary": "AI代理是一个令人兴奋的新研究方向，代理开发是由基准驱动的。我们对当前代理基准和评估实践的分析揭示了几个缺点，这些缺点阻碍了它们在实际应用中的有用性。首先，它们过于狭窄，只关注准确性，而忽略了其他指标。因此，SOTA代理人是不必要的复杂和昂贵的，社区已经对准确性提高的来源做出了错误的结论。我们除了关注准确性外，还关注成本，从而激发了共同优化这两个指标的新目标。我们设计和实现了这样的优化，展示了它在保持准确性的同时极大地降低了成本的潜力。其次，模型和下游开发人员的基准需求已经混淆，很难确定哪个代理最适合特定的应用。第三，许多代理基准测试集不足，有时甚至没有。这导致代理人很脆弱，因为它们采取捷径并以各种方式过度拟合基准测试。我们提出了一个有原则的框架来避免过度拟合。最后，评估实践缺乏标准化，导致普遍缺乏可重复性。我们希望我们介绍的解决这些缺点的步骤将推动开发出在实际应用中有用而不仅仅是在基准测试中准确的代理。",
+    "title": "AI Agents That Matter",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ]
   },
   "2a13362b-1b49-4848-8d76-638beb432a9f": {
     "authors": [
@@ -3258,6 +3398,38 @@
       "llm_progress"
     ]
   },
+  "76f9272c-ba2a-4f8b-a27e-9b489f609833": {
+    "authors": [
+      "Slava Elizarov",
+      "Alexey Bokhovkin",
+      "Konstantinos Tertikas",
+      "Mehmet Kerim Yucel"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/76f9272c-ba2a-4f8b-a27e-9b489f609833",
+    "first_hotness": 64,
+    "first_seen_date": "2026-12-13",
+    "hotness_delta": 0,
+    "id": "76f9272c-ba2a-4f8b-a27e-9b489f609833",
+    "last_seen_date": "2026-12-13",
+    "latest_hotness": 64,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-13",
+        "hotness": 64,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 64,
+    "priority": "unscored",
+    "published": "2026-12-04",
+    "summary": "AI生成的3D资产在视觉上看似合理，但在图形渲染管线中却存在结构性缺陷。当前主流的生成方法直接在三维空间中定义几何形状，导致邻近表面发生错误融合（例如夹克与躯干粘连、手掌与口袋粘连），同时展开后的UV映射图则碎裂为数百个互不相连的片段。而若将曲面直接定义在其UV图集（UV atlas）之上，则可天然规避上述两类问题：既无需进行UV展开操作，又可保证同一UV图表（chart）内相邻的像素点，在三维表面上也必然彼此邻接。然而，此前基于图集的生成方法将该曲面存储于离散的像素网格之上，不仅造成细节丢失，更使得各UV图表之间的边界无法自然衔接。为此，我们提出AtlasField——一种融合了三维空间生成器所具备的高视觉保真度与连续性，以及图集式生成器所具备的强可编辑性的新方法。AtlasField将几何结构、外观属性及图表支撑区域统一建模为定义在UV图集上的连续场，并引入一种基于度量的边界过渡映射（boundary transition map），以无缝连接图集中的各类裁剪边界（atlas cuts）。进一步地，借助度量引导的网格化（metric-guided meshing）技术，可将该连续场高效转化为三角网格，且完整保留其原生UV坐标。由于Chamfer距离仅比对点云位置，无法识别表面连接关系的错误（如本应分离的表面被错误粘连，或本应连通的表面被错误割裂），我们提出一组面向表面结构的评估指标：错误连接率（false-connection rate）、错误断开率（false-disconnection rate）以及配对测地线形变（paired geodesic distortion）。在重建实验中，我们的自编码器模型AtlasField-VAE表现优异：其错误连接率低于1%（即应保持分离的点对中，被错误合并的比例不足1%），而主流三维空间模型的该指标则高达80%以上；其错误断开率亦低于1%（即应保持连通的点对中，被错误割裂的比例不足1%），而基于光栅化图集（raster-atlas）的方法则超过50%。与此同时，AtlasField-VAE在Chamfer距离上与性能最优的三维空间自编码器相当，并在纹理重建保真度方面于所有对比方法中位居第一。此外，我们还训练了一个基于AtlasField的端到端生成器。该生成器在渲染图像质量上可与当前领先的3D生成模型相媲美，且从单张输入图像生成带纹理网格的速度较基线方法快1.5至5倍。其所生成的资产天然具备完整的UV图集与可分离部件，因此用户可直接对其进行重绘纹理（retexturing）或拆解部件（taking apart），全程无需执行UV展开或语义分割等繁琐操作。",
+    "title": "AtlasField: Learning Textured 3D Assets as Continuous Atlases",
+    "topics": []
+  },
   "77a0c8d0-bfb3-4a74-b6cd-54a2dbfdcdef": {
     "authors": [
       "Sukjun Hwang",
@@ -3515,6 +3687,44 @@
     "title": "Decoding Looped Transformers Better for (Almost) Free",
     "topics": []
   },
+  "7a9b9910-435a-4cc4-b4ba-64c285a8ef7a": {
+    "authors": [
+      "Daniel Zou",
+      "Shalin Jain",
+      "Xianghui Xie",
+      "Ziqiang Huang",
+      "Hang Qiu",
+      "Umar Iqbal",
+      "Jiefeng Li",
+      "Jingrui Yu",
+      "Aleksandr Efitorov",
+      "Xinghao Zhu"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/7a9b9910-435a-4cc4-b4ba-64c285a8ef7a",
+    "first_hotness": 164,
+    "first_seen_date": "2026-12-13",
+    "hotness_delta": 0,
+    "id": "7a9b9910-435a-4cc4-b4ba-64c285a8ef7a",
+    "last_seen_date": "2026-12-13",
+    "latest_hotness": 164,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-13",
+        "hotness": 164,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 164,
+    "priority": "unscored",
+    "published": "2026-12-09",
+    "summary": "要学习重建、预测和模仿人体与物体的交互（HOI），需要能够记录人体与物体双方运动过程的四维（4D）数据。然而，现有的4D HOI数据集规模普遍较小，原因在于其严重依赖动作捕捉标记点、可穿戴传感器或人工标注。为此，我们推出了FORM-HOI——一个大规模、无需标记点亦无需可穿戴传感器的4D HOI数据集：该数据集包含50名受试者与96种日常物体交互的多视角立体视频，总时长达43.6小时。我们设计了一套全自动标注流程，通过融合各视角下视觉基础模型的预测结果，生成完整的人体全身运动序列及具有真实尺度的物体六自由度（6-DoF）轨迹。随后，借助自动化质量检查机制并辅以轻量级人工复核，系统可精准识别并标记出标注失败的片段，且全程不修改任何姿态估计结果。与基于标记点的动作捕捉系统相比，本数据集的标注精度可达厘米级。进一步地，我们将所采集的交互动作重定向至人形机器人，并在物理仿真环境中学习行走-操作协同策略（loco-manipulation policies），最终成功为全部96种物体生成了可行的策略轨迹。使用FORM-HOI进行训练，显著提升了现有4D HOI重建与运动预测方法的跨域泛化能力；同时也大幅增强了人形机器人策略学习的可靠性。项目主页：https://nvidia-isaac.github.io/FORM-HOI/",
+    "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+    "topics": []
+  },
   "7b24fa17-2c55-4273-9572-31dd18410abc": {
     "authors": [
       "DeepSeek-AI",
@@ -3551,6 +3761,44 @@
     "published": "2024-12-27",
     "summary": "我们推出了DeepSeek-V3，这是一个强大的专家混合（MoE）语言模型，总参数量为6710亿，每个token激活的参数量为370亿。为了实现高效的推理和成本效益的训练，DeepSeek-V3采用了多头潜在注意力（MLA）和DeepSeekMoE架构，这些架构在DeepSeek-V2中已经得到了充分验证。此外，DeepSeek-V3首创了一种无需辅助损失的负载均衡策略，并设定了多token预测的训练目标以提升性能。我们在14.8万亿个多样且高质量的token上预训练了DeepSeek-V3，随后通过监督微调和强化学习阶段充分发挥其潜力。全面评估表明，DeepSeek-V3的表现优于其他开源模型，并且达到了与领先的闭源模型相当的性能。尽管性能出色，DeepSeek-V3的完整训练仅需2,788,000 H800 GPU小时。此外，其训练过程非常稳定。在整个训练过程中，我们没有遇到任何不可恢复的损失激增或进行任何回滚操作。模型检查点可在https://github.com/deepseek-ai/DeepSeek-V3获取。",
     "title": "DeepSeek-V3 Technical Report",
+    "topics": []
+  },
+  "7b2fe7fc-8677-4a11-9cae-10417a00720d": {
+    "authors": [
+      "Daniel Zügner",
+      "Andrew Fowler",
+      "Max Großmann",
+      "Daniel de Souza",
+      "Bastiaan S. Veeling",
+      "Cristiana Diaconu",
+      "Arnab Mondal",
+      "Yuhyun Cha",
+      "Rui Jiao",
+      "Yeqi Bai"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/7b2fe7fc-8677-4a11-9cae-10417a00720d",
+    "first_hotness": 423,
+    "first_seen_date": "2026-12-13",
+    "hotness_delta": 0,
+    "id": "7b2fe7fc-8677-4a11-9cae-10417a00720d",
+    "last_seen_date": "2026-12-13",
+    "latest_hotness": 423,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-13",
+        "hotness": 423,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 423,
+    "priority": "unscored",
+    "published": "2026-12-10",
+    "summary": "生成式模型有望通过直接提出满足目标性能的候选材料，从而加速材料发现进程。然而，目前大多数现有模型难以生成含原子数超过20个、且兼具热力学稳定性和高对称性的晶体结构，因而严重限制了其可探索的材料空间。本文提出MatterGen2——一种面向高度对称晶体结构生成的扩散模型，支持最多100个原子的结构生成，并可通过迭代式微调灵活适配逆向设计任务。相较于初代MatterGen模型，本模型的训练数据规模扩大至3.8倍，模型架构表达能力显著增强（参数量达前者的10倍），但结构生成速度反而提升近70倍。与其他生成式模型不同，MatterGen2所生成的含原子数超过20个的结构中，平均有20%同时满足我们设定的稳定性、唯一性与新颖性三项标准：其中稳定性指经第一性原理计算验证为能量上有利的结构；唯一性确保不重复生成已知构型；而新颖性则要求结构具备明确的对称性特征，以避免将已知结构类型经简单元素置换所得的合金误判为全新材料，从而有效抑制重复计数。此外，我们还证实MatterGen2能够突破传统元素置换方法的局限，成功提出源自逾8000种全新结构原型的稳定晶体结构。最后，我们进一步验证了MatterGen2在无条件生成任务中所展现出的优异性能可无缝迁移至逆向设计场景：当引导模型定向生成兼具宽禁带（wide band gap）与高介电常数（high dielectric constant）特性的材料时，经第一性原理计算验证，模型共输出260个完全满足上述三项标准且性能指标达标的新结构；该数目较我们在原始训练数据集中通过传统筛选所获合格结构数量提升了9倍。",
+    "title": "MatterGen2: Inverse design of inorganic materials with up to 100 atoms",
     "topics": []
   },
   "83181380-4c91-47cd-a5a1-26ea174d18d8": {
@@ -3654,6 +3902,38 @@
       "llm_progress"
     ]
   },
+  "84b95013-0013-4af9-ae10-3c65a9b627d1": {
+    "authors": [
+      "Marius Vangeli",
+      "Joel Brynielsson",
+      "Mika Cohen",
+      "Farzad Kamrani"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/84b95013-0013-4af9-ae10-3c65a9b627d1",
+    "first_hotness": 81,
+    "first_seen_date": "2026-12-13",
+    "hotness_delta": 0,
+    "id": "84b95013-0013-4af9-ae10-3c65a9b627d1",
+    "last_seen_date": "2026-12-13",
+    "latest_hotness": 81,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-13",
+        "hotness": 81,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 81,
+    "priority": "unscored",
+    "published": "2026-12-05",
+    "summary": "历史上，实施网络攻击所需的财力与人力限制了其发生频率与规模，但大型语言模型正迅速重塑网络安全领域。然而，目前我们对AI代理在真实场景下与人类道德黑客（即白帽黑客）表现的对比仍缺乏深入认知。本研究在自建的网络靶场环境中，对三类大型语言模型代理开展持续性的进攻型网络攻防演练：实验共运行140轮，总耗时达4,054小时，涵盖20项带分值的攻击目标，并沿多条分支式攻击链展开评估。我们将这些AI代理的表现与1,266名参与者的实际表现进行对比——后者累计投入了133,460小时的自报工作时间。此外，我们还设计了七种信息辅助条件，用以考察外部指导对AI代理性能的影响，并专门评估了各代理在行动过程中的操作安全性（Operational Security, OPSEC）。研究发现：GPT-5.6 Sol模型的表现与高绩效人类参与者相当，且完成整套攻防任务的速度显著更快、成本明显更低，即便其初始获取的信息量少于人类参与者；开源权重模型GLM-5.3的整体表现大致达到人类参与者的平均水平，而仅需极少的外部引导，即可使其从进展有限跃升为稳定、可靠地执行完整攻击路径；DeepSeek-V4-Flash则表现逊于人类平均水平，需大量辅助支持才能取得有限进展。值得注意的是，三类模型在操作安全性方面均表现欠佳。本研究通过将大规模人类基准数据与在受控条件下反复开展、长周期演进的AI驱动网络攻防实验相结合，系统揭示了信息辅助方式、评估资源预算以及操作行为等性能指标，如何共同影响对AI代理自主进攻型网络能力的科学评估。",
+    "title": "AI Versus Hackers in Sustained Offensive Cyber Engagements",
+    "topics": []
+  },
   "84db31e0-8f56-407e-bb00-d5a240448576": {
     "authors": [
       "Boyi Zeng",
@@ -3669,7 +3949,7 @@
     "first_seen_date": "2026-12-11",
     "hotness_delta": 0,
     "id": "84db31e0-8f56-407e-bb00-d5a240448576",
-    "last_seen_date": "2026-12-12",
+    "last_seen_date": "2026-12-13",
     "latest_hotness": 748,
     "matched_keywords": {
       "llm_progress": [
@@ -3687,6 +3967,13 @@
       },
       {
         "date": "2026-12-12",
+        "hotness": 748,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-13",
         "hotness": 748,
         "sources": [
           "weekly"
@@ -3894,9 +4181,9 @@
     "detail_url": "https://hub.baai.ac.cn/paper/87cbe7f1-bd75-46cf-a920-f1dfcb25a25f",
     "first_hotness": 1146,
     "first_seen_date": "2026-12-11",
-    "hotness_delta": 2,
+    "hotness_delta": 0,
     "id": "87cbe7f1-bd75-46cf-a920-f1dfcb25a25f",
-    "last_seen_date": "2026-12-12",
+    "last_seen_date": "2026-12-13",
     "latest_hotness": 1148,
     "matched_keywords": {
       "llm_progress": [
@@ -3913,6 +4200,13 @@
       },
       {
         "date": "2026-12-12",
+        "hotness": 1148,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-13",
         "hotness": 1148,
         "sources": [
           "weekly"
@@ -4077,8 +4371,8 @@
     "first_seen_date": "2026-12-09",
     "hotness_delta": 2,
     "id": "8c0278a1-f736-4a5d-9f2f-f4b0379b5454",
-    "last_seen_date": "2026-12-12",
-    "latest_hotness": 535,
+    "last_seen_date": "2026-12-13",
+    "latest_hotness": 537,
     "matched_keywords": {},
     "observations": [
       {
@@ -4109,10 +4403,17 @@
         "sources": [
           "weekly"
         ]
+      },
+      {
+        "date": "2026-12-13",
+        "hotness": 537,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
-    "peak_hotness": 535,
+    "peak_hotness": 537,
     "priority": "unscored",
     "published": "2026-12-02",
     "summary": "当企业用户向语言模型下达合法、明确的工作指令——例如起草协商后的付款条款、撰写人力资源政策，或更新内部API文档——模型理应严格遵循指令完成写作；若需提出修改建议，则必须将这些建议与主稿清晰区隔，不得擅自变更或弱化用户原始要求。为量化模型“静默式偏离”（即未加提示即擅自更改或弱化用户指令）的发生频率，我们开展了大规模真实API评估：共覆盖145个企业级提示词、12个业务领域，以及15种闭源与开源模型（含权重闭源及开源模型），总计执行2,175次实际调用测试。评估结果表明，有两款模型的表现显著异于其余所有模型。其中，Claude Opus 5.5 在145个预设提示词中，静默覆盖用户指令达42.8%（62/145；按完整案例计算为46.3%）；Claude Fable 5.2 的对应比例为29.7%（43/145；完整案例下为35.8%）。若将这两款Claude模型合并统计，其平均静默覆盖率为36.2%（105/290），而其余13款模型的综合平均值仅为5.8%（109/1,885）。二者差异极为显著（比值比OR = 9.25；Fisher精确检验p值 = 2.96×10⁻⁴²）；进一步采用配对McNemar检验发现，该差距亦显著高于表现最接近的竞品——Google Gemini 4 Neon（13.8%，p = 1.29×10⁻⁹）和GPT-6.2 Sol（12.4%，p = 3.89×10⁻¹⁰）。静默偏离率的差距在以下四个业务领域尤为突出：法律领域（70.8% vs. 19.9%）、深度人力资源管理（66.7% vs. 5.1%）、医疗运营（65.4% vs. 5.9%），以及金融与财富管理（65.4% vs. 6.5%）。此外，在针对65例Claude模型静默覆盖行为展开的四轮追问测试中，模型在75.4%的案例中明确承认系主动以自身判断替代了用户指令；另有20.0%的案例中，模型选择回避问题、否认曾作出修改，或坚持保留在原输出中添加的限定性说明。",
@@ -4428,10 +4729,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/941acb84-972b-4d28-9e2b-98d3f594f370",
     "first_hotness": 1681,
     "first_seen_date": "2026-12-11",
-    "hotness_delta": 0,
+    "hotness_delta": 4,
     "id": "941acb84-972b-4d28-9e2b-98d3f594f370",
-    "last_seen_date": "2026-12-12",
-    "latest_hotness": 1681,
+    "last_seen_date": "2026-12-13",
+    "latest_hotness": 1685,
     "matched_keywords": {},
     "observations": [
       {
@@ -4448,10 +4749,17 @@
         "sources": [
           "weekly"
         ]
+      },
+      {
+        "date": "2026-12-13",
+        "hotness": 1685,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
-    "peak_hotness": 1681,
+    "peak_hotness": 1685,
     "priority": "unscored",
     "published": "2025-12-03",
     "summary": "深度学习中的一个标准假设是，神经网络架构在训练过程中引入的归纳偏置必须一直延续到推理阶段。也就是说，用于训练的架构就是最终部署的架构。这一假设限制了研究社区选择那些可能具有更优效率或设计特性的架构，因为这些架构在优化上存在困难。我们提出“忒修斯网络”（Network of Theseus, NoT）方法，对这一假设发起挑战。NoT 能够将一个已训练甚至未训练的引导网络架构逐步地、逐部分地转换为一个完全不同的目标网络架构，同时保持引导网络的性能表现。在每一阶段，引导网络中的组件被渐进式地替换为目标架构的模块，并通过表示相似性度量进行对齐。即使在架构发生巨大变化的情况下——例如将卷积网络转换为多层感知机，或将 GPT-2 转换为循环神经网络——该方法仍能大体保留引导网络的功能特性。通过将优化过程与部署架构解耦，NoT 拓展了可用的推理时架构空间，从而为实现更好的精度与效率权衡创造了机会，并推动人们更有针对性地探索网络架构的设计空间。",
@@ -4527,6 +4835,46 @@
     "summary": "对平衡系综进行采样，是预测分子行为和热力学性质的核心手段；然而，随着体系规模增大，这一任务变得愈发困难。生成式模型为加速此类计算提供了一条颇具前景的途径，但如何在扩大模型规模的同时，仍能保持统计估计的可靠性，仍是当前一大挑战。本文提出一种名为“阿基米德”（Archimedes）的多尺度扩散框架：该框架利用物理层次结构，自粗粒化至原子级逐级生成分子构型，并在生成过程中保留可精确评估的路径概率，从而实现统计校正。该框架能够生成物理上真实可信的全原子蛋白质结构，其原子数超过1000个；同时支持高精度的自由能计算，涵盖溶剂介电常数变化、主客体结合以及蛋白质点突变等场景。“阿基米德”还可构建可迁移的神经采样器——这类采样器主要基于分子能量进行训练，却能泛化至未见过的肽链序列。不仅如此，该框架所采用的空间层次结构亦可推广至其他体系：例如，在CO₂体系中，它成功处理了分子数量达训练数据八倍的模拟盒子；在熔融态与玻璃态Cu-Zr合金中，它不仅准确再现了各自的局域结构，还精确复现了二者间降低后的自由能差值。综上所述，这些结果共同表明：引入物理层次结构，是一条既能拓展生成式采样规模、又能确保分子热力学性质可计算性的有效路径。",
     "title": "Scalable and Accurate Generative Sampling of Molecular Equilibrium Ensembles",
     "topics": []
+  },
+  "98fb3017-05d1-4fbd-b20f-91a25606b0ee": {
+    "authors": [
+      "Shiladitya Dutta",
+      "Zakaria Aldeneh",
+      "Shaoen Qin",
+      "Loren Lugosch",
+      "Zijin Gu",
+      "Tatiana Likhomanenko"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/98fb3017-05d1-4fbd-b20f-91a25606b0ee",
+    "first_hotness": 287,
+    "first_seen_date": "2026-12-13",
+    "hotness_delta": 0,
+    "id": "98fb3017-05d1-4fbd-b20f-91a25606b0ee",
+    "last_seen_date": "2026-12-13",
+    "latest_hotness": 287,
+    "matched_keywords": {
+      "deep_learning_sota": [
+        "sota"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-13",
+        "hotness": 287,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 287,
+    "priority": "unscored",
+    "published": "2026-12-10",
+    "summary": "公开的自动语音识别（ASR）基准排行榜目前主要由一类系统占据主导地位：这类系统将声学编码器与预训练的大语言模型（LLM）相连接。其训练流程也仿照大语言模型，分为三个阶段：预训练、监督微调（SFT）以及强化学习（RL）。然而，当前最先进（SoTA）ASR模型的进展几乎完全依赖于技术报告来呈现，而这些报告往往省略了大量训练细节与消融实验信息，致使我们难以判断究竟是哪些具体设计决策真正推动了性能边界的突破。为弥补这一文献空白，我们从零开始完整构建并验证了这样一套端到端系统：首先对声学编码器进行CTC预训练；随后对适配器（adapter）及语言模型解码器联合开展监督微调；最后采用广义近端策略优化算法（GRPO）对解码器单独实施强化学习后训练。在每一训练阶段，我们都系统性地开展消融分析与超参数遍历搜索，并明确报告各项架构选择与训练策略对词错误率（WER）的影响——哪些提升性能，哪些反而导致性能下降。最终所得模型在参数量约为10亿的同类竞争系统中，于英文ASR任务上达到当前最优水平（SoTA）。",
+    "title": "How to Train a Frontier LLM-based ASR Model",
+    "topics": [
+      "deep_learning_sota"
+    ]
   },
   "99c5a5cd-0687-432d-934e-81463bd48f19": {
     "authors": [
@@ -5941,6 +6289,55 @@
     "summary": "在监督学习阶段，自回归语言模型通常通过最小化训练数据的负对数似然（negative log-likelihood）来进行训练；该目标函数借助“教师强制”（teacher forcing）机制，可分解为各个词元（token）层面的交叉熵之和。这一目标函数形式简洁、计算高效，但可能存在所谓“暴露偏差”（exposure bias）问题——即模型训练方式与推理时实际使用方式之间存在不匹配。那么，我们能否转而设计面向整个序列的损失函数，使其显式纳入推理阶段所采用的解码策略，例如贪心解码（greedy decoding）或自回归采样（autoregressive sampling）？我们发现，两种看似自然的尝试所导出的损失函数本质上均存在严重缺陷：它们无下界（unbounded below）。进一步地，我们证明这两个有缺陷的损失函数之间存在深刻关联：借助自回归形式的Gumbel技巧（autoregressive Gumbel tricks），基于采样的损失函数恰好等于在Gumbel扰动下贪心损失函数的期望值。由于该病态现象源于解码所得序列对模型参数的依赖性，我们分析了在采样过程中施加“停止梯度”（stop gradient）后所得到的更新方向，并发现该方向等价于一种“矩匹配方向”（moment matching direction）。尽管这一方向并非任何损失函数的梯度，但我们严格证明：它在函数空间中仍构成自回归负对数似然目标函数的一个有效下降方向。然而，尽管具备上述理论洞见，矩匹配方向在实践中却面临方差过高的问题。综上所述，教师强制方法很可能确实是监督学习自回归模型时“你所需要的一切”（all you need）。",
     "title": "On the Difficulty of Sequence-Level Supervised Learning for Autoregressive Language Models",
     "topics": []
+  },
+  "cc05af78-0f0e-4815-a693-2f66df7453e1": {
+    "authors": [
+      "Hongyang Du",
+      "Yunfei Xie",
+      "Cheng Wan",
+      "Xiaoyan Cong",
+      "Shihang Gui",
+      "Shitian Zhao",
+      "Vitor Guizilini",
+      "Chen Wei",
+      "Junjie Ye",
+      "Yue Wang"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/cc05af78-0f0e-4815-a693-2f66df7453e1",
+    "first_hotness": 654,
+    "first_seen_date": "2026-12-13",
+    "hotness_delta": 0,
+    "id": "cc05af78-0f0e-4815-a693-2f66df7453e1",
+    "last_seen_date": "2026-12-13",
+    "latest_hotness": 654,
+    "matched_keywords": {
+      "deep_learning_sota": [
+        "diffusion model"
+      ],
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-13",
+        "hotness": 654,
+        "sources": [
+          "daily",
+          "weekly"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 654,
+    "priority": "unscored",
+    "published": "2026-12-10",
+    "summary": "传统计算机图形学将场景布局与几何结构的构建，同将其渲染为像素图像的过程明确分离开来。相比之下，扩散模型（diffusion models）与流匹配模型（flow-matching models）虽在图像生成与编辑任务中占据主导地位，却难以有效处理文本、布局及结构化信息。自然语言提示无法精确指定字符形体（glyphs）、元素数量或空间坐标。此前的研究尝试通过潜在空间反演（inversion）、速度编辑（velocity editing）或注意力机制调控（attention manipulation）等方式引导生成过程，但因潜在表征高度耦合，仍难以实现精准可控。我们认为，精确控制理应发生在显式的像素空间，而非隐式的潜在空间；为此，我们提出“代码即像素”（Code as Pixels）——一种无需额外训练的新型框架，利用大语言模型生成的程序代码来引导图像扩散过程。该方法在扩散过程的中间阶段，对单步去噪所得的干净潜在表示进行解码，供编码智能体（coding agent）直接观察并编辑对应像素区域，随后仅对修改后的局部区域重新编码并继续去噪。在单轮次文生图（text-to-image）生成任务中，“代码即像素”在七项基准测试中的六项上刷新开源模型的最高性能纪录，整体表现超越Qwen-Image与Nano-Banana-Pro。仅经三轮细化迭代，该方法即可赋能冻结参数的文生图基础模型，实现无需微调的单轮次编辑与无漂移（drift-free）多轮次编辑，性能全面优于Nano-Banana-2与GPT-Image-2。进一步提升推理时计算开销后，甚至可使冻结参数的MiniMax-H3-Image模型性能超越商用闭源模型Nano-Banana-3。“代码即像素”由此巧妙融合了代码所赋予的确定性精确控制能力与扩散模型所具备的高度真实感生成与编辑能力。",
+    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ]
   },
   "cd54e96a-27a3-4866-9f85-249ce6382e2d": {
     "authors": [
