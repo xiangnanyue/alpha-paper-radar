@@ -250,15 +250,22 @@
     "detail_url": "https://hub.baai.ac.cn/paper/0dadfa18-6182-4a2f-a966-aec7e9edb25f",
     "first_hotness": 237,
     "first_seen_date": "2026-12-13",
-    "hotness_delta": 0,
+    "hotness_delta": -164,
     "id": "0dadfa18-6182-4a2f-a966-aec7e9edb25f",
-    "last_seen_date": "2026-12-13",
-    "latest_hotness": 237,
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 73,
     "matched_keywords": {},
     "observations": [
       {
         "date": "2026-12-13",
         "hotness": 237,
+        "sources": [
+          "daily"
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "hotness": 73,
         "sources": [
           "daily"
         ]
@@ -386,6 +393,37 @@
     "topics": [
       "deep_learning_sota"
     ]
+  },
+  "12b5259a-acfb-41b3-9f88-d6b422c41710": {
+    "authors": [
+      "Chiara Marcoccia",
+      "Walter Quattrociocchi",
+      "Valerio Capraro"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/12b5259a-acfb-41b3-9f88-d6b422c41710",
+    "first_hotness": 239,
+    "first_seen_date": "2026-12-14",
+    "hotness_delta": 0,
+    "id": "12b5259a-acfb-41b3-9f88-d6b422c41710",
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 239,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-14",
+        "hotness": 239,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 239,
+    "priority": "unscored",
+    "published": "2026-07-15",
+    "summary": "何时说出“我不知道”是人类判断能力的一项基本要素；然而，人工智能助手却几乎能对任何问题都给出流畅的答案。我们开展了五项实验（总样本量 N = 3,132；其中四项为预先注册实验，一项为直接重复实验），要求参与者回答一系列难题，且始终允许其选择拒答。我们精心设计了这些问题，确保人工智能提供的建议本身即为错误答案，从而将参与者是否使用人工智能这一行为与其建议的实际准确性分离开来。结果发现，仅是拥有获取人工智能建议的渠道，就几乎完全消除了参与者暂缓作答、悬置判断的意愿——无论该建议是参与者主动索取的，还是系统未经请求便主动呈现的，这一效应均保持一致。其后果是：参与者作答的问题数量显著增加，但正确率却仅为无AI辅助条件下的三分之一左右；与此同时，他们的主观信心水平却几乎翻倍。若在实验中引入激励机制——即对答对给予奖励、对答错予以惩罚——则参与者寻求并采纳人工智能建议的频率有所下降，作答准确率得以提升，暂缓作答的比例也相应增加；但即便如此，其暂缓作答的频率仍远低于无AI辅助的情形。随着人工智能建议日益普及、愈发频繁地以未经请求的方式主动推送，它们所影响的或许已不仅限于答案的准确性；更深远的影响在于，它们甚至可能改变人类进行元认知判断时的关键阈值——即人们据此判定自己“是否已掌握足够知识以作出回答”的内在标准。",
+    "title": "AI advice suppresses people's willingness to say \"I don't know\", even when the advice is wrong and accuracy is incentivized",
+    "topics": []
   },
   "12c888ba-193a-4cd2-a032-3aa6ad069a54": {
     "authors": [
@@ -524,6 +562,37 @@
     "title": "Factorizing Diffusion Policies for Observation Modality Prioritization",
     "topics": []
   },
+  "159edbf7-6297-47ca-bba4-114df3ce7ed8": {
+    "authors": [
+      "Walter Quattrociocchi",
+      "Valerio Capraro",
+      "Matjaž Perc"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/159edbf7-6297-47ca-bba4-114df3ce7ed8",
+    "first_hotness": 239,
+    "first_seen_date": "2026-12-14",
+    "hotness_delta": 0,
+    "id": "159edbf7-6297-47ca-bba4-114df3ce7ed8",
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 239,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-14",
+        "hotness": 239,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 239,
+    "priority": "unscored",
+    "published": "2025-12-22",
+    "summary": "大语言模型（LLMs）虽被广泛称为人工智能，但其认知特征与人类思维存在显著差异。本文指出，人类与机器输出之间的表面一致性，掩盖了二者在判断形成机制上的深层结构性错配。通过追溯从符号主义人工智能和信息过滤系统向大规模生成式变换器（transformers）的历史演变，我们认为，大语言模型并非认知主体，而是一种随机性的模式补全系统；从形式上可将其描述为在高维语言转移图上的随机游走，而非构建信念或世界模型的系统。通过系统性地比对人类与人工认知路径，我们识别出七个认知断层：在根基、解析、经验、动机、因果推理、元认知以及价值方面的根本性差异。我们将由此产生的状态称为“认知境况”（Epistemia）——一种以语言上的合理性取代真正认知判断的结构性情境，使人产生“知道”的感觉，却无需付出判断的劳动。最后，我们探讨了这一现象对评估机制、治理框架以及日益依赖生成式人工智能的社会中认知素养所带来的深远影响。",
+    "title": "Epistemological Fault Lines Between Human and Artificial Intelligence",
+    "topics": []
+  },
   "18c3d2d5-917b-40a8-94d9-a87a2c4662f9": {
     "authors": [
       "Tadahiro Taniguchi",
@@ -563,10 +632,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/198a107c-8b61-4c93-8370-5a296e6c72dc",
     "first_hotness": 634,
     "first_seen_date": "2026-12-13",
-    "hotness_delta": 0,
+    "hotness_delta": 19,
     "id": "198a107c-8b61-4c93-8370-5a296e6c72dc",
-    "last_seen_date": "2026-12-13",
-    "latest_hotness": 634,
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 653,
     "matched_keywords": {
       "deep_learning_sota": [
         "mixture-of-experts"
@@ -580,10 +649,17 @@
           "daily",
           "weekly"
         ]
+      },
+      {
+        "date": "2026-12-14",
+        "hotness": 653,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
-    "peak_hotness": 634,
+    "peak_hotness": 653,
     "priority": "unscored",
     "published": "2026-12-09",
     "summary": "Qwen3.8-Flash-Next 混合专家（MoE）模型的 188 GB 8 位量化版本，其体积已超出 DGX Spark 平台所配备的 128 GB 统一内存容量。尽管每个输入词元（token）仅需激活全部专家中的一小部分，但若从固态硬盘（SSD）按需加载这些专家，则极易导致 GPU 处于空闲等待状态。此外，CPU 与 GPU 共享 DRAM 带宽；若在 DRAM 中为同一专家保留第二份副本，便会挤占其他专家的缓存空间。为此，我们在 Strata 推理引擎中实现了“单副本专家分层存储”（single-copy expert tier）机制：在解码过程中，每个已被缓存的专家仅占用 DRAM 中一个固定位置，GPU 则直接对所有被路由到的专家执行计算；与此同时，当 GPU 正在计算某一层中驻留于 DRAM 的专家时，系统即通过非缓冲式读取（unbuffered reads），将尚未载入的专家直接从 SSD 加载至主机端已注册的内存槽位（registered host slots）——这些槽位可被 GPU 原地读取、无需额外拷贝；更进一步，下一层的专家路由预测会提前一个网络层启动，从而预先触发对应专家的加载操作。在专家驻留率（resident rate）达 60% 且启用多词元预测（Multi-Token Prediction, MTP）草稿机制的条件下，本分层方案实现了解码吞吐量 30.0 词元/秒；若关闭 MTP 草稿，则吞吐量降至 17.6 词元/秒，此时显存与内存合计占用为 82 GiB。作为对比，在相同内存占用水平（86 GiB）下，我们测试了当前最快的精确推理版 Strata 0.2.6 配置（强制启用非缓冲式读取）：启用 MTP 时吞吐量为 11.6 词元/秒，未启用时为 10.2 词元/秒；而 llama.cpp 在 CPU 上全量计算所有专家（即不依赖专家卸载或分层加载）时，借助其自有的 MTP 草稿机制仅达到 8.8 词元/秒，关闭草稿后则进一步下降至 5.2 词元/秒。我们在六组不同提示（prompt）上各运行两次，结果表明：全部六种分层配置所生成的输出文本字符串，均与“专家驻留率 45% 且完全禁用 MTP 草稿”的基准运行结果完全一致。此外，我们还移除了 Strata 验证窗口（verification window）中一项原有设计限制——该限制曾导致部分 MTP 草稿未能命中（missed）的专家被转发至 CPU 执行；同时，我们系统刻画了 GB10 硬件平台的内存数据通路特性，并实测量化了专家路由过程中的局部性（routing locality），该局部性从根本上界定了专家缓存的有效性与最优规模。",
@@ -1225,6 +1301,50 @@
     "published": "2026-12-01",
     "summary": "“苦涩的教训”指出：我们人为注入人工智能系统中的先验知识，初期虽能带来助益，但终将被更通用的方法所超越。本文表明，这一教训如今已同样适用于智能体（agent）的运行框架（harness）。主流框架在模型尚未接触具体任务之前，便已为其预先作出大量决策——提示词（prompt）规定了任务的处理方式，工具集（tool suite）与超时机制（timeout）限定了行为模式，而阈值压缩（threshold compaction）则决定了哪些信息应被保留；所有这些设定均在模型实际看到任务前即已固化。对于能力较弱的模型而言，这类预设是一种辅助拐杖；但对于前沿模型而言，它们却反而成了束缚发展的牢笼。为此，我们提出 Freehand——一种基于单一原则构建的通用型运行框架：仅向模型提供一个交互外壳（shell）、专属内存（its own memory）及资源计量器（meter），其余一切均由模型自主决定。在涵盖五大应用领域、横跨三类前沿大模型家族的广泛评测中，Freehand 同时实现了性能更优、成本更低、速度更快的三重提升。在全部 11 种评测场景下，Freehand 均超越各模型官方提供的原生框架（Codex、Claude Code 和 Gemini CLI），平均得分高出 5.1 分，同时成本降低 49%；其平均运行速度亦最快：在严格控制变量的并行重跑实验中，其余所有框架的耗时均比 Freehand 多出 17% 至 62%。此外，Freehand 还显著优于 OpenCode、Pi、DeepSeek Harness，以及一个虽仅依赖 bash 但依然硬编码了工作流程与超时策略的简易框架；不过，在使用能力较弱的模型时，各厂商的官方框架则重新占据优势。由此可见，随着模型能力持续增强，最优的运行框架恰恰是干预最少、赋予模型最大自主权的那个。代码开源地址：https://github.com/microsoft/FreeHand",
     "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "topics": [
+      "llm_progress"
+    ]
+  },
+  "30100396-fbe6-4a49-aaa3-466c1bfeca59": {
+    "authors": [
+      "Kun Xiang",
+      "Terry Jingchen Zhang",
+      "Yinya Huang",
+      "Jixi He",
+      "Zirong Liu",
+      "Yueling Tang",
+      "Ruizhe Zhou",
+      "Lijing Luo",
+      "Youpeng Wen",
+      "Xiuwei Chen"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/30100396-fbe6-4a49-aaa3-466c1bfeca59",
+    "first_hotness": 90,
+    "first_seen_date": "2026-12-14",
+    "hotness_delta": 0,
+    "id": "30100396-fbe6-4a49-aaa3-466c1bfeca59",
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 90,
+    "matched_keywords": {
+      "llm_progress": [
+        "reasoning"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-14",
+        "hotness": 90,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 90,
+    "priority": "unscored",
+    "published": "2025-10-06",
+    "summary": "具身智能与世界模型的快速发展，推动了将物理规律融入人工智能系统的努力。然而，物理感知与符号化物理推理长期以来各自独立发展，缺乏统一的桥梁框架。本文对物理人工智能进行了全面综述，明确区分了理论物理推理与应用层面的物理理解，并系统地探讨了基于物理的方法如何在结构化符号推理、具身系统以及生成模型中提升人工智能对现实世界的认知能力。通过对最新进展的深入分析，我们倡导构建以物理原理和具身推理过程为基础的学习机制，使智能系统超越单纯的模式识别，实现对物理规律的真正理解。本文提出的整合性框架展望了下一代世界模型的发展方向：不仅能解释物理现象，还能预测未来状态，从而推动构建更安全、更具泛化性和可解释性的人工智能系统。我们维护一个持续更新的资源库，地址为：https://github.com/AI4Phys/Awesome-Ai-for-Physics。",
+    "title": "Aligning Perception, Reasoning, Modeling and Interaction: A Survey on Physical AI",
     "topics": [
       "llm_progress"
     ]
@@ -2481,6 +2601,37 @@
     "title": "Kalman Posterior Sampling with Diffusion Priors and Simulation-Based Likelihoods",
     "topics": []
   },
+  "50e86800-f78e-4010-b1f9-2478b3c62b1f": {
+    "authors": [
+      "Xinwei Shen",
+      "Zijian Guo",
+      "Francis Bach"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/50e86800-f78e-4010-b1f9-2478b3c62b1f",
+    "first_hotness": 304,
+    "first_seen_date": "2026-12-14",
+    "hotness_delta": 0,
+    "id": "50e86800-f78e-4010-b1f9-2478b3c62b1f",
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 304,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-14",
+        "hotness": 304,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 304,
+    "priority": "unscored",
+    "published": "2026-10-01",
+    "summary": "我们考虑在协变量给定条件下，估计多元响应变量的条件分布；该响应变量的各维度可为连续型、二值型、分类型、有序型或排序型，并且在给定协变量条件下彼此存在条件依赖关系。针对每种响应变量类型，学界已分别发展出不同的统计方法，但其中大多数方法仅关注条件分布的某种汇总统计量（例如各维度的条件均值），而非响应向量的联合分布本身。为此，我们提出了广义恩回归（generalized engression）模型——一种适用于任意类型响应变量的统一非参数分布回归框架。所提出的方法以恩回归（engression）为基础：恩回归是一种基于评分准则（scoring rule）的深度生成模型；本方法进一步引入了与数据类型相匹配的链接函数（link function），并加入随机扰动项以平滑损失函数，从而即使在链接函数不连续的情况下，仍能实现基于梯度的高效训练。我们为连续型、离散型及混合型响应变量分别建立了普适性表征定理（universal representation results）。在模拟研究以及两项实际应用中——其一为群落生态学基准数据集中的242个物种分布，其二为包含17个混合类型变量的健康结局指标——本方法在边际评分（marginal scores）上与各类响应变量专属模型表现相当，在联合分布建模效果上则显著优于这些专用模型；同时，在群落物种联合分布建模任务中，其性能亦达到甚至超越当前专为该任务设计的最先进模型。相关软件已通过Python提供。",
+    "title": "Generalized Engression Models",
+    "topics": []
+  },
   "514b39d0-3a38-4d83-95af-2bd5595ad2fa": {
     "authors": [
       "Valentina Njaradi",
@@ -3325,6 +3476,48 @@
     "title": "AnySat: An Earth Observation Model for Any Resolutions, Scales, and Modalities",
     "topics": []
   },
+  "70a2d893-462d-4f3f-a63b-93291477206a": {
+    "authors": [
+      "Wei Zhou",
+      "Xuanhe Zhou",
+      "Qikang He",
+      "Guoliang Li",
+      "Bingsheng He",
+      "Chao Peng",
+      "Yun Lin",
+      "Fan Wu"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/70a2d893-462d-4f3f-a63b-93291477206a",
+    "first_hotness": 188,
+    "first_seen_date": "2026-12-14",
+    "hotness_delta": 0,
+    "id": "70a2d893-462d-4f3f-a63b-93291477206a",
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 188,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-14",
+        "hotness": 188,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 188,
+    "priority": "unscored",
+    "published": "2026-08-23",
+    "summary": "数据库内核持续引入新的内置函数，以支持各类应用场景。然而，合成这些原生函数极具挑战性，因为它不仅需要识别多个内部组件，还需将它们精准地放置到正确的源文件中，并复用特定的内部引用关系。尽管近期基于大语言模型（LLM）的编程智能体框架（即“编排器”）取得了显著进展，展现出卓越的代码生成能力，但这类框架通常面向通用场景，在面对规模庞大、模块间高度耦合的数据库内核代码库时，往往力不从心。为此，我们提出 DBCooker——一款专为数据库内核定制的编程智能体编排框架。DBCooker 提供三大核心功能：（1）内核依赖分析器（Kernel Dependency Inspector），通过混合式声明采集、差异化单元识别及跨单元引用分析，帮助用户全面审视内核中的内部组件及其跨文件引用关系；（2）交互式合成规划器（Interactive Synthesis Planner），借助渐进式代码合成与三阶段代码验证机制，自动生成高层级实现方案，使开发者可在实际执行前对方案进行校验与迭代优化；（3）渐进式调试工作区（Progressive Debugging Workspace），深度集成数据库专属构建与测试流水线，依托“操作即工具”抽象（operation-as-tool abstraction）和记忆增强型协同调度（memory-augmented orchestration）等关键技术，提供高效反馈与自适应修复能力。参会者将亲身体验 DBCooker 如何无缝地将高层 SQL 函数需求转化为经过充分验证、可直接集成至主流数据库（如 SQLite、PostgreSQL、DuckDB）内核的生产就绪代码。源代码详见：https://github.com/OpenDataBox/OpenCook",
+    "title": "DBCooker: A Database Kernel-Specialized Coding Agent Harness",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "70f64118-4630-46be-890d-3e6cb6ea7151": {
     "authors": [
       "Sami BuGhanem",
@@ -3703,15 +3896,22 @@
     "detail_url": "https://hub.baai.ac.cn/paper/7a9b9910-435a-4cc4-b4ba-64c285a8ef7a",
     "first_hotness": 164,
     "first_seen_date": "2026-12-13",
-    "hotness_delta": 0,
+    "hotness_delta": -53,
     "id": "7a9b9910-435a-4cc4-b4ba-64c285a8ef7a",
-    "last_seen_date": "2026-12-13",
-    "latest_hotness": 164,
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 111,
     "matched_keywords": {},
     "observations": [
       {
         "date": "2026-12-13",
         "hotness": 164,
+        "sources": [
+          "daily"
+        ]
+      },
+      {
+        "date": "2026-12-14",
+        "hotness": 111,
         "sources": [
           "daily"
         ]
@@ -3779,10 +3979,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/7b2fe7fc-8677-4a11-9cae-10417a00720d",
     "first_hotness": 423,
     "first_seen_date": "2026-12-13",
-    "hotness_delta": 0,
+    "hotness_delta": 125,
     "id": "7b2fe7fc-8677-4a11-9cae-10417a00720d",
-    "last_seen_date": "2026-12-13",
-    "latest_hotness": 423,
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 548,
     "matched_keywords": {},
     "observations": [
       {
@@ -3791,10 +3991,18 @@
         "sources": [
           "daily"
         ]
+      },
+      {
+        "date": "2026-12-14",
+        "hotness": 548,
+        "sources": [
+          "daily",
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
-    "peak_hotness": 423,
+    "peak_hotness": 548,
     "priority": "unscored",
     "published": "2026-12-10",
     "summary": "生成式模型有望通过直接提出满足目标性能的候选材料，从而加速材料发现进程。然而，目前大多数现有模型难以生成含原子数超过20个、且兼具热力学稳定性和高对称性的晶体结构，因而严重限制了其可探索的材料空间。本文提出MatterGen2——一种面向高度对称晶体结构生成的扩散模型，支持最多100个原子的结构生成，并可通过迭代式微调灵活适配逆向设计任务。相较于初代MatterGen模型，本模型的训练数据规模扩大至3.8倍，模型架构表达能力显著增强（参数量达前者的10倍），但结构生成速度反而提升近70倍。与其他生成式模型不同，MatterGen2所生成的含原子数超过20个的结构中，平均有20%同时满足我们设定的稳定性、唯一性与新颖性三项标准：其中稳定性指经第一性原理计算验证为能量上有利的结构；唯一性确保不重复生成已知构型；而新颖性则要求结构具备明确的对称性特征，以避免将已知结构类型经简单元素置换所得的合金误判为全新材料，从而有效抑制重复计数。此外，我们还证实MatterGen2能够突破传统元素置换方法的局限，成功提出源自逾8000种全新结构原型的稳定晶体结构。最后，我们进一步验证了MatterGen2在无条件生成任务中所展现出的优异性能可无缝迁移至逆向设计场景：当引导模型定向生成兼具宽禁带（wide band gap）与高介电常数（high dielectric constant）特性的材料时，经第一性原理计算验证，模型共输出260个完全满足上述三项标准且性能指标达标的新结构；该数目较我们在原始训练数据集中通过传统筛选所获合格结构数量提升了9倍。",
@@ -3947,10 +4155,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/84db31e0-8f56-407e-bb00-d5a240448576",
     "first_hotness": 748,
     "first_seen_date": "2026-12-11",
-    "hotness_delta": 0,
+    "hotness_delta": 15,
     "id": "84db31e0-8f56-407e-bb00-d5a240448576",
-    "last_seen_date": "2026-12-13",
-    "latest_hotness": 748,
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 763,
     "matched_keywords": {
       "llm_progress": [
         "agent"
@@ -3978,10 +4186,17 @@
         "sources": [
           "weekly"
         ]
+      },
+      {
+        "date": "2026-12-14",
+        "hotness": 763,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
-    "peak_hotness": 748,
+    "peak_hotness": 763,
     "priority": "unscored",
     "published": "2026-12-08",
     "summary": "循环式语言模型通过多次执行同一组网络层（权重共享）来增加计算深度，而无需增加参数量。此前的受控研究仅停留在数十亿参数量级。本研究将循环机制扩展至基于HySparse2架构构建的7000亿参数稀疏专家混合（MoE）语言模型：我们在其自解码器（self-decoder）中选取一个22层模块，为其增加第二次前向传播，并在智能体行为轨迹（agentic trajectories）数据上进行微调；随后，我们将三种不同循环方案与未循环的基础模型及“深度升频”（depth upcycling）方案进行对比——后者为第二次前向传播单独配备一份该22层模块的副本。其中表现最优的方案是“专家绑定循环”（expert-tied loop），即两次前向传播仅共享专家子网络（experts），其余参数各自独立；我们将采用该循环机制的HySparse2模型命名为MiMiMo。在此规模下，循环机制展现出卓越的参数效率：该循环仅使总参数量增加0.74%，却最终在所有对比模型中取得最低的验证集损失与留出测试集损失，并在三项智能体任务基准测试中，性能与参数量增加38%的深度升频方案持平。该机制具备自正则化（self-regularizing）特性：对于训练过程中最多出现八次的轨迹样本，循环模型的训练损失反而高于非循环模型，但其验证损失却低11%，且这一优势随样本重复次数增加而持续扩大；当对更小规模模型施加更强训练时（此时无权重共享的纯深度扩展易发生过拟合），循环方案的性能甚至反超深度升频方案。此外，该机制还具备显著的令牌效率（token-efficiency）：在每次推理展开（rollout）中，循环模型的通过率（pass rate）比非循环模型高出8.5至20.9个百分点，同时生成的令牌数量却减少11%至36%。",
@@ -4181,10 +4396,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/87cbe7f1-bd75-46cf-a920-f1dfcb25a25f",
     "first_hotness": 1146,
     "first_seen_date": "2026-12-11",
-    "hotness_delta": 0,
+    "hotness_delta": 9,
     "id": "87cbe7f1-bd75-46cf-a920-f1dfcb25a25f",
-    "last_seen_date": "2026-12-13",
-    "latest_hotness": 1148,
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 1157,
     "matched_keywords": {
       "llm_progress": [
         "agent"
@@ -4211,10 +4426,17 @@
         "sources": [
           "weekly"
         ]
+      },
+      {
+        "date": "2026-12-14",
+        "hotness": 1157,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
-    "peak_hotness": 1148,
+    "peak_hotness": 1157,
     "priority": "unscored",
     "published": "2026-12-01",
     "summary": "“苦涩的教训”指出：我们人为注入人工智能系统中的先验知识，初期虽能带来助益，但终将被更具普适性的方法所超越。本文表明，这一教训如今已同样适用于智能体（agent）的运行框架（harness）。当前主流的运行框架在模型介入任务之前，便已为其预设了大量决策——提示词（prompt）预先规定了解题路径，工具套件与超时机制预先限定了行为方式，阈值压缩策略则预先决定了记忆内容；而所有这些设定均在模型实际接触任务前即已固化。对于能力较弱的模型而言，这类预设尚可充当辅助拐杖；但对于前沿水平的模型，它们反而成了束缚其能力发挥的牢笼。为此，我们提出 Freehand——一种通用型运行框架，其设计仅遵循一条核心原则：为模型提供一个交互外壳（shell）、专属的记忆空间以及资源计量器（meter），其余一切决策均由模型自主完成。在涵盖五大领域、横跨三个前沿大模型家族的广泛评测中，Freehand 同时实现了性能更优、成本更低、速度更快的三重提升。在全部 11 种评测场景下，Freehand 均超越各模型官方配套的运行框架（Codex、Claude Code 与 Gemini CLI），平均得分高出 5.1 分，同时成本降低 45%，且平均运行速度最快：在严格控制变量的并行重跑实验中，其他所有框架的执行耗时均比 Freehand 长 17% 至 62%。此外，Freehand 还全面优于 OpenCode、Pi、DeepSeek Harness，以及一个虽仅依赖 bash 但依然硬编码了工作流与超时机制的轻量级框架；而在使用能力较弱的模型时，各模型的官方框架则重新占据优势。由此可见，随着模型能力不断增强，最优的运行框架恰恰是干预最少、赋予模型最大自主权的那个。代码开源地址：https://github.com/microsoft/FreeHand",
@@ -4369,9 +4591,9 @@
     "detail_url": "https://hub.baai.ac.cn/paper/8c0278a1-f736-4a5d-9f2f-f4b0379b5454",
     "first_hotness": 515,
     "first_seen_date": "2026-12-09",
-    "hotness_delta": 2,
+    "hotness_delta": 0,
     "id": "8c0278a1-f736-4a5d-9f2f-f4b0379b5454",
-    "last_seen_date": "2026-12-13",
+    "last_seen_date": "2026-12-14",
     "latest_hotness": 537,
     "matched_keywords": {},
     "observations": [
@@ -4406,6 +4628,13 @@
       },
       {
         "date": "2026-12-13",
+        "hotness": 537,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-14",
         "hotness": 537,
         "sources": [
           "weekly"
@@ -4729,9 +4958,9 @@
     "detail_url": "https://hub.baai.ac.cn/paper/941acb84-972b-4d28-9e2b-98d3f594f370",
     "first_hotness": 1681,
     "first_seen_date": "2026-12-11",
-    "hotness_delta": 4,
+    "hotness_delta": 0,
     "id": "941acb84-972b-4d28-9e2b-98d3f594f370",
-    "last_seen_date": "2026-12-13",
+    "last_seen_date": "2026-12-14",
     "latest_hotness": 1685,
     "matched_keywords": {},
     "observations": [
@@ -4752,6 +4981,13 @@
       },
       {
         "date": "2026-12-13",
+        "hotness": 1685,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-14",
         "hotness": 1685,
         "sources": [
           "weekly"
@@ -5862,6 +6098,50 @@
       "deep_learning_sota"
     ]
   },
+  "be8767a7-9d68-4d3a-9539-c6dfd3823979": {
+    "authors": [
+      "Jiacheng Zhu",
+      "Yuxiang Wei",
+      "Fred Zhang",
+      "Kilian Lieret",
+      "John Yang",
+      "Yichuan Wang",
+      "Zhifei Li",
+      "Andy Su",
+      "Dinghuai Zhang",
+      "Pengcheng Yin"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/be8767a7-9d68-4d3a-9539-c6dfd3823979",
+    "first_hotness": 79,
+    "first_seen_date": "2026-12-14",
+    "hotness_delta": 0,
+    "id": "be8767a7-9d68-4d3a-9539-c6dfd3823979",
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 79,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-14",
+        "hotness": 79,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 79,
+    "priority": "unscored",
+    "published": "2026-12-10",
+    "summary": "人工智能系统正日益具备构建自身后续版本的能力，从而使“递归式自我改进”（RSI）从一种理论构想转变为一项可量化的实际能力。然而，目前绝大多数关于RSI的基准测试仅覆盖有限场景，侧重于小型模型且受限于GPU资源（如仅提供少量GPU）。为此，我们提出了“微型前沿实验室”（Mini-Frontier-Lab, MFL）这一新型基准测试框架，旨在真实模拟前沿大模型的研发演进闭环。本基准共包含29项面向大规模模型架构、基于真实大语言模型（LLM）训练技术栈、并在8卡GPU节点上运行的长周期、开放式研究任务。该基准在真实性与挑战性上的核心设计在于“环境链”（chain-of-environments）机制：智能体需将其在前一任务中产出的成果直接作为输入带入下一任务——这种评估范式精准复现了前沿模型从研发到迭代的完整R&D循环。例如，在“端到端全链路”（full-loop）设定下，我们选取其中5项任务，分别对应预训练、中期训练、监督微调（SFT）、强化学习（RL）以及基于人类反馈的强化学习（RLHF）阶段，全面评估智能体是否能够真正从零开始构建一个大语言模型。此外，我们为每一项开放式任务均设定了“前沿基准线”（frontier bar）：即由人类领域专家共同制定的一项性能阈值，智能体必须达到或超越该阈值，方被视为成功完成该任务。实验结果表明，当前主流模型在本基准上表现极为有限：在参与评测的8个最前沿模型中，表现最佳者在单次尝试（pass@1）下的达标率仅为3.4%。总体而言，本基准清晰揭示了当前人工智能能力与实现完整递归式自我改进之间仍存在显著差距。",
+    "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "bedc5b99-2299-4a8a-9aeb-fc28f1a5f2a8": {
     "authors": [
       "Peng Li",
@@ -6306,10 +6586,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/cc05af78-0f0e-4815-a693-2f66df7453e1",
     "first_hotness": 654,
     "first_seen_date": "2026-12-13",
-    "hotness_delta": 0,
+    "hotness_delta": 6,
     "id": "cc05af78-0f0e-4815-a693-2f66df7453e1",
-    "last_seen_date": "2026-12-13",
-    "latest_hotness": 654,
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 660,
     "matched_keywords": {
       "deep_learning_sota": [
         "diffusion model"
@@ -6326,10 +6606,17 @@
           "daily",
           "weekly"
         ]
+      },
+      {
+        "date": "2026-12-14",
+        "hotness": 660,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
-    "peak_hotness": 654,
+    "peak_hotness": 660,
     "priority": "unscored",
     "published": "2026-12-10",
     "summary": "传统计算机图形学将场景布局与几何结构的构建，同将其渲染为像素图像的过程明确分离开来。相比之下，扩散模型（diffusion models）与流匹配模型（flow-matching models）虽在图像生成与编辑任务中占据主导地位，却难以有效处理文本、布局及结构化信息。自然语言提示无法精确指定字符形体（glyphs）、元素数量或空间坐标。此前的研究尝试通过潜在空间反演（inversion）、速度编辑（velocity editing）或注意力机制调控（attention manipulation）等方式引导生成过程，但因潜在表征高度耦合，仍难以实现精准可控。我们认为，精确控制理应发生在显式的像素空间，而非隐式的潜在空间；为此，我们提出“代码即像素”（Code as Pixels）——一种无需额外训练的新型框架，利用大语言模型生成的程序代码来引导图像扩散过程。该方法在扩散过程的中间阶段，对单步去噪所得的干净潜在表示进行解码，供编码智能体（coding agent）直接观察并编辑对应像素区域，随后仅对修改后的局部区域重新编码并继续去噪。在单轮次文生图（text-to-image）生成任务中，“代码即像素”在七项基准测试中的六项上刷新开源模型的最高性能纪录，整体表现超越Qwen-Image与Nano-Banana-Pro。仅经三轮细化迭代，该方法即可赋能冻结参数的文生图基础模型，实现无需微调的单轮次编辑与无漂移（drift-free）多轮次编辑，性能全面优于Nano-Banana-2与GPT-Image-2。进一步提升推理时计算开销后，甚至可使冻结参数的MiniMax-H3-Image模型性能超越商用闭源模型Nano-Banana-3。“代码即像素”由此巧妙融合了代码所赋予的确定性精确控制能力与扩散模型所具备的高度真实感生成与编辑能力。",
@@ -6989,6 +7276,35 @@
     "published": "2026-11-13",
     "summary": "通常，提示词（harness）优化研究是在固定策略模型和固定基准任务的前提下开展的。然而，一旦策略模型或基准任务发生变更，优化器便需判断：此前演化所得提示词中，哪些部分可直接复用，哪些部分需要重新调整。但仅靠提示词本身，往往无法说明先前各项修改的动因，也无法反映这些修改在实际评估中的具体表现。 本研究探讨“持续递归式自我改进”（CRSI）这一新范式，旨在使现有的提示词优化方法能够跨兼容基准任务或跨兼容策略模型持续演进。为此，我们提出“自我改进记忆”（Self-Improvement Memory, SIM）机制——该机制作用于提示词优化器本身，而非下游任务求解策略。SIM 按反复出现的提示词共性问题对各类修改进行归类，并系统记录每项修改的决策依据、预测效果、实测结果以及所处的具体评估上下文。随着优化过程持续推进，新的尝试将不断扩充这一记忆历史。 在涵盖四个不同领域的实验中，相较于仅延续原始提示词（harness-only）或仅延续根本原因分析（root-cause-only）的基线方法，采用 SIM 的方法在跨数据集及成对跨模型的对比评估中均取得了更高的最终得分。尤其在编程领域，基于十个独立初始运行所开展的配对续优化实验表明：引入 SIM 的续优化方案，其最终得分平均高出仅延续提示词的方案 2.36 分（$p = 0.003$）。",
     "title": "Self-Improvement Memory Enables Continual Recursive Self-Improvement",
+    "topics": []
+  },
+  "e4a67c6a-3f1f-4bbb-ba6a-a63ae747bd3d": {
+    "authors": [
+      "Valerio Capraro"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/e4a67c6a-3f1f-4bbb-ba6a-a63ae747bd3d",
+    "first_hotness": 239,
+    "first_seen_date": "2026-12-14",
+    "hotness_delta": 0,
+    "id": "e4a67c6a-3f1f-4bbb-ba6a-a63ae747bd3d",
+    "last_seen_date": "2026-12-14",
+    "latest_hotness": 239,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-14",
+        "hotness": 239,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 239,
+    "priority": "unscored",
+    "published": "2026-05-06",
+    "summary": "“大语言模型化”（LLMorphism）是一种带有偏见的认知倾向，即错误地认为人类的认知过程运作方式类似于大型语言模型。我认为，随着对话式大语言模型的兴起，这种偏见在心理层面正变得越来越“触手可及”、易于激活。当人工系统能够产出类人的语言时，人们可能进行一种反向推断：既然大语言模型能像人类一样说话，那么人类思维或许也像大语言模型一样运作。然而，这一推断本身存在偏差，因为语言输出层面的相似性，并不意味着认知架构层面也具有相似性。尽管如此，“大语言模型化”仍可能通过两种机制扩散：一是类比迁移（analogical transfer），即把大语言模型所具有的特征投射到人类身上；二是隐喻可得性（metaphorical availability），即大语言模型的相关术语逐渐成为文化中描述人类思维时高度显著、广为采用的表达词汇。本文将“大语言模型化”明确区别于机械拟人化（mechanomorphism）、人类拟物化（anthropomorphism）、计算主义（computationalism）、非人化（dehumanization）、物化（objectification）以及基于预测加工的心智理论（predictive-processing theories of mind）。文中进一步梳理了该倾向对工作、教育、责任归属、医疗健康、人际沟通、创造力乃至人类尊严等多方面产生的深远影响，同时也探讨了其作用的边界条件以及可能的抵制形式。最后，本文指出，当前公共讨论很可能遗漏了问题的一半：真正的问题不仅在于我们是否赋予机器过多的“心智”，更在于我们是否已开始赋予人类过少的“心智”。",
+    "title": "LLMorphism: When humans come to see themselves as language models",
     "topics": []
   },
   "e4b2c213-e36d-448e-af09-577ea9c72e40": {

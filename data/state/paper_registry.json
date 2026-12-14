@@ -102250,5 +102250,657 @@
       "llm_progress"
     ],
     "updated": "2026-12-10T18:59:59Z"
+  },
+  "2612.17845": {
+    "authors": [
+      "Yiyang Luo",
+      "Xueyuan Wu"
+    ],
+    "canonical_id": "2612.17845",
+    "categories": [
+      "stat.ME"
+    ],
+    "content_hash": "f20abda58a27a54f98c1562b37803dadbca413392e3877e9ed40c48f830c7810",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "stat.ME",
+    "priority": "unscored",
+    "published": "2026-12-11T01:40:36Z",
+    "report_count": 1,
+    "title": "Zero-affected Multivariate Tweedie Models with Common-shock Dependence",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-11T01:40:36Z"
+  },
+  "2612.18797": {
+    "authors": [
+      "Wirachapong Suwanphibun",
+      "Shivesh Prakash",
+      "Xin Yang Soo"
+    ],
+    "canonical_id": "2612.18797",
+    "categories": [
+      "cs.LG",
+      "q-fin.CP",
+      "q-fin.ST"
+    ],
+    "content_hash": "36d799072cf183a232627d489f8420f6cb497be2387828723e8bd095af83b761",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-11T16:34:48Z",
+    "report_count": 1,
+    "title": "What Can Machine Learning Learn About Bitcoin's Next-Day Direction?",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-11T16:34:48Z"
+  },
+  "2612.18909": {
+    "authors": [
+      "Shengbo Wang",
+      "Ke Li"
+    ],
+    "canonical_id": "2612.18909",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "31e3975670eee96a00282e1092865dabc2c114a7811ab08f01d6a46300e31d92",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-11T17:45:23Z",
+    "report_count": 1,
+    "title": "Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-11T17:45:23Z"
+  },
+  "2612.18915": {
+    "authors": [
+      "Enrico Santus",
+      "Ioana Baldini"
+    ],
+    "canonical_id": "2612.18915",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "76b353de700bc852050fdc3b5af15d015acd07553e21b5fd331628471578befa",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-11T17:51:17Z",
+    "report_count": 1,
+    "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T17:51:17Z"
+  },
+  "2612.18922": {
+    "authors": [
+      "Shiyun Lang",
+      "Haisu Guan",
+      "Yuliang Liu"
+    ],
+    "canonical_id": "2612.18922",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "ea6ff4d370959b72025bfa7507a428fbade4cc189dfec7025a6d938c7c3bfaba",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-11T17:58:26Z",
+    "report_count": 1,
+    "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T17:58:26Z"
+  },
+  "2612.18928": {
+    "authors": [
+      "Suhib Bani Melhem",
+      "Muhammed Golec",
+      "Abdulmalik Alwarafy",
+      "Yaser Khamayseh"
+    ],
+    "canonical_id": "2612.18928",
+    "categories": [
+      "cs.MA",
+      "cs.AI",
+      "cs.DC",
+      "cs.NI"
+    ],
+    "content_hash": "a9ad10d5a2c68e89616f9900796be66e167b55fa837aa9914e695003530a1fe2",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.MA",
+    "priority": "unscored",
+    "published": "2026-12-11T18:01:24Z",
+    "report_count": 1,
+    "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:01:24Z"
+  },
+  "2612.18949": {
+    "authors": [
+      "Saqib Hussain Bangash",
+      "Tanzeel Abbas",
+      "Muhammad Atif Saeed"
+    ],
+    "canonical_id": "2612.18949",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "c3cabefbe9d7329412e2e8a1c6834b3054919bc940a3de0d883fd7171e55c92c",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-11T18:15:59Z",
+    "report_count": 1,
+    "title": "When Should a NOVA Classifier Abstain? Benchmarking Model Uncertainty Against Expert Disagreement",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-11T18:15:59Z"
+  },
+  "2612.18954": {
+    "authors": [
+      "Ilia Mahrooghi",
+      "Emmanuel Abbe",
+      "Antoine Bosselut"
+    ],
+    "canonical_id": "2612.18954",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "c21e7869d40c8d702668d9eb97b227e3191ab94793d1453e3e225ab0515a25d1",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-11T18:20:30Z",
+    "report_count": 1,
+    "title": "The Scar of RL: Membership Inference Attack for Reasoning Models",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:20:30Z"
+  },
+  "2612.18956": {
+    "authors": [
+      "Reworr",
+      "Sree Sharvesh",
+      "Sid Black",
+      "Asa Cooper Stickland"
+    ],
+    "canonical_id": "2612.18956",
+    "categories": [
+      "cs.AI",
+      "cs.CR",
+      "cs.MA"
+    ],
+    "content_hash": "1bcb711638c65fd61f632b8d6b5d955ddc34b42f7822cb428ad38cb01b638e4a",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-11T18:21:47Z",
+    "report_count": 1,
+    "title": "Containing Rogue AI Swarms with Defender Agents",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:21:47Z"
+  },
+  "2612.18959": {
+    "authors": [
+      "Rui Wang"
+    ],
+    "canonical_id": "2612.18959",
+    "categories": [
+      "cs.LG",
+      "stat.ML"
+    ],
+    "content_hash": "86c6a4cd880537f439f137954532610ad3b25657897ee7f0c691920f5b522679",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-11T18:23:18Z",
+    "report_count": 1,
+    "title": "Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:23:18Z"
+  },
+  "2612.18963": {
+    "authors": [
+      "Sanjay Raghavendra",
+      "Zefang Liu",
+      "Kushal Chawla",
+      "Sangwoo Cho",
+      "Shi-Xiong Zhang",
+      "Sambit Sahu"
+    ],
+    "canonical_id": "2612.18963",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "4b2229461245242dc50271f6f7738da498ac88ddaf1dea2dd21b5e364139569c",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-11T18:27:19Z",
+    "report_count": 1,
+    "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:27:19Z"
+  },
+  "2612.18971": {
+    "authors": [
+      "Ayan Kumar Dutta",
+      "Ketan Rajawat"
+    ],
+    "canonical_id": "2612.18971",
+    "categories": [
+      "math.OC",
+      "cs.LG",
+      "stat.ML"
+    ],
+    "content_hash": "bc07f78337d60f5bcd658e994597a5eee246d20302cc43631a01554745d53910",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "math.OC",
+    "priority": "unscored",
+    "published": "2026-12-11T18:32:33Z",
+    "report_count": 1,
+    "title": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-11T18:32:33Z"
+  },
+  "2612.18973": {
+    "authors": [
+      "Chang Meng",
+      "Xiangfei Hu",
+      "Yuyang Ye",
+      "Nirvana Meratnia"
+    ],
+    "canonical_id": "2612.18973",
+    "categories": [
+      "cs.AR",
+      "cs.LG"
+    ],
+    "content_hash": "e80fb4101ef843305e8e1cadcf1f96a9e6a17a0e0fcaadeda57b5d795b2fa6da",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.AR",
+    "priority": "unscored",
+    "published": "2026-12-11T18:32:52Z",
+    "report_count": 1,
+    "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:32:52Z"
+  },
+  "2612.18998": {
+    "authors": [
+      "Lidiia Shchichko",
+      "Satyaveer S. Chauhan",
+      "Erick Delage",
+      "Roussos Dimitrakopoulos"
+    ],
+    "canonical_id": "2612.18998",
+    "categories": [
+      "math.OC",
+      "cs.LG"
+    ],
+    "content_hash": "a53827179a44214c59dc76c1006c1d33183487ba880eb609d33f5b8958396acd",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "math.OC",
+    "priority": "unscored",
+    "published": "2026-12-11T18:48:56Z",
+    "report_count": 1,
+    "title": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:48:56Z"
+  },
+  "2612.19017": {
+    "authors": [
+      "Sabrina Reguyal",
+      "Noah D. Goodman"
+    ],
+    "canonical_id": "2612.19017",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "5b06282e1e20bd684b2d4172dd0640df21704826209e57be00433ad6a5eb7fd1",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-11T18:56:07Z",
+    "report_count": 1,
+    "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:56:07Z"
+  },
+  "2612.19018": {
+    "authors": [
+      "João Viterbo Vieira",
+      "José P. Carvalho",
+      "A. Pedro Aguiar"
+    ],
+    "canonical_id": "2612.19018",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "0b6df4fd5cfb13194b759b4010589aa0f2f38a88250830d2c847858d404a3b9a",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-11T18:56:09Z",
+    "report_count": 1,
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:56:09Z"
+  },
+  "2612.19021": {
+    "authors": [
+      "Erin Craig",
+      "Jeffrey Näf",
+      "Snigdha Panigrahi"
+    ],
+    "canonical_id": "2612.19021",
+    "categories": [
+      "stat.ME",
+      "stat.ML"
+    ],
+    "content_hash": "491a6fc4d23141113e6c2923f26e905b5c096cf75dd129f662b7dc303345a102",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "stat.ME",
+    "priority": "unscored",
+    "published": "2026-12-11T18:57:30Z",
+    "report_count": 1,
+    "title": "Individualized predictive uncertainty via distributional random forests",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-11T18:57:30Z"
+  },
+  "2612.19022": {
+    "authors": [
+      "Guoyue Xu",
+      "Renzheng Zhang",
+      "Yuhan Liu",
+      "Sobin Alosious",
+      "Mengzhao Jia",
+      "Zehong Wang",
+      "Qian Ouyang",
+      "Yanfang Ye",
+      "Meng Jiang",
+      "Tengfei Luo"
+    ],
+    "canonical_id": "2612.19022",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "8779738c638efbd6f8f490984f9fd91433734e82d7106f2aefa162ea7d677e6a",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-11T18:57:36Z",
+    "report_count": 1,
+    "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:57:36Z"
+  },
+  "2612.19026": {
+    "authors": [
+      "Dheeraj Vattikonda",
+      "Michael Noukhovitch",
+      "Haolun Wu",
+      "Quan Shi",
+      "Aaron Courville",
+      "Christopher Pal",
+      "Siva Reddy",
+      "Laurent Charlin",
+      "Victor Barres",
+      "Emiliano Penaloza"
+    ],
+    "canonical_id": "2612.19026",
+    "categories": [
+      "cs.MA",
+      "cs.AI"
+    ],
+    "content_hash": "d8d461a514fb2096bb8945d1627b80b63891c54671dd76ddad3c48df4e0d86ee",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.MA",
+    "priority": "unscored",
+    "published": "2026-12-11T18:58:44Z",
+    "report_count": 1,
+    "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:58:44Z"
+  },
+  "2612.19029": {
+    "authors": [
+      "Daniel Sanchez",
+      "Tolga Birdal",
+      "Stefanos Zafeiriou",
+      "Simone Foti",
+      "Massimiliano Esposito"
+    ],
+    "canonical_id": "2612.19029",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "cb2e9f0708119aa54b99affaec3dac368653320b6ad17e75fe9edde3ce7e6eac",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-11T18:59:04Z",
+    "report_count": 1,
+    "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:59:04Z"
+  },
+  "2612.19030": {
+    "authors": [
+      "Syamantak Kumar",
+      "Brian Jiang",
+      "Noah Golowich",
+      "Purnamrita Sarkar"
+    ],
+    "canonical_id": "2612.19030",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "b5e1d77ba92abc193a9bf179cc2f41b81cb833e1bf1e0e71ec4d728e56b7359b",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.CR",
+    "priority": "unscored",
+    "published": "2026-12-11T18:59:06Z",
+    "report_count": 1,
+    "title": "EigenMark : Robust and Undetectable Image Watermarking",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-11T18:59:06Z"
+  },
+  "2612.19031": {
+    "authors": [
+      "Yining Yuan",
+      "Weiru Liu",
+      "Nirav Ajmeri"
+    ],
+    "canonical_id": "2612.19031",
+    "categories": [
+      "cs.MA",
+      "cs.AI"
+    ],
+    "content_hash": "0223e947f32cff398ac244b556c313ee514669d7906db604bd0a5c7703db8b9b",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.MA",
+    "priority": "unscored",
+    "published": "2026-12-11T18:59:07Z",
+    "report_count": 1,
+    "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:59:07Z"
+  },
+  "2612.19034": {
+    "authors": [
+      "Sara Pieri",
+      "Paul Pacaud",
+      "Josef Sivic",
+      "Shizhe Chen",
+      "Cordelia Schmid"
+    ],
+    "canonical_id": "2612.19034",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "content_hash": "b260b3d30024e3f53cb745fdfa08ccac23b7d6525cc54a79d91421a835da54ea",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-11T18:59:41Z",
+    "report_count": 1,
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-11T18:59:41Z"
+  },
+  "2612.19037": {
+    "authors": [
+      "Qinpei Luo",
+      "Ruichun Ma",
+      "Xinyu Zhang",
+      "Lili Qiu"
+    ],
+    "canonical_id": "2612.19037",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "8030eaea73c00509de3cfe2c707ebf1cb40392a730ce06609324f6f062b66a6b",
+    "first_seen_date": "2026-12-14",
+    "last_reported_date": "2026-12-14",
+    "last_seen_date": "2026-12-14",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-11T18:59:57Z",
+    "report_count": 1,
+    "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-11T18:59:57Z"
   }
 }
