@@ -102902,5 +102902,719 @@
       "deep_learning_sota"
     ],
     "updated": "2026-12-11T18:59:57Z"
+  },
+  "2612.19974": {
+    "authors": [
+      "Supriadi"
+    ],
+    "canonical_id": "2612.19974",
+    "categories": [
+      "q-fin.PM"
+    ],
+    "content_hash": "dbbdb8f8c51eaeef53e43e765ea255f020eba4572816cdb0177fdcba65cf89dd",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "q-fin.PM",
+    "priority": "unscored",
+    "published": "2026-12-12T14:04:30Z",
+    "report_count": 1,
+    "title": "Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation",
+    "topics": [
+      "quant_finance"
+    ],
+    "updated": "2026-12-12T14:04:30Z"
+  },
+  "2612.22660": {
+    "authors": [
+      "Ariel Linden"
+    ],
+    "canonical_id": "2612.22660",
+    "categories": [
+      "stat.ME"
+    ],
+    "content_hash": "4473f01bacc463c00eec18df02fbe37488b35289fbbc5a9aa271ad9234a85ec6",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "stat.ME",
+    "priority": "unscored",
+    "published": "2026-12-14T16:45:54Z",
+    "report_count": 1,
+    "title": "Quantile regression for panel data with higher-order autoregressive errors: Estimation and panel-robust inference",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-14T16:45:54Z"
+  },
+  "2612.22794": {
+    "authors": [
+      "Md Imbesat Hassan Rizvi",
+      "Subhabrata Dutta",
+      "Xiaodan Zhu",
+      "Iryna Gurevych"
+    ],
+    "canonical_id": "2612.22794",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "331bf6cca0dd9c117e5db43126f51fb4557ee321ecc95fe26b30f6f033387ea4",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-14T17:51:40Z",
+    "report_count": 1,
+    "title": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-14T17:51:40Z"
+  },
+  "2612.22800": {
+    "authors": [
+      "Mehreen Hossain Chowdhury",
+      "Sumaiya Ahmed Rani",
+      "Jannatul Fardus Rakhi",
+      "Syed Rifat Raiyan"
+    ],
+    "canonical_id": "2612.22800",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "content_hash": "b30217f9fa5883b7fe7fe83dad362a6485e9188eb5e63b799f2907b6c6321801",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-14T17:52:54Z",
+    "report_count": 1,
+    "title": "Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T17:52:54Z"
+  },
+  "2612.22802": {
+    "authors": [
+      "Wenhui Sun",
+      "Ming Zhao",
+      "Jianhua Lu"
+    ],
+    "canonical_id": "2612.22802",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "f0b713ed5ccd48b5b626934ba6190230da3fbec924494b3c606be563ff2eab78",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-14T17:55:25Z",
+    "report_count": 1,
+    "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T17:55:25Z"
+  },
+  "2612.22803": {
+    "authors": [
+      "Fred Glover",
+      "Gary Kochenberger",
+      "Haibo Wang"
+    ],
+    "canonical_id": "2612.22803",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "0ea4b6c1500177dadc2a69beb6e56491a7864056cb88ec37228162d52ab1c891",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-14T17:56:36Z",
+    "report_count": 1,
+    "title": "Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T17:56:36Z"
+  },
+  "2612.22806": {
+    "authors": [
+      "Juan Diego Toscano",
+      "Qile Jiang",
+      "George Em Karniadakis"
+    ],
+    "canonical_id": "2612.22806",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "math.NA",
+      "physics.comp-ph"
+    ],
+    "content_hash": "c5e3fd821418f0f538a066d4c3e3e91536087e31eeff24564c275c6c3c82f4ee",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-14T17:57:26Z",
+    "report_count": 1,
+    "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T17:57:26Z"
+  },
+  "2612.22815": {
+    "authors": [
+      "Francesco Compagno",
+      "Daira Pinto Prieto",
+      "Jan-Christoph Kalo",
+      "Paul Groth"
+    ],
+    "canonical_id": "2612.22815",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "421aebba9e2b90a080e8e0469eaa13f0fef7e4b8ee5cc7ffd344193396e99105",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-14T18:01:33Z",
+    "report_count": 1,
+    "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-14T18:01:33Z"
+  },
+  "2612.22831": {
+    "authors": [
+      "Jasin Cekinmez",
+      "Addison J. Wu",
+      "Thomas L. Griffiths",
+      "Zhuang Liu",
+      "Karthik Narasimhan"
+    ],
+    "canonical_id": "2612.22831",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "content_hash": "35ca33236a05f6efccecc584be61c6a7b52c78b155479bdc4ec62764011cc3dd",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-14T18:10:32Z",
+    "report_count": 1,
+    "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:10:32Z"
+  },
+  "2612.22864": {
+    "authors": [
+      "Daniel C. Friedman",
+      "Eamon Duede"
+    ],
+    "canonical_id": "2612.22864",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "802005ab1a3421f761afebf002f14dcf24053b1a369b7fdcbe7b608e551325c1",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-14T18:31:53Z",
+    "report_count": 1,
+    "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:31:53Z"
+  },
+  "2612.22881": {
+    "authors": [
+      "Kunjian Wang"
+    ],
+    "canonical_id": "2612.22881",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "content_hash": "9b42f52db84a35f2d44d58579954ff3621f21e0854b433766e1ae0b3f24de719",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-14T18:40:46Z",
+    "report_count": 1,
+    "title": "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:40:46Z"
+  },
+  "2612.22896": {
+    "authors": [
+      "Tarun Kumar Sharma"
+    ],
+    "canonical_id": "2612.22896",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "8f567026ff96b58d20cef38f2c94aed8cef89825adcc3b1686545a49e109b8a2",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-14T18:46:24Z",
+    "report_count": 1,
+    "title": "Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:46:24Z"
+  },
+  "2612.22897": {
+    "authors": [
+      "Loren Ashfield",
+      "Daniel Rupawalla"
+    ],
+    "canonical_id": "2612.22897",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "783e3ab73ee3f92c8f9d7adb6c9e2211e016cbcd8e10e4f93e90f600af642a09",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-14T18:46:28Z",
+    "report_count": 1,
+    "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-14T18:46:28Z"
+  },
+  "2612.22908": {
+    "authors": [
+      "Finn Boyer",
+      "Philipp Gessler",
+      "Ross Knapman",
+      "Karin Everschor-Sitte",
+      "Atreya Majumdar"
+    ],
+    "canonical_id": "2612.22908",
+    "categories": [
+      "cond-mat.dis-nn",
+      "cs.LG",
+      "physics.app-ph"
+    ],
+    "content_hash": "933fda00c4472d0c92a537cee4ef360a4a1e40bc10fd5af2cb4c37749c51ffe0",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cond-mat.dis-nn",
+    "priority": "unscored",
+    "published": "2026-12-14T18:50:45Z",
+    "report_count": 1,
+    "title": "Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:50:45Z"
+  },
+  "2612.22913": {
+    "authors": [
+      "Hamed Amini",
+      "Shohreh Kasaei"
+    ],
+    "canonical_id": "2612.22913",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "677d82ceb8bc1120ddf77cb5fe914509a2d66b7a5876b77dc773ebe4755cbb82",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-14T18:52:09Z",
+    "report_count": 1,
+    "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:52:09Z"
+  },
+  "2612.22916": {
+    "authors": [
+      "Sajjad Karimi",
+      "Zuzana Koscova",
+      "Qiao Li",
+      "Gari D. Clifford",
+      "Viola Vaccarino",
+      "Amit J. Shah",
+      "and Reza Sameni"
+    ],
+    "canonical_id": "2612.22916",
+    "categories": [
+      "cs.LG",
+      "eess.SP"
+    ],
+    "content_hash": "80f11832eb56f8aa5e2af6c4063dc759dc495bbf2720bb5aa730a39f5168959f",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-14T18:52:48Z",
+    "report_count": 1,
+    "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:52:48Z"
+  },
+  "2612.22920": {
+    "authors": [
+      "Wanying Dou",
+      "Linkai Peng",
+      "Zhixiang Wang",
+      "Ziliang Hong",
+      "Alexander Misharin",
+      "Ulas Bagci"
+    ],
+    "canonical_id": "2612.22920",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "ac023faed9823cfd7f078b3e0aec35e25903381417947b2c155733c83b8b14a8",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-14T18:54:04Z",
+    "report_count": 1,
+    "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:54:04Z"
+  },
+  "2612.22921": {
+    "authors": [
+      "Kisung Shin",
+      "Chang-Hoon Jeong",
+      "Hanwool Sul",
+      "Byoung-Tak Zhang"
+    ],
+    "canonical_id": "2612.22921",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "11c527cc131382f60cb10d4ad437412bf3f42897cb267fabfb47b5ebd6b5c2a3",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-14T18:54:06Z",
+    "report_count": 1,
+    "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:54:06Z"
+  },
+  "2612.22933": {
+    "authors": [
+      "Haoyan Yang",
+      "Sai Akhil Kogilathota",
+      "Xiang Li",
+      "Solha Park",
+      "Tianming Sha",
+      "Jiawei Zhou"
+    ],
+    "canonical_id": "2612.22933",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "b16715e995f938bcdb083aba2fddd3b0f50a3c7c89bbd0078d646110580bf7de",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-14T18:57:06Z",
+    "report_count": 1,
+    "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:57:06Z"
+  },
+  "2612.22935": {
+    "authors": [
+      "Nengneng Yu",
+      "Peiqing Chen",
+      "Yuchen You",
+      "Sixian Xiong",
+      "Yibo Zhao",
+      "Lin Yang",
+      "Zaoxing Liu"
+    ],
+    "canonical_id": "2612.22935",
+    "categories": [
+      "cs.AI",
+      "cs.MA",
+      "cs.OS",
+      "cs.PF",
+      "cs.SE"
+    ],
+    "content_hash": "e9a2bd3e8cde2107649821e9e620b9f2cf895f869076272d641e28e8651c1e2f",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-14T18:57:31Z",
+    "report_count": 1,
+    "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:57:31Z"
+  },
+  "2612.22939": {
+    "authors": [
+      "Gabrielle Kaili-May Liu",
+      "Ben Bogin",
+      "Shawn Xu",
+      "Dror Marcus",
+      "Shruthi Prabhakara",
+      "Avinatan Hassidim",
+      "Yossi Matias",
+      "Arman Cohan",
+      "Alon Jacovi",
+      "Mohit Agarwal"
+    ],
+    "canonical_id": "2612.22939",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "b1bc1d463d87ac87240a706c56d9a929d496a2628dda95730f7b8ce90e82826a",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-14T18:57:58Z",
+    "report_count": 1,
+    "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:57:58Z"
+  },
+  "2612.22951": {
+    "authors": [
+      "Canyu Zhao",
+      "Xunzhi Xiang",
+      "Zhu Yu",
+      "Wenbo Hu",
+      "Kunhao Liu",
+      "Hao Chen",
+      "Mingyu Liu",
+      "Weijie Wang",
+      "Hua Geng",
+      "Duochao Shi",
+      "Liyang Li",
+      "Ying Shan",
+      "Chunhua Shen"
+    ],
+    "canonical_id": "2612.22951",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "7f994e947353711ba016e437cec81ab4ce5593ea6027cff6f70b2bff72054fa4",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-14T18:59:05Z",
+    "report_count": 1,
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:59:05Z"
+  },
+  "2612.22952": {
+    "authors": [
+      "Arkan Kautsar",
+      "Shibo Jin"
+    ],
+    "canonical_id": "2612.22952",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "a4f0e01ab07b4de2756dbbd236b94b875be3f21a9cbff60a21ccb697b7833692",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-14T18:59:13Z",
+    "report_count": 1,
+    "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-14T18:59:13Z"
+  },
+  "2612.22953": {
+    "authors": [
+      "Bihe Zhao",
+      "Xun Wang",
+      "Franziska Boenisch",
+      "Adam Dziedzic"
+    ],
+    "canonical_id": "2612.22953",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "306f7de5cdf79f3828b8232682f2470e8fe1504c3c238e38e40bc861799db186",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-14T18:59:16Z",
+    "report_count": 1,
+    "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:59:16Z"
+  },
+  "2612.22959": {
+    "authors": [
+      "Wenrui Bao",
+      "Anh Dao",
+      "Chetan Choudhary",
+      "Huanrui Yang",
+      "Di Wu",
+      "Yuzhang Shang"
+    ],
+    "canonical_id": "2612.22959",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "02a85c6c5d31cef9c73aa8822cdf3b1d81bb79b27779d3f49afef6ed3f15305f",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-14T18:59:36Z",
+    "report_count": 1,
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-14T18:59:36Z"
+  },
+  "2612.22960": {
+    "authors": [
+      "Ibrahim Engin Taze",
+      "Martin Masanes Didyk",
+      "Yashar Eftekhar Azam"
+    ],
+    "canonical_id": "2612.22960",
+    "categories": [
+      "cs.LG",
+      "eess.SY",
+      "math.OC"
+    ],
+    "content_hash": "7db283f337369af6e6335aa399d70466843e42b611fdaca7369584536d5af9f7",
+    "first_seen_date": "2026-12-15",
+    "last_reported_date": "2026-12-15",
+    "last_seen_date": "2026-12-15",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-14T18:59:41Z",
+    "report_count": 1,
+    "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-14T18:59:41Z"
   }
 }
