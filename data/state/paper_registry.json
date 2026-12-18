@@ -104379,7 +104379,7 @@
     "content_hash": "f89113c31ddb0369c40f26f51ef085b9dd8412240845fe98de1b9248fa60a044",
     "first_seen_date": "2026-12-17",
     "last_reported_date": "2026-12-17",
-    "last_seen_date": "2026-12-17",
+    "last_seen_date": "2026-12-18",
     "latest_version": 1,
     "primary_category": "q-fin.PM",
     "priority": "unscored",
@@ -105222,5 +105222,689 @@
       "deep_learning_sota"
     ],
     "updated": "2026-12-16T18:59:56Z"
+  },
+  "2612.28562": {
+    "authors": [
+      "Mikihito Nishi"
+    ],
+    "canonical_id": "2612.28562",
+    "categories": [
+      "econ.EM"
+    ],
+    "content_hash": "90365201179416eb8bdd8f443d2730e8e8262e6799b2643e87559c21af92519e",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "econ.EM",
+    "priority": "unscored",
+    "published": "2026-12-17T12:42:44Z",
+    "report_count": 1,
+    "title": "Post-Clustering Heterogeneity Pursuit in Panel Data: A Projection Approach",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-17T12:42:44Z"
+  },
+  "2612.29341": {
+    "authors": [
+      "Adam Karvonen",
+      "Johannes Treutlein",
+      "Jan Betley",
+      "Jorio Cocola",
+      "Owain Evans"
+    ],
+    "canonical_id": "2612.29341",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "f87e6d2ea7aa7a0a4edfbe551ac5174f9727ac7dd06eb67d86d5b42ae15355f0",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-17T18:34:13Z",
+    "report_count": 1,
+    "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:34:13Z"
+  },
+  "2612.29342": {
+    "authors": [
+      "Hao Chen",
+      "Guodong Lv",
+      "Kewei Zhang",
+      "Wenbo Huang",
+      "Yintianrun Zhang",
+      "Daquan Zhou"
+    ],
+    "canonical_id": "2612.29342",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "content_hash": "e5d19c1d69ec10116deef8b5d13a3cb5abe50e119a2889afba2ce62cb08cdac4",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-17T18:34:37Z",
+    "report_count": 1,
+    "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:34:37Z"
+  },
+  "2612.29360": {
+    "authors": [
+      "Geewook Kim",
+      "Sangdoo Yun"
+    ],
+    "canonical_id": "2612.29360",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "content_hash": "3f6d1d40f9e9fc0acd987019b5ea39596314c535acc82c36bbce75082ced1b60",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-17T18:41:32Z",
+    "report_count": 1,
+    "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:41:32Z"
+  },
+  "2612.29367": {
+    "authors": [
+      "Shuhong Zheng",
+      "Sushant Veer",
+      "Thomas Tian",
+      "Han Qi",
+      "Yulong Cao",
+      "Chaowei Xiao",
+      "Yan Wang",
+      "Igor Gilitschenski",
+      "Boris Ivanovic",
+      "Marco Pavone",
+      "Xinshuo Weng"
+    ],
+    "canonical_id": "2612.29367",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "content_hash": "f5eb2cf146ac96dc58d6cda01733303672aeb3096e454a4b09d217da8a2b0e2a",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-17T18:44:06Z",
+    "report_count": 1,
+    "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-17T18:44:06Z"
+  },
+  "2612.29372": {
+    "authors": [
+      "Jun Yang"
+    ],
+    "canonical_id": "2612.29372",
+    "categories": [
+      "cs.CL",
+      "cs.CR",
+      "cs.LG"
+    ],
+    "content_hash": "e028831aebc01979d5ac09e626ba9d915db422b8d0d58e3c0fc455bc96b100ac",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-17T18:47:03Z",
+    "report_count": 1,
+    "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:47:03Z"
+  },
+  "2612.29373": {
+    "authors": [
+      "Xiyuan Wei",
+      "Siqi Guo",
+      "Fahim Ahmed Zaman",
+      "Yuyi Chen",
+      "Xiaodong Wu",
+      "Kan Liu",
+      "Tianbao Yang"
+    ],
+    "canonical_id": "2612.29373",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "content_hash": "994370ae7a7ff86e8a50e5c3f977de2c20a69ef9e7bc85d292d06f4bb4fcca6b",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-17T18:47:23Z",
+    "report_count": 1,
+    "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-17T18:47:23Z"
+  },
+  "2612.29375": {
+    "authors": [
+      "Elie Aljalbout",
+      "Moritz Reuss",
+      "Alperen Degirmenci",
+      "Jenai Xuning Yang",
+      "Yashraj Narang",
+      "Fabio Ramos"
+    ],
+    "canonical_id": "2612.29375",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "content_hash": "3ac7e24adfcdbc7915acc5be3ddb7023b9d56043ea8c2d410a2f649a60799c9c",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-17T18:47:30Z",
+    "report_count": 1,
+    "title": "WAMology: What Matters in World Action Modeling",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-17T18:47:30Z"
+  },
+  "2612.29384": {
+    "authors": [
+      "Xin Xu",
+      "Yuxiang Liu",
+      "Yang Liu",
+      "Jiayu Lu"
+    ],
+    "canonical_id": "2612.29384",
+    "categories": [
+      "cs.SE",
+      "cs.AI"
+    ],
+    "content_hash": "8cc90c989d9e49325cf1fcba9f0a9e41dddb4c500348568479af0625bc34e44c",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.SE",
+    "priority": "unscored",
+    "published": "2026-12-17T18:49:50Z",
+    "report_count": 1,
+    "title": "Self-Induced Livelock in LLM Agent Harnesses",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:49:50Z"
+  },
+  "2612.29390": {
+    "authors": [
+      "Akshat Valse",
+      "Mahdi Samani",
+      "Ali Jannesari"
+    ],
+    "canonical_id": "2612.29390",
+    "categories": [
+      "cs.LG",
+      "cs.DC",
+      "cs.PF"
+    ],
+    "content_hash": "757de2cccdf11144081d4fe96da327f62180958228d732ddfcd3a7ea265ce44b",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-17T18:50:32Z",
+    "report_count": 1,
+    "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:50:32Z"
+  },
+  "2612.29391": {
+    "authors": [
+      "Sai T. Reddy",
+      "Evangelos Stamkopoulos",
+      "Théo Schifferli",
+      "Thomas Bikias"
+    ],
+    "canonical_id": "2612.29391",
+    "categories": [
+      "cs.AI",
+      "q-bio.BM"
+    ],
+    "content_hash": "24a86ef314851ee6e6daf0999f98f76b2a1641216c541f08858744807d18c405",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-17T18:50:48Z",
+    "report_count": 1,
+    "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:50:48Z"
+  },
+  "2612.29393": {
+    "authors": [
+      "Boyang Deng",
+      "Carl Vondrick",
+      "Raja Giryes",
+      "Santhosh Kumar Ramakrishnan",
+      "Kevin Chen",
+      "Gordon Wetzstein",
+      "Philipp Krähenbühl",
+      "Vladlen Koltun"
+    ],
+    "canonical_id": "2612.29393",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "content_hash": "cd88b38d062ebb79ff5038fa81254ba372a7219a5804de2b36b71ee047e40cce",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-17T18:51:00Z",
+    "report_count": 1,
+    "title": "Benchmarking Embodied Fluid Intelligence",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:51:00Z"
+  },
+  "2612.29395": {
+    "authors": [
+      "Sebastian Benthall"
+    ],
+    "canonical_id": "2612.29395",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "26e466ca3310bddf03fe08a9cdeb2792e9ee4fa43998787970331738643ab8ed",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-17T18:51:12Z",
+    "report_count": 1,
+    "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:51:12Z"
+  },
+  "2612.29398": {
+    "authors": [
+      "Matthew Gombolay"
+    ],
+    "canonical_id": "2612.29398",
+    "categories": [
+      "cs.AI",
+      "cs.HC",
+      "cs.LG",
+      "cs.MA"
+    ],
+    "content_hash": "c0bf0835a46aeebe89fc25288ebaef3f9e8205730f3bf6aff543adb32e181a02",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-17T18:52:19Z",
+    "report_count": 1,
+    "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:52:19Z"
+  },
+  "2612.29399": {
+    "authors": [
+      "Soroosh Tayebi Arasteh",
+      "Andreas Maier",
+      "Daniel Truhn"
+    ],
+    "canonical_id": "2612.29399",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "f9d71589187847b6d3ea1ff654638f51833e886c97f9db29a8836daa5d445bff",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-17T18:52:22Z",
+    "report_count": 1,
+    "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:52:22Z"
+  },
+  "2612.29403": {
+    "authors": [
+      "Subrata Ashe",
+      "Thomas Rochman",
+      "Naren Nallapareddy",
+      "Adhithya Ravichandran"
+    ],
+    "canonical_id": "2612.29403",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "02f6d639d587962dec2847d198206c71715a468144fc473f75463ea4b6892d78",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-17T18:53:52Z",
+    "report_count": 1,
+    "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:53:52Z"
+  },
+  "2612.29410": {
+    "authors": [
+      "Arnav Mantro",
+      "Leslie Barrett"
+    ],
+    "canonical_id": "2612.29410",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "b917b6b7c4f8878e2789812827d4aee6d7c78af1d2264c314da59bbff77704fa",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-17T18:55:38Z",
+    "report_count": 1,
+    "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-17T18:55:38Z"
+  },
+  "2612.29411": {
+    "authors": [
+      "Tian Gao",
+      "Zhengxu Yan",
+      "Anubha Mahajan",
+      "Rohan Tan Bhowmik",
+      "Joey Hejna",
+      "Dorsa Sadigh",
+      "Chelsea Finn"
+    ],
+    "canonical_id": "2612.29411",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "content_hash": "2894259333686cf5c00e06d874f36e21861934b84cd5ba4970021d2f60b1cfbb",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-17T18:56:28Z",
+    "report_count": 1,
+    "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:56:28Z"
+  },
+  "2612.29415": {
+    "authors": [
+      "Jungwon Choi",
+      "Saehoon Kim",
+      "Byungseok Roh",
+      "Juho Lee"
+    ],
+    "canonical_id": "2612.29415",
+    "categories": [
+      "cs.CL",
+      "cs.LG",
+      "cs.SD"
+    ],
+    "content_hash": "49803ac1c1055c995f5b7b819dd704c07997d087d418949a8df79a85ea542929",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-17T18:56:48Z",
+    "report_count": 1,
+    "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:56:48Z"
+  },
+  "2612.29416": {
+    "authors": [
+      "Aditya N. Singh"
+    ],
+    "canonical_id": "2612.29416",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "d2ed87e3fc55ca7cd390bc7f523f8213c56ad26ae549e2fd8ced426ed4e650fe",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-17T18:56:59Z",
+    "report_count": 1,
+    "title": "Executable annotations of SAE features",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-17T18:56:59Z"
+  },
+  "2612.29424": {
+    "authors": [
+      "Qingle Liu",
+      "Chunyu Liu",
+      "Wenyi Li",
+      "Deyao Hong",
+      "Yong Yan",
+      "Kaicheng Yang",
+      "Kaituo Feng",
+      "Mingju Gao",
+      "Zheng Jiang",
+      "Yizhe Chi",
+      "Youjie Zheng",
+      "Zhikai Wang",
+      "Jinxi Li",
+      "Cheng Qian",
+      "Shulin Tian",
+      "Bingxiang He",
+      "Xiangyang Wang",
+      "Lang Feng",
+      "Siqi Zhong",
+      "Qiran Liu",
+      "Calvin Xiao",
+      "Kaisen Yang",
+      "Huan-ang Gao"
+    ],
+    "canonical_id": "2612.29424",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "5f75e21e6ea4fae75f86ca448f932c52bb8d72fe31997529b27972144fca8b1a",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-17T18:58:00Z",
+    "report_count": 1,
+    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:58:00Z"
+  },
+  "2612.29444": {
+    "authors": [
+      "Umair Nawaz",
+      "Ufaq Khan",
+      "Abdelrahman M. Shaker",
+      "Muhammad Haris Khan",
+      "Salman Khan",
+      "Fahad Shahbaz Khan"
+    ],
+    "canonical_id": "2612.29444",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "855a43bf1dc3915e7e444e5a34d918c69394cda3da6208046171d08aad3c60e0",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-17T18:59:57Z",
+    "report_count": 1,
+    "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-17T18:59:57Z"
+  },
+  "2612.29447": {
+    "authors": [
+      "Shravan Venkatraman",
+      "Abdelrahman Shaker",
+      "Rao Muhammad Anwer",
+      "Salman Khan",
+      "Fahad Khan"
+    ],
+    "canonical_id": "2612.29447",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "content_hash": "336a239aa2ffa46b5e81ebda9182d0a2f2a2896255844f46b99f818e625afb13",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-17T18:59:58Z",
+    "report_count": 1,
+    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:59:58Z"
+  },
+  "2612.29450": {
+    "authors": [
+      "Konstantinos Kalyfommatos",
+      "Andrianos Michail",
+      "Marius Huber",
+      "Bill Psomas",
+      "Simon Clematide",
+      "Juri Opitz"
+    ],
+    "canonical_id": "2612.29450",
+    "categories": [
+      "cs.CL",
+      "cs.IR"
+    ],
+    "content_hash": "15aec07a082e6351e49f3413cd19a52b2121448460a0f34e324b97fc0ad06d36",
+    "first_seen_date": "2026-12-18",
+    "last_reported_date": "2026-12-18",
+    "last_seen_date": "2026-12-18",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-17T18:59:59Z",
+    "report_count": 1,
+    "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-17T18:59:59Z"
   }
 }
