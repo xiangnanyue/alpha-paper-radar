@@ -740,10 +740,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/198a107c-8b61-4c93-8370-5a296e6c72dc",
     "first_hotness": 634,
     "first_seen_date": "2026-12-13",
-    "hotness_delta": 0,
+    "hotness_delta": -1,
     "id": "198a107c-8b61-4c93-8370-5a296e6c72dc",
-    "last_seen_date": "2026-12-18",
-    "latest_hotness": 667,
+    "last_seen_date": "2026-12-19",
+    "latest_hotness": 666,
     "matched_keywords": {
       "deep_learning_sota": [
         "mixture-of-experts"
@@ -789,6 +789,13 @@
       {
         "date": "2026-12-18",
         "hotness": 667,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-19",
+        "hotness": 666,
         "sources": [
           "weekly"
         ]
@@ -1005,6 +1012,39 @@
     "published": "2026-11-23",
     "summary": "长期以来，Android 内核一直深受上游 Linux 主线内核补丁传播缓慢之苦，相关修复往往远晚于常规 Linux 发行版抵达终端设备。直至近期，这一延迟在很大程度上仍仅被视为补丁管理问题；而随着大语言模型（LLM）智能体能力的快速提升，它正日益演变为一个可被主动利用的安全威胁：公开的上游补丁如今可直接作为蓝图，用于在下游设备完成修复之前，快速构建出可实际运行的“n日漏洞”（n-day）利用程序。为端到端验证这一威胁，我们构建了一条自动化流水线：该流水线首先筛选上游 Linux 补丁，继而在 Android 目标设备上复现内存安全类漏洞，并驱动一个 LLM 智能体，从不受信任的应用程序出发，自主构造本地提权（LPE）利用代码。在涵盖 33 个月内报告的 152 个候选 CVE 的测试中，我们成功复现了其中 38 个漏洞，并在真实生产环境防护措施下生成了 17 个经独立验证有效的利用程序。整个利用过程耗时中位数为 14.3 小时（以智能体运行时间计），API 调用成本中位数为 321 美元，利用成功率中位数达 90%；在面向 Pixel 9 和 Pixel 10 设备开展的 14 次试验中，有 12 次取得成功。值得注意的是，该流水线所依赖的全部模型均为公开可得、开箱即用的商用模型。更令人意外的是，在这 17 个被成功利用的 CVE 中，仅有 3 个曾出现在 Android 安全公告（Android Security Bulletin）中，表明业界对上游补丁中究竟有哪些真正修复了影响 Android 内核的安全漏洞，尚缺乏足够可见性。而这 17 个 CVE 对应的上游补丁，抵达 Pixel 设备的中位延迟高达 181 天。综上所述，这些结果揭示了一种严峻的攻防不对称性：攻击者正日益具备在数小时内完成自动化利用的能力，而防御方识别漏洞并部署修复方案的过程，却仍停留在以数月为单位的时间尺度上。",
     "title": "Aftershock: Yesterday's Linux Kernel Bugs, Tomorrow's Android Exploits",
+    "topics": []
+  },
+  "1c35b97b-5db3-410f-addc-1b42e86ef5d7": {
+    "authors": [
+      "Nikita Starodubcev",
+      "Ilia Sudakov",
+      "Ilya Drobyshevskiy",
+      "Artem Babenko",
+      "Dmitry Baranchuk"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/1c35b97b-5db3-410f-addc-1b42e86ef5d7",
+    "first_hotness": 107,
+    "first_seen_date": "2026-12-19",
+    "hotness_delta": 0,
+    "id": "1c35b97b-5db3-410f-addc-1b42e86ef5d7",
+    "last_seen_date": "2026-12-19",
+    "latest_hotness": 107,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-19",
+        "hotness": 107,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 107,
+    "priority": "unscored",
+    "published": "2026-05-15",
+    "summary": "视觉Transformer（ViT）以存在高范数的图像块标记（patch-token）离群值为特点，这些离群值会损害特征图的质量；而“注册标记”（register tokens）可有效缓解这一问题。随着扩散模型日益采用Transformer架构，并逐步转向像素空间训练，其结构形式也愈发接近ViT，这自然引出一个问题：注册标记对扩散Transformer（DiT）是否同样有效？本文研究表明，DiT与ViT在关键方面存在差异：DiT并不表现出图像块标记离群值现象。然而有趣的是，注册标记却能显著提升像素空间DiT的收敛速度与生成质量。通过对中间表征的分析，我们发现：在高噪声水平下，注册标记能够生成更为干净、清晰的特征图，这可能是其在像素空间生成任务中表现优异的重要原因。此外，我们还观察到，近期提出的若干像素空间DiT架构已隐式地融入了类似注册标记的机制，这或许能在一定程度上解释其出色的实证性能。受上述洞见启发，我们进一步探索了一种参数高效型双流架构——该架构专门对注册标记的处理进行优化，在几乎不增加运行时开销的前提下，有效提升了像素空间生成质量。",
+    "title": "Registers Matter for Pixel-Space Diffusion Transformers",
     "topics": []
   },
   "1e66d84c-dd1e-44b4-91ec-25156e8ffb95": {
@@ -2378,7 +2418,7 @@
     "first_seen_date": "2026-12-18",
     "hotness_delta": 0,
     "id": "489eab2c-677f-4d06-be40-be82edc1db92",
-    "last_seen_date": "2026-12-18",
+    "last_seen_date": "2026-12-19",
     "latest_hotness": 630,
     "matched_keywords": {},
     "observations": [
@@ -2387,6 +2427,13 @@
         "hotness": 630,
         "sources": [
           "daily",
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-19",
+        "hotness": 630,
+        "sources": [
           "weekly"
         ]
       }
@@ -3578,6 +3625,42 @@
       "llm_progress"
     ]
   },
+  "5e1459cb-501d-4149-a196-7ffe44a710d3": {
+    "authors": [
+      "Haggai Roitman"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/5e1459cb-501d-4149-a196-7ffe44a710d3",
+    "first_hotness": 412,
+    "first_seen_date": "2026-12-19",
+    "hotness_delta": 0,
+    "id": "5e1459cb-501d-4149-a196-7ffe44a710d3",
+    "last_seen_date": "2026-12-19",
+    "latest_hotness": 412,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent",
+        "rag"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-19",
+        "hotness": 412,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 412,
+    "priority": "unscored",
+    "published": "2026-06-22",
+    "summary": "《面向智能体的AI实践指南》是一本面向从业者的全面参考手册，专为构建自主式人工智能系统而编写。本书覆盖了从基础原理到生产部署的完整技术栈，并围绕一个核心论点展开：要构建卓越的智能体系统，必须深入理解整个技术流水线的每一层，而不能仅局限于某一层。全书首先介绍大语言模型（LLM）这一底层基础——包括Transformer架构、GPU计算系统、模型预训练与微调（监督微调SFT、低秩适配LoRA、混合专家MoE）、模型压缩技术以及推理优化方法；这些内容被视作不可或缺的基础支撑，而非全书的首要关注焦点。随后，本书深入探讨对齐与推理层：涵盖基于人类反馈的强化学习（RLHF）、近端策略优化（PPO）、直接偏好优化（DPO）及其各类变体、生成式强化策略优化（GRPO）、奖励建模，以及面向大规模推理模型的强化学习方法（包括思维链推理和测试时缩放）。全书后半部分则聚焦于智能体AI本身，涵盖智能体训练与基于轨迹的强化学习、检索增强生成（RAG及智能体式RAG）、记忆系统（上下文内记忆、外部记忆、情节记忆与语义记忆）、智能体运行时框架设计与上下文管理、循环工程（推理时强化学习、生成—验证—重试优化、自适应预算控制），以及一套系统的智能体设计模式分类体系。书中还深入剖析了智能体间的协同机制：包括模型上下文协议（MCP）、智能体能力与工具调用、智能体间通信协议（A2A），以及涵盖中心化、去中心化与分层结构的多智能体系统架构。最后，本书以智能体开发框架、智能体用户界面（UI）设计、面向智能体任务的评估方法论，以及生产环境部署收尾。每一章均兼顾严谨的理论基础与切实可行的工程实践指导，辅以可运行的代码示例，并引用相关领域的前沿原始文献。",
+    "title": "The Hitchhiker's Guide to Agentic AI: From Foundations to Systems",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "61ece869-d4e0-457d-b08c-7e33bf5c243d": {
     "authors": [
       "William Robert Gore"
@@ -3683,6 +3766,37 @@
     "published": "2026-11-23",
     "summary": "我们提出了“织机注意力”（loom attention）机制，该机制允许Transformer模型在处理每个词元时动态重构其内部计算通路：具体而言，将某一层注意力头的“纵向注意力”（即在先前各层注意力头输出之上进行的注意力计算，用以生成当前头的查询、键和值）与“横向注意力”（即在词元序列上进行的传统注意力计算）交织融合。我们通过一种高效实现方式来具化纵向注意力：即对每个词元所对应的矩阵记忆（matrix memory）执行归一化且带门控的线性注意力。该矩阵记忆用于存储经压缩后的各注意力头输出，并构成一条独立的第二残差通路。由此构建出LoomFormer模型——一种双流架构，将控制信息与内容信息分别交由向量流（vector stream）和矩阵流（matrix stream）承载与处理。在语言建模及各类下游任务中，无论模型规模大小或训练所用token总量如何，LoomFormer均能媲美计算开销超其3倍以上的标准Transformer模型，以及近期基于残差流设计的基线模型（如HC/mHC、MUDDFormer、AttnRes），后者的计算开销约为LoomFormer的1.7–2.8倍。例如，在同等3000亿token数据集上训练、仅增加2%额外FLOPs的前提下，LoomPythia-2.8B模型在各项下游任务上的平均性能提升约为mHC-Pythia-2.8B相对于Pythia-2.8B提升幅度的1.6倍；同时，其零样本（0-shot）性能与Pythia-12B相当，五样本（5-shot）性能甚至超越Pythia-12B。代码已开源：https://github.com/Caiyun-AI/LoomFormer",
     "title": "Rewirable Circuits in Transformers with Loom Attention",
+    "topics": []
+  },
+  "6597d8bf-54aa-41ca-8989-24414231d051": {
+    "authors": [
+      "Jenna Russell",
+      "Marzena Karpinska",
+      "Mohit Iyyer"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/6597d8bf-54aa-41ca-8989-24414231d051",
+    "first_hotness": 112,
+    "first_seen_date": "2026-12-19",
+    "hotness_delta": 0,
+    "id": "6597d8bf-54aa-41ca-8989-24414231d051",
+    "last_seen_date": "2026-12-19",
+    "latest_hotness": 112,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-19",
+        "hotness": 112,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 112,
+    "priority": "unscored",
+    "published": "2025-01-26",
+    "summary": "在本文中，我们研究了人类检测由商业大语言模型（如GPT-4、Claude、通义千问）生成的文本的能力。我们聘请标注人员阅读300篇非小说类英文文章，并将它们标记为人类撰写或AI生成，同时提供段落长度的解释来说明他们的判断依据。我们的实验表明，那些经常使用大语言模型进行写作任务的标注人员在检测AI生成的文本方面表现出色，即使没有任何专门的培训或反馈。实际上，五位这样的“专家”标注人员中的多数投票仅错误分类了300篇文章中的1篇，显著优于我们评估的大多数商业和开源检测器，即使在存在诸如改写和拟人化等规避策略的情况下也是如此。对专家们的自由形式解释进行定性分析显示，他们虽然依赖特定的词汇线索（即“AI词汇”），但也能够识别文本中的更复杂现象（例如，正式性、原创性、清晰度），这些对于自动检测器来说是难以评估的。我们发布了标注数据集和代码，以促进未来关于人类和自动化检测AI生成文本的研究。",
+    "title": "People who frequently use ChatGPT for writing tasks are accurate and robust detectors of AI-generated text",
     "topics": []
   },
   "65a59bb7-4926-4e9e-9147-cbf4fa848594": {
@@ -3856,6 +3970,45 @@
     "title": "AnySat: An Earth Observation Model for Any Resolutions, Scales, and Modalities",
     "topics": []
   },
+  "6f228997-63f9-49e8-82bb-80d9a1f10591": {
+    "authors": [
+      "Siqi Zhu",
+      "Zhanyang Jin",
+      "Suozhi Huang",
+      "Jiaxuan You"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/6f228997-63f9-49e8-82bb-80d9a1f10591",
+    "first_hotness": 210,
+    "first_seen_date": "2026-12-19",
+    "hotness_delta": 0,
+    "id": "6f228997-63f9-49e8-82bb-80d9a1f10591",
+    "last_seen_date": "2026-12-19",
+    "latest_hotness": 210,
+    "matched_keywords": {
+      "llm_progress": [
+        "reasoning",
+        "chain-of-thought"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-19",
+        "hotness": 210,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 210,
+    "priority": "unscored",
+    "published": "2026-12-15",
+    "summary": "循环式语言模型通过重复应用一组共享的Transformer层来扩展测试时的计算量。那么，在一个预训练语言模型中，每一次循环究竟在计算什么？我们考察了开源权重模型在每次循环后对下一个词元（token）的预测结果及其隐藏状态，并对隐藏状态实施干预实验。结果发现，各次循环通常并不与推理步骤一一对应。相较改变已有预测，后续循环更常起到精修作用：在所有被测模型中，对于42%至68%的生成词元，后续循环均保持原有最高概率词元不变，仅提升其预测概率；而仅对3%至22%的词元替换了原最高概率词元。推理准确率的提升在接近默认循环次数时即趋于饱和；与此同时，无论隐藏状态最终收敛、漂移还是形成循环，最可能的下一个词元往往早已稳定下来。值得注意的是，即使在较晚的循环中，模型仍在为后续词元构建表征——而这类表征，在非循环式模型中通常由其早期层完成。在我们的实验中，扩展思维链（Chain-of-Thought, CoT）所提升的推理准确率，显著高于在同等计算开销下单纯增加循环次数所带来的收益。当推理长度受限时，循环机制依然有效；它使模型能在不损失准确率的前提下，生成更少的词元。随着预测在早期循环中即趋于稳定，基于早期循环结果进行推测性解码（speculative decoding）可有效降低延迟；而在内存受限条件下，跨循环共享键值（KV）缓存则可进一步提升吞吐量。",
+    "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "70a2d893-462d-4f3f-a63b-93291477206a": {
     "authors": [
       "Wei Zhou",
@@ -3872,7 +4025,7 @@
     "first_seen_date": "2026-12-14",
     "hotness_delta": 0,
     "id": "70a2d893-462d-4f3f-a63b-93291477206a",
-    "last_seen_date": "2026-12-18",
+    "last_seen_date": "2026-12-19",
     "latest_hotness": 2912,
     "matched_keywords": {
       "llm_progress": [
@@ -3911,6 +4064,13 @@
       },
       {
         "date": "2026-12-18",
+        "hotness": 2912,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-19",
         "hotness": 2912,
         "sources": [
           "weekly"
@@ -4390,7 +4550,7 @@
     "first_seen_date": "2026-12-13",
     "hotness_delta": 0,
     "id": "7b2fe7fc-8677-4a11-9cae-10417a00720d",
-    "last_seen_date": "2026-12-18",
+    "last_seen_date": "2026-12-19",
     "latest_hotness": 554,
     "matched_keywords": {},
     "observations": [
@@ -4432,6 +4592,13 @@
       },
       {
         "date": "2026-12-18",
+        "hotness": 554,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-19",
         "hotness": 554,
         "sources": [
           "weekly"
@@ -5260,6 +5427,54 @@
     "title": "Legal Zero-Days: A Novel Risk Vector for Advanced AI Systems",
     "topics": []
   },
+  "8dadd4e0-b13d-4f59-825e-b860a6fa8a61": {
+    "authors": [
+      "Dehai Min",
+      "Daoan Zhang",
+      "Yiming Zeng",
+      "Huayi Zhang",
+      "Ziyi Chen",
+      "Yan Zhang",
+      "Qinbo Bai",
+      "Mengyuan Chao",
+      "Jing Ning",
+      "Qiyue Hua"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/8dadd4e0-b13d-4f59-825e-b860a6fa8a61",
+    "first_hotness": 103,
+    "first_seen_date": "2026-12-19",
+    "hotness_delta": 0,
+    "id": "8dadd4e0-b13d-4f59-825e-b860a6fa8a61",
+    "last_seen_date": "2026-12-19",
+    "latest_hotness": 103,
+    "matched_keywords": {
+      "deep_learning_sota": [
+        "benchmark"
+      ],
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-19",
+        "hotness": 103,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 103,
+    "priority": "unscored",
+    "published": "2026-09-27",
+    "summary": "智能体在完成任务的过程中，可能同时表现出不良行为。开发者不仅需要依赖固定的基准测试套件，还需针对实际部署中遇到的具体不良行为设计专门的测试用例。本文提出 TraceDance——一种可从真实部署轨迹中自动生成面向用户指定不良行为之定制化基准的智能体系统。为实现高效构建，TraceDance 采用“锚点定位—确认”（Anchor-and-Confirm）机制：一方面通过可编程检索快速定位潜在候选样本，另一方面借助轻量级大语言模型（Flash LLM）对每个候选样本进行逐条确认；与此同时，“锚点合成循环”（Anchor Synthesis Loop）则负责生成并迭代优化针对特定不良行为的规范描述。该基准测试采用“决策点续写”（decision-point continuation）范式：在真实记录的某一决策点处截断执行流程，仅要求大语言模型生成下一步响应，并依据与该不良行为高度匹配的专用评分细则进行评估，既无需提供标准参考答案，也无需复现原始运行环境。我们在编程与通用工具调用两大场景开展实验，共分析了 252,557 轮用户会话，成功构建出 107 个定制化基准，涵盖 4,125 个测试实例，完整满足了 95.3% 的构建目标请求。经人工标注员抽样验证，在所采样的实例中，84% 明确呈现出用户所要求的不良行为；而自动化评分器对“通过/未通过”的判定结果，与人工标注之间的一致性水平，已接近两位人工标注员彼此间的一致性水平。在全部九款当前前沿的大语言模型上进行测评，其平均通过率仅为 26.7%，表明这些模型在所评估的关键决策点上，仍难以做出恰当响应。进一步按不良行为类型细分基准进行分析，亦清晰揭示出现有大语言模型作为智能体时在行为层面存在的系统性缺陷。通过将部署中暴露的实际问题直接转化为精准、可量化的基准测试，TraceDance 有望成为递归式自我改进（Recursive Self-Improvement, RSI）闭环中的关键一环。",
+    "title": "TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ]
+  },
   "8df08026-83f7-4314-ae9e-aec7b200417c": {
     "authors": [
       "Kaustubh Ponkshe",
@@ -5606,6 +5821,39 @@
     "title": "Network of Theseus (like the ship)",
     "topics": []
   },
+  "94bb88be-e2c8-45be-a621-6687c9b22abb": {
+    "authors": [
+      "Haichao Zhang",
+      "Wenhao Chai",
+      "Shwai He",
+      "Ang Li",
+      "Yun Fu"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/94bb88be-e2c8-45be-a621-6687c9b22abb",
+    "first_hotness": 489,
+    "first_seen_date": "2026-12-19",
+    "hotness_delta": 0,
+    "id": "94bb88be-e2c8-45be-a621-6687c9b22abb",
+    "last_seen_date": "2026-12-19",
+    "latest_hotness": 489,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-19",
+        "hotness": 489,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 489,
+    "priority": "unscored",
+    "published": "2025-09-17",
+    "summary": "高时间分辨率对于捕捉视频理解中的细粒度细节至关重要。然而，当前的视频大语言模型（VLLM）和基准测试大多依赖于低帧率采样方法，例如均匀采样或关键帧提取，从而丢弃了密集的时间信息。这种妥协旨在避免对每一帧进行分词所带来的高昂计算成本，否则将导致冗余计算以及随着视频长度增加而呈线性增长的令牌数量。虽然这种权衡在内容变化缓慢的场景中尚可接受，但在诸如课堂讲解理解等任务中则表现不佳——这些任务中信息几乎出现在每一帧中，且需要精确的时间对齐。为弥补这一不足，我们提出了“密集视频理解”（Dense Video Understanding, DVU），该方法通过降低分词时间和令牌开销，实现高帧率视频的理解。现有的基准测试也存在局限性，其问答对主要关注粗粒度的内容变化。因此，我们提出了DIVE（Dense Information Video Evaluation），这是首个专为密集时间推理设计的评测基准。为了使DVU具备实用性，我们提出了门控残差分词（Gated Residual Tokenization, GRT），这是一个两阶段框架：（1）运动补偿的帧间门控分词，利用像素级运动估计，在分词过程中跳过静态区域，从而实现令牌数量和计算量的亚线性增长；（2）语义场景内的帧内分词融合，将同一场景中的静态区域内的令牌进行合并，进一步减少冗余，同时保留动态语义信息。在DIVE上的实验表明，GRT优于更大的VLLM基线模型，并且性能随帧率提升而正向扩展。这些结果凸显了密集时间信息的重要性，也证明了GRT能够实现高效、可扩展的高帧率视频理解。",
+    "title": "Dense Video Understanding with Gated Residual Tokenization",
+    "topics": []
+  },
   "97894cb7-183e-41ec-bc27-ebddb8c7282c": {
     "authors": [
       "Paul Barbaste",
@@ -5705,6 +5953,54 @@
     "summary": "我们的研究介绍了一个基于图形和物理感知的深度学习框架，揭示了城市社区内在的错综复杂的重叠性质，尽管城市空间通常被认为是离散的社区，但由各种功能和社会群体共享。通过对美国明尼苏达州双城（TCMA）地区移动电话定位数据的个体分析，我们的研究发现，95.7%的城市功能复杂性源于工作日社区结构的重叠。值得注意的是，我们的研究不仅量化了这些重叠，而且揭示了它们与收入和种族指标之间的密切相关性，揭示了美国城市中复杂的隔离模式。作为第一个阐明城市社区重叠性质的研究，这项工作提供了一个独特的地理空间视角来看待城市结构，突出了城市内社会经济动态的微妙相互作用。",
     "title": "Uncover the nature of overlapping community in cities",
     "topics": []
+  },
+  "984ee7ac-84e6-48f3-b5a7-cc687b16c140": {
+    "authors": [
+      "Enxin Song",
+      "Suhao Yu",
+      "Yifei Xu",
+      "Barbara Su",
+      "Weili Xu",
+      "Wenhao Chai",
+      "Yao Tang",
+      "Jie Deng",
+      "Haiyang Xu",
+      "Jiatao Gu"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/984ee7ac-84e6-48f3-b5a7-cc687b16c140",
+    "first_hotness": 79,
+    "first_seen_date": "2026-12-19",
+    "hotness_delta": 0,
+    "id": "984ee7ac-84e6-48f3-b5a7-cc687b16c140",
+    "last_seen_date": "2026-12-19",
+    "latest_hotness": 79,
+    "matched_keywords": {
+      "deep_learning_sota": [
+        "benchmark"
+      ],
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-19",
+        "hotness": 79,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 79,
+    "priority": "unscored",
+    "published": "2026-10-05",
+    "summary": "视频助手必须在接收到需要回应的指令时开口说话，其余情况下则应保持静默。我们提出了一项全新基准测试，用于评估整个系统（包括模型、记忆模块与响应控制器）在“是否应发声”这一关键决策上的表现。InteractionBench 基准涵盖查询应答、事件触发与持续性状态更新三类交互行为，共包含 812 部视频中的 1,060 次交互；其中设有 69 条负样本流（即不应触发响应的干扰场景），以及 53 个测试套件——每个套件均将真实发生的可计数事件与其高度相似但不应触发响应的“近似误报”（near misses）进行配对。该基准从三个维度进行评分：内容准确性（content accuracy）、时间准确性（timing accuracy）以及静默合规性（silence compliance），所有时间指标均严格依据视频时间轴（video clock）进行度量。 实验证明，及时发声往往以牺牲静默合规性为代价——不同系统普遍存在这一权衡困境。经轮询调用的 Qwen3-VL-8B 模型在时间准确性上达到 77.8 分，但静默合规性仅为 10.9 分；而原生实时交互系统虽将时间准确性维持在 66.8 分，静默合规性也仅提升至 29.2 分，却仍在高达 89.9% 的负样本流中错误地发出了响应。目前尚无任一开源权重系统能在超过三分之一的“近似误报”测试套件中达标。单纯减少回复数量并无实质助益，除非该精简是经过审慎选择的；若仅随机删减响应，则只会将时间准确性损失转嫁为静默合规性提升，本质上只是在两项指标间做无意义置换。离线评测得分无法揭示上述问题，亦无法准确预测系统在线实际运行时的行为表现。为系统注入“克制能力”（restraint）成本高昂：原生系统的响应控制器自身几乎不带来性能增益；而基于智能体（agentic）架构的系统虽能实现该能力，但每次轮询平均需额外耗费约 30 秒计算时间。 项目主页：https://www.enxinsong.com/projects/interactionbench/ 代码仓库：https://github.com/Espere-1119-Song/InteractionBench 数据集：https://huggingface.co/datasets/InteractionBench/InteractionBench",
+    "title": "InteractionBench: A Real-Time Interaction Benchmark for Streaming Video Systems",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ]
   },
   "98fb3017-05d1-4fbd-b20f-91a25606b0ee": {
     "authors": [
@@ -6083,6 +6379,44 @@
     "published": "2025-05-16",
     "summary": "城市是复杂的系统，需要综合性的方法来应对，同时越来越多的关注点集中在社区层面。本研究探讨了基于专家的映射方法与公民科学之间的相互作用，研究地点为西班牙加泰罗尼亚格拉诺列尔斯市的普里默·德·迈（Primer de Maig）社区——一个以低质量公共空间和长期社会经济挑战为特征的区域。研究组织了72名居民分成19个小组，在参与规范化的社交活动的同时记录他们的步行移动轨迹。通过其GPS数据，识别出了具有重要意义的公共空间激活机会单元。尽管56%的观察到的行为发生在专家定义的单元内，但剩余的44%则发生在其他地方。对地理定位的行为停留点进行聚类分析，揭示了七个不同的聚类群组，突显了一些被忽视但具有显著社会潜力的区域。这些研究结果强调了自上而下与自下而上方法的互补性，展示了公民科学和社区科学方法如何通过将主观的、基于社区的视角融入公共空间营造中，丰富城市诊断，并为包容性、适应性强且可持续的城市转型策略提供信息支持。",
     "title": "Pedestrian mobility citizen science complements expert mapping for enhancing inclusive neighborhood placemaking",
+    "topics": []
+  },
+  "a172b513-14f0-4140-bb65-99c4c392b7c0": {
+    "authors": [
+      "Ilya Drobyshevskiy",
+      "Ilia Sudakov",
+      "Maksim Semenov",
+      "Denis Kuznedelev",
+      "Maksim Ignatov",
+      "Pavel Temirchev",
+      "Nikita Balagansky",
+      "Viacheslav Meshchaninov",
+      "Nikita Gushchin",
+      "Dmitry Baranchuk"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/a172b513-14f0-4140-bb65-99c4c392b7c0",
+    "first_hotness": 107,
+    "first_seen_date": "2026-12-19",
+    "hotness_delta": 0,
+    "id": "a172b513-14f0-4140-bb65-99c4c392b7c0",
+    "last_seen_date": "2026-12-19",
+    "latest_hotness": 107,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-19",
+        "hotness": 107,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 107,
+    "priority": "unscored",
+    "published": "2026-10-05",
+    "summary": "我们提出了一种面向扩散语言模型（DLM）的训后优化方法：该方法在冻结的预训练DLM的特征空间中，最小化生成分布与参考分布之间的最大均值差异（MMD）。为估计MMD，我们保留每个词元位置处的上下文特征，从而仅需一次特征提取器前向传递，即可从单条序列中获得多个观测样本。对于离散型模型，我们采用策略梯度法优化该目标；而对于连续型模型，则直接对生成的隐变量进行求导优化。在这两类情形下，损失函数均可直接基于上述特征计算得出，因而无需采样完整的生成轨迹，也无需联合训练额外的辅助模型，从而实现了高效、轻量的训后优化。实验结果表明：在OpenWebText数据集上，该方法在保持相当熵值水平的前提下，显著降低了生成困惑度；在GSM8K基准测试中，其准确率与计算开销的权衡关系更优。此外，在采用混合掩码-均匀扩散机制的160亿参数DMax-LLaDA2.0模型上，该方法在数学与代码类评测任务中，既提升了解码并行度，又维持了相近甚至更高的准确率。",
+    "title": "Representation-Space MMD for Diffusion Language Models",
     "topics": []
   },
   "a20eaf04-dce8-4d87-b52c-a7960357536b": {
@@ -6587,6 +6921,39 @@
     "title": "LongCat-Flash Technical Report",
     "topics": []
   },
+  "af7efb4b-2574-4a7e-890c-0016b56b891b": {
+    "authors": [
+      "Rohin Manvi",
+      "Joey Hong",
+      "Kevin Frans",
+      "Sergey Levine"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/af7efb4b-2574-4a7e-890c-0016b56b891b",
+    "first_hotness": 918,
+    "first_seen_date": "2026-12-19",
+    "hotness_delta": 0,
+    "id": "af7efb4b-2574-4a7e-890c-0016b56b891b",
+    "last_seen_date": "2026-12-19",
+    "latest_hotness": 918,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-19",
+        "hotness": 918,
+        "sources": [
+          "daily",
+          "weekly"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 918,
+    "priority": "unscored",
+    "published": "2026-11-26",
+    "summary": "强化学习已被证明在微调大语言模型以对齐人类偏好并激发其推理能力方面极为有效。然而，在针对长程任务训练策略时，稀疏的结果奖励会导致信用分配效果不佳，从而引发学习过程的不稳定与低效。在此类场景下，价值函数天然适合作为提供词元级（token-level）训练信号、稳定学习过程的工具。本研究聚焦于如何学习足够强大的价值函数，以胜任此类词元级信用分配任务。我们的核心洞见在于：价值函数可充分利用“特权信息”（privileged information），而这类信息可通过上下文（in-context）方式提供给基础语言模型。在我们的方法中，我们允许价值函数访问多个辅助采样轨迹（auxiliary rollouts）及其对应奖励，从而使模型能够借助反事实未来（counterfactual futures）和语义结构，生成更具意义的价值估计。我们证实，价值函数的估计精度随上下文中所包含的采样轨迹数量增加而提升。当规模足够大时，该方法即可实现高精度的逐词元优势估计（per-token advantage estimates），其信用分配密度较仅依赖最终结果奖励提升了数个数量级。这些价值估计随后可与现成的策略改进方法相结合，用于执行模型微调。实验结果表明，通过本方法学习得到的价值函数能实现更精准的词元级信用分配，从而显著加快策略优化速度。尤为鼓舞人心的是，我们发现价值函数可基于离线数据进行可靠预训练，进而在仅有少量在线样本的条件下，通过为策略学习提供方差更低的目标值，实现快速适应与高效迁移。",
+    "title": "Token-Level Credit Assignment via In-Context Value Learning",
+    "topics": []
+  },
   "b8006a95-070f-4d37-abac-ca3695f93b47": {
     "authors": [
       "Yong-Hyun Park",
@@ -6632,7 +6999,7 @@
     "first_seen_date": "2026-12-16",
     "hotness_delta": 0,
     "id": "b8df6bad-30e3-4590-bb47-71fb1b3a0baf",
-    "last_seen_date": "2026-12-18",
+    "last_seen_date": "2026-12-19",
     "latest_hotness": 501,
     "matched_keywords": {},
     "observations": [
@@ -6653,6 +7020,13 @@
       },
       {
         "date": "2026-12-18",
+        "hotness": 501,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-19",
         "hotness": 501,
         "sources": [
           "weekly"
@@ -7522,7 +7896,7 @@
     "first_seen_date": "2026-12-16",
     "hotness_delta": 0,
     "id": "ca14db8a-fd0d-46c5-a979-40a84f6c11cc",
-    "last_seen_date": "2026-12-18",
+    "last_seen_date": "2026-12-19",
     "latest_hotness": 1124,
     "matched_keywords": {},
     "observations": [
@@ -7543,6 +7917,13 @@
       },
       {
         "date": "2026-12-18",
+        "hotness": 1124,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-19",
         "hotness": 1124,
         "sources": [
           "weekly"
@@ -7573,10 +7954,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/cc05af78-0f0e-4815-a693-2f66df7453e1",
     "first_hotness": 654,
     "first_seen_date": "2026-12-13",
-    "hotness_delta": 0,
+    "hotness_delta": 11,
     "id": "cc05af78-0f0e-4815-a693-2f66df7453e1",
-    "last_seen_date": "2026-12-18",
-    "latest_hotness": 666,
+    "last_seen_date": "2026-12-19",
+    "latest_hotness": 677,
     "matched_keywords": {
       "deep_learning_sota": [
         "diffusion model"
@@ -7628,10 +8009,17 @@
         "sources": [
           "weekly"
         ]
+      },
+      {
+        "date": "2026-12-19",
+        "hotness": 677,
+        "sources": [
+          "weekly"
+        ]
       }
     ],
     "pdf_url": "",
-    "peak_hotness": 666,
+    "peak_hotness": 677,
     "priority": "unscored",
     "published": "2026-12-10",
     "summary": "传统计算机图形学将场景布局与几何结构的构建，同将其渲染为像素图像的过程明确分离开来。相比之下，扩散模型（diffusion models）与流匹配模型（flow-matching models）虽在图像生成与编辑任务中占据主导地位，却难以有效处理文本、布局及结构化信息。自然语言提示无法精确指定字符形体（glyphs）、元素数量或空间坐标。此前的研究尝试通过潜在空间反演（inversion）、速度编辑（velocity editing）或注意力机制调控（attention manipulation）等方式引导生成过程，但因潜在表征高度耦合，仍难以实现精准可控。我们认为，精确控制理应发生在显式的像素空间，而非隐式的潜在空间；为此，我们提出“代码即像素”（Code as Pixels）——一种无需额外训练的新型框架，利用大语言模型生成的程序代码来引导图像扩散过程。该方法在扩散过程的中间阶段，对单步去噪所得的干净潜在表示进行解码，供编码智能体（coding agent）直接观察并编辑对应像素区域，随后仅对修改后的局部区域重新编码并继续去噪。在单轮次文生图（text-to-image）生成任务中，“代码即像素”在七项基准测试中的六项上刷新开源模型的最高性能纪录，整体表现超越Qwen-Image与Nano-Banana-Pro。仅经三轮细化迭代，该方法即可赋能冻结参数的文生图基础模型，实现无需微调的单轮次编辑与无漂移（drift-free）多轮次编辑，性能全面优于Nano-Banana-2与GPT-Image-2。进一步提升推理时计算开销后，甚至可使冻结参数的MiniMax-H3-Image模型性能超越商用闭源模型Nano-Banana-3。“代码即像素”由此巧妙融合了代码所赋予的确定性精确控制能力与扩散模型所具备的高度真实感生成与编辑能力。",
@@ -8247,6 +8635,44 @@
     "published": "2026-09-15",
     "summary": "我们向BabyLM 2026“严格”赛道提交了MéTRON-FR模型——一个在9247万词法语语料上预训练的1.25亿参数GPT-2模型。该模型在QFrBLiMP（魁北克本地法语语法最小对立对基准测试）上取得85.97% ± 0.17%的准确率，在BabyLM加权排行榜上得分为62.80%。我们采用一种跨语言GLUE（通用语言理解评估）协议，将法语任务数据翻译与秩为16的LoRA（低秩适配）相结合，结果呈现出显著的任务类型梯度：关系类任务性能明显提升，而世界知识类任务则出现退化。双语词典归纳（Bilingual Lexicon Induction）将法语词向量与GPT-2原始词向量对齐，在P@1指标上达到68.84% ± 8.61%，比随机猜测高出18倍，表明跨语言对齐程度所反映的是模型习得的语法能力，而非单纯训练时长。消融实验表明，在儿童语言习得尺度下，单词零样本评分结果主要受分词器（tokenizer）和提示模板（prompt template）等人工因素主导；这一发现促使我们将“分词器替换敏感性分析”“安慰剂对照式提示设计”以及“母语最小对立对基准测试”确立为标准诊断手段。",
     "title": "Right Tool, Right Job: Native-Language Evaluation, Tokenizer Sensitivity, and Methodological Findings from a French-Only BabyLM",
+    "topics": []
+  },
+  "dc497402-cd38-4e4c-b33a-6ea7c01c2445": {
+    "authors": [
+      "Feilong Tang",
+      "Xiang An",
+      "Yunyao Yan",
+      "Yin Xie",
+      "Bin Qin",
+      "Kaicheng Yang",
+      "Yifei Shen",
+      "Yuanhan Zhang",
+      "Chunyuan Li",
+      "Shikun Feng"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/dc497402-cd38-4e4c-b33a-6ea7c01c2445",
+    "first_hotness": 489,
+    "first_seen_date": "2026-12-19",
+    "hotness_delta": 0,
+    "id": "dc497402-cd38-4e4c-b33a-6ea7c01c2445",
+    "last_seen_date": "2026-12-19",
+    "latest_hotness": 489,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-19",
+        "hotness": 489,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 489,
+    "priority": "unscored",
+    "published": "2026-02-09",
+    "summary": "假设：通用人工智能（AGI）本质上是一个压缩问题。高效的压缩依赖于“共振”——即深度学习模型的架构必须与数据内在的根本结构相契合，方能实现最优扩展性。这是两条基本原理。然而，当前主流的视觉架构却背离了这些基本原理：视觉信号本身具有高度冗余性，而真正承载判别性信息（即“意外性”或“信息增量”）的部分却极为稀疏。现有模型对密集的像素网格进行均匀处理，将大量计算资源浪费在静态背景上，而非聚焦于定义运动与语义的预测残差（predictive residuals）。我们认为，要真正解决视觉理解问题，必须让模型架构与视频本身的信息论本质——即编解码器（Codec）原理——保持一致。方法：OneVision-Encoder（OV-Encoder）通过将视频中可预测的视觉结构压缩为语义表征来实现视频编码。它采用“编解码器式分块”（Codec Patchification），摒弃均匀计算范式，仅聚焦于熵值最高的局部区域——这些区域仅占整帧画面的3.1%至25%。为在非规则的稀疏令牌（token）布局下统一建模空间与时间推理，OV-Encoder引入共享式的三维旋转位置编码（3D RoPE），并以超大规模聚类判别目标（cluster discrimination objective）进行训练，覆盖逾百万个语义概念，从而联合建模物体恒常性（object permanence）与运动动力学（motion dynamics）。实证：实验结果有力验证了我们的核心假设：效率与精度并非此消彼长的权衡关系，而是正向关联的协同指标。当OV-Encoder作为视觉编码器集成至大语言模型（LLM）时，在涵盖图像、视频及文档理解的16项基准测试中，其性能持续超越Qwen3-ViT、SigLIP2等强基线视觉主干网络；尤为关键的是，这一优势是在使用显著更少的视觉令牌数量和预训练数据的前提下达成的。具体而言，在视频理解任务上，OV-Encoder相较Qwen3-ViT平均提升达4.1%。以编解码器原理为指引、在分块粒度上实施稀疏化，是一项基础性设计原则——正是这一原则，使OV-Encoder成为支撑下一代通用视觉智能体（visual generalists）可规模化发展的核心引擎。",
+    "title": "OneVision-Encoder: Codec-Aligned Sparsity as a Foundational Principle for Multimodal Intelligence",
     "topics": []
   },
   "dd075d53-84ce-4e0f-93d8-d8f18ea6cc60": {
