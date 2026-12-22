@@ -170,6 +170,20 @@ class TestCli(unittest.TestCase):
         self.assertIn("[WARN] Failed to fetch BAAI daily list", stdout.getvalue())
         self.assertIn("Saved 0 BAAI papers", stdout.getvalue())
 
+    def test_run_publishes_warning_even_when_nothing_new(self):
+        with patch("alpha_paper_radar.cli.load_topics_config", return_value={"topics": {}}), \
+                patch("alpha_paper_radar.cli.fetch_baai_hot_papers", side_effect=[RuntimeError("daily coverage unavailable"), []]), \
+                patch("alpha_paper_radar.cli.save_jsonl"), patch("alpha_paper_radar.cli.load_registry", return_value={}), \
+                patch("alpha_paper_radar.cli.save_registry"), patch("alpha_paper_radar.cli.load_baai_registry", return_value={}), \
+                patch("alpha_paper_radar.cli.save_baai_registry"), patch("pathlib.Path.write_text") as write_report, \
+                patch("pathlib.Path.unlink") as unlink_report:
+            with redirect_stdout(io.StringIO()):
+                run("2026-12-22", skip_baai_pdf=True)
+        write_report.assert_called_once()
+        self.assertIn("BAAI source coverage: **INCOMPLETE**", write_report.call_args.args[0])
+        self.assertIn("daily coverage unavailable", write_report.call_args.args[0])
+        unlink_report.assert_not_called()
+
     def test_run_skips_report_when_no_new_or_updated(self):
         with patch(
             "alpha_paper_radar.cli.load_topics_config",

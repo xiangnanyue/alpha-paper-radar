@@ -59,6 +59,7 @@ def render_combined_report(report_date: str, arxiv_result: ReportResult, baai_re
     if arxiv_result.failed_topics:
         lines.append(f"- arXiv failed topics: **{len(arxiv_result.failed_topics)}**")
     if baai_result.fetch_warnings:
+        lines.append("- BAAI source coverage: **INCOMPLETE** (counts cover successfully fetched lists only)")
         lines.append(f"- BAAI fetch warnings: **{len(baai_result.fetch_warnings)}**")
     lines.append("")
 

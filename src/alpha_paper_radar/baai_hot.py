@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import hashlib
 import html
+import json
 import re
 import time
 import urllib.parse
@@ -13,6 +14,7 @@ from typing import Any
 
 BAAI_PAPERS_URL = "https://hub.baai.ac.cn/papers"
 BAAI_BASE_URL = "https://hub.baai.ac.cn"
+BAAI_HOT_API_URL = "https://hub-api.baai.ac.cn/api/v3/paper/list"
 
 _DATE_RE = re.compile(r"(?P<year>\d{4})年(?P<month>\d{1,2})月(?P<day>\d{1,2})日")
 
@@ -36,8 +38,8 @@ WEEKLY_SPEC = BaaiFetchSpec(name="weekly", time="week", min_hotness=500)
 
 
 def build_baai_hot_url(time_window: str) -> str:
-    if time_window in {"day", "today"}:
-        return BAAI_PAPERS_URL
+    if time_window == "today":
+        time_window = "day"
     return f"{BAAI_PAPERS_URL}?{urllib.parse.urlencode({'model': 'hotness', 'time': time_window})}"
 
 
@@ -215,6 +217,75 @@ def fetch_url(url: str, timeout: int = 30) -> str:
         return response.read().decode("utf-8", errors="replace")
 
 
+def fetch_daily_hot_api(timeout: int = 30) -> list[dict[str, Any]]:
+    """Query the same public daily list as BAAI's paper page, without its newest-list fallback."""
+    request = urllib.request.Request(
+        BAAI_HOT_API_URL,
+        data=json.dumps({"type": "hotness", "time": "day", "page": 1, "area": ""}).encode("utf-8"),
+        headers={
+            "User-Agent": "alpha-paper-radar/0.1",
+            "Content-Type": "application/json; charset=utf-8",
+            "Accept": "application/json",
+            "x-version": "1.0.1",
+            "Origin": BAAI_BASE_URL,
+            "Referer": BAAI_BASE_URL + "/",
+        },
+    )
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        if response.geturl() != BAAI_HOT_API_URL:
+            raise ValueError("BAAI daily API redirected to an unexpected URL")
+        payload = json.load(response)
+    return parse_daily_hot_response(payload)
+
+
+def parse_daily_hot_response(payload: Any, fetched_at: str | None = None) -> list[dict[str, Any]]:
+    if not isinstance(payload, dict) or type(payload.get("code")) is not int:
+        raise ValueError("BAAI daily API returned an invalid response")
+    code = payload["code"]
+    data = payload.get("data")
+    if code in (0, -1) and data == []:
+        # The website redirects an empty day list to newest. Record an upstream
+        # empty list explicitly, not a successful scan or a guessed hotness.
+        raise ValueError(f"BAAI daily API returned an empty hotness list (code {code}); daily coverage unavailable")
+    if code != 0 or not isinstance(data, list):
+        raise ValueError(f"BAAI daily API returned an invalid list (code {code})")
+    fetched = fetched_at or datetime.now(timezone.utc).isoformat()
+    papers = []
+    for row in data:
+        if not isinstance(row, dict):
+            raise ValueError("BAAI daily API returned an invalid paper")
+        paper_id = row.get("id")
+        title = row.get("title")
+        published = row.get("release_time")
+        authors = row.get("authors")
+        summary = row.get("introduction") or ""
+        score = row.get("hotness_value")
+        if not isinstance(paper_id, str) or not re.fullmatch(r"[\w-]+", paper_id):
+            raise ValueError("BAAI daily API paper has an invalid id")
+        if not isinstance(title, str) or not title.strip() or not isinstance(published, str):
+            raise ValueError(f"BAAI daily API paper {paper_id} is missing title or publication date")
+        # Use the source's release date and reject invalid timestamps.
+        parsed = datetime.fromisoformat(published.replace("Z", "+00:00"))
+        if type(score) not in (str, int) or not re.fullmatch(r"[0-9]+", str(score)):
+            raise ValueError(f"BAAI daily API paper {paper_id} has no exact integer hotness")
+        if not isinstance(authors, list) or not all(isinstance(a, str) for a in authors) or not isinstance(summary, str):
+            raise ValueError(f"BAAI daily API paper {paper_id} has invalid authors or summary")
+        papers.append({
+            "id": paper_id,
+            "source": "daily",
+            "title": _normalize_space(title),
+            "authors": [_normalize_space(a) for a in authors if _normalize_space(a) not in ("", "...", "…")],
+            "published": parsed.date().isoformat(),
+            "summary": _normalize_space(summary),
+            "detail_url": _absolute_url("/paper/" + paper_id),
+            "pdf_url": "",
+            "hotness": int(score),
+            "priority": "unscored",
+            "fetched_at": fetched,
+        })
+    return papers
+
+
 def fetch_baai_hot_papers(
     spec: BaaiFetchSpec,
     *,
@@ -226,8 +297,12 @@ def fetch_baai_hot_papers(
     last_error: Exception | None = None
     for attempt in range(max_retries + 1):
         try:
-            html_text = fetch_url(url)
-            papers = [p for p in parse_baai_papers_html(html_text, source=spec.name) if p["hotness"] >= spec.min_hotness]
+            if spec == DAILY_SPEC:
+                rows = fetch_daily_hot_api()
+            else:
+                html_text = fetch_url(url)
+                rows = parse_baai_papers_html(html_text, source=spec.name)
+            papers = [p for p in rows if p["hotness"] >= spec.min_hotness]
             if enrich_pdf:
                 for paper in papers:
                     try:

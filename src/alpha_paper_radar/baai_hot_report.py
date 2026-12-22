@@ -79,6 +79,7 @@ def render_baai_hot_report(
     lines.append(f"- Fast-rising candidates: **{len(fast_rising)}**")
     lines.append(f"- Topic-matched candidates: **{len(topic_matches)}**")
     if fetch_warnings:
+        lines.append("- Source coverage: **INCOMPLETE** (counts cover successfully fetched lists only)")
         lines.append(f"- Fetch warnings: **{len(fetch_warnings)}**")
     lines.append("")
 

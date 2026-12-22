@@ -1,3 +1,5 @@
+import io
+import json
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -5,7 +7,9 @@ from unittest.mock import patch
 from alpha_paper_radar.baai_hot import (
     DAILY_SPEC,
     WEEKLY_SPEC,
+    BAAI_HOT_API_URL,
     build_baai_hot_url,
+    parse_daily_hot_response,
     dedupe_baai_papers,
     extract_pdf_url,
     fetch_baai_hot_papers,
@@ -44,7 +48,7 @@ HARNESS_TITLE = "How Do Coding-Agent Harnesses Self-Evolve? An Empirical Study o
 
 class TestBaaiHot(unittest.TestCase):
     def test_build_urls_keep_daily_and_weekly_separate(self):
-        self.assertEqual(build_baai_hot_url(DAILY_SPEC.time), "https://hub.baai.ac.cn/papers")
+        self.assertEqual(build_baai_hot_url(DAILY_SPEC.time), "https://hub.baai.ac.cn/papers?model=hotness&time=day")
         self.assertEqual(build_baai_hot_url(WEEKLY_SPEC.time), "https://hub.baai.ac.cn/papers?model=hotness&time=week")
 
     def test_parse_baai_papers_html_extracts_core_fields(self):
@@ -113,7 +117,52 @@ class TestBaaiHot(unittest.TestCase):
         # The public fetch path already surfaces parse failures as fetch warnings.
         with patch("alpha_paper_radar.baai_hot.fetch_url", return_value="<html>Changed</html>"):
             with self.assertRaisesRegex(RuntimeError, "no recognized paper cards"):
+                fetch_baai_hot_papers(WEEKLY_SPEC, enrich_pdf=False, max_retries=0)
+
+    @staticmethod
+    def daily_payload():
+        row = {"id": "abc-123", "title": "A paper", "authors": ["A", "..."],
+               "release_time": "2026-12-22T01:00:00Z", "introduction": "Summary",
+               "hotness_value": "67"}
+        return {"code": 0, "msg": "成功", "data": [row, dict(row, id="low", hotness_value=49)]}
+
+    def test_daily_fetch_uses_exact_structured_hotness_not_newest(self):
+        response = io.BytesIO(json.dumps(self.daily_payload()).encode())
+        response.geturl = lambda: BAAI_HOT_API_URL
+        with patch("alpha_paper_radar.baai_hot.urllib.request.urlopen", return_value=response) as request, \
+                patch("alpha_paper_radar.baai_hot.fetch_url") as html_fetch:
+            result = fetch_baai_hot_papers(DAILY_SPEC, enrich_pdf=False, max_retries=0)
+        self.assertEqual([(p["id"], p["hotness"], p["source"]) for p in result], [("abc-123", 67, "daily")])
+        self.assertEqual(result[0]["authors"], ["A"])
+        self.assertEqual(result[0]["published"], "2026-12-22")
+        self.assertEqual(result[0]["summary"], "Summary")
+        self.assertEqual(result[0]["detail_url"], "https://hub.baai.ac.cn/paper/abc-123")
+        self.assertEqual(json.loads(request.call_args.args[0].data), {"type": "hotness", "time": "day", "page": 1, "area": ""})
+        html_fetch.assert_not_called()
+
+    def test_upstream_empty_daily_is_warning_without_fallback(self):
+        response = io.BytesIO(b'{"code":-1,"data":[]}')
+        response.geturl = lambda: BAAI_HOT_API_URL
+        with patch("alpha_paper_radar.baai_hot.urllib.request.urlopen", return_value=response), \
+                patch("alpha_paper_radar.baai_hot.fetch_url") as html_fetch:
+            with self.assertRaisesRegex(RuntimeError, "daily coverage unavailable"):
                 fetch_baai_hot_papers(DAILY_SPEC, enrich_pdf=False, max_retries=0)
+        html_fetch.assert_not_called()
+
+    def test_daily_rejects_redirect_bad_codes_and_rounded_or_blank_hotness(self):
+        response = io.BytesIO(json.dumps(self.daily_payload()).encode())
+        response.geturl = lambda: "https://hub.baai.ac.cn/papers?model=newest"
+        with patch("alpha_paper_radar.baai_hot.urllib.request.urlopen", return_value=response):
+            with self.assertRaisesRegex(RuntimeError, "unexpected URL"):
+                fetch_baai_hot_papers(DAILY_SPEC, enrich_pdf=False, max_retries=0)
+        for bad in ("", "1.06w", None, 1.0, True):
+            payload = self.daily_payload()
+            payload["data"][0]["hotness_value"] = bad
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, "exact integer"):
+                parse_daily_hot_response(payload)
+        for payload in ({"code": 401, "data": []}, {"code": 0, "data": {}}, []):
+            with self.assertRaises(ValueError):
+                parse_daily_hot_response(payload)
 
     def test_payload_strings_cannot_impersonate_hotness_fields(self):
         fake = r'<script>{id:"abc-123",title:"fake hotness_value:\"9999\"",hotness_value:"1062"}</script>'

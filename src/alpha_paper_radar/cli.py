@@ -108,6 +108,7 @@ def _build_baai_hot_result(report_date: str, cfg: dict[str, Any], skip_pdf: bool
         except Exception as exc:
             fetch_warnings.append(f"Failed to fetch BAAI {spec.name} list: {exc}")
             print(f"[WARN] Failed to fetch BAAI {spec.name} list: {exc}")
+            print(f"::warning::BAAI {spec.name} hotness coverage unavailable")
     papers = match_topics(dedupe_baai_papers(fetched), cfg)
 
     registry = load_baai_registry()
@@ -136,7 +137,8 @@ def run(
 
     arxiv_result = _build_arxiv_result(report_date, cfg, max_results_override=max_results_override)
     baai_result = _build_baai_hot_result(report_date, cfg, skip_pdf=skip_baai_pdf)
-    should_generate_report = arxiv_result.has_new_or_updated or baai_result.has_new_or_updated
+    should_generate_report = (arxiv_result.has_new_or_updated or baai_result.has_new_or_updated
+                              or bool(baai_result.fetch_warnings))
     report_path = Path("reports") / f"{report_date}.md"
     combined_report = render_combined_report(report_date, arxiv_result, baai_result)
 
