@@ -2418,7 +2418,7 @@
     "first_seen_date": "2026-12-18",
     "hotness_delta": 0,
     "id": "489eab2c-677f-4d06-be40-be82edc1db92",
-    "last_seen_date": "2026-12-21",
+    "last_seen_date": "2026-12-22",
     "latest_hotness": 630,
     "matched_keywords": {},
     "observations": [
@@ -2446,6 +2446,13 @@
       },
       {
         "date": "2026-12-21",
+        "hotness": 630,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-22",
         "hotness": 630,
         "sources": [
           "weekly"
@@ -6961,7 +6968,7 @@
     "first_seen_date": "2026-12-19",
     "hotness_delta": 0,
     "id": "af7efb4b-2574-4a7e-890c-0016b56b891b",
-    "last_seen_date": "2026-12-21",
+    "last_seen_date": "2026-12-22",
     "latest_hotness": 918,
     "matched_keywords": {},
     "observations": [
@@ -6982,6 +6989,13 @@
       },
       {
         "date": "2026-12-21",
+        "hotness": 918,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-22",
         "hotness": 918,
         "sources": [
           "weekly"
@@ -7041,7 +7055,7 @@
     "first_seen_date": "2026-12-16",
     "hotness_delta": 0,
     "id": "b8df6bad-30e3-4590-bb47-71fb1b3a0baf",
-    "last_seen_date": "2026-12-21",
+    "last_seen_date": "2026-12-22",
     "latest_hotness": 501,
     "matched_keywords": {},
     "observations": [
@@ -7083,6 +7097,13 @@
       },
       {
         "date": "2026-12-21",
+        "hotness": 501,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-22",
         "hotness": 501,
         "sources": [
           "weekly"
@@ -7950,10 +7971,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/ca14db8a-fd0d-46c5-a979-40a84f6c11cc",
     "first_hotness": 1124,
     "first_seen_date": "2026-12-16",
-    "hotness_delta": -4,
+    "hotness_delta": -5,
     "id": "ca14db8a-fd0d-46c5-a979-40a84f6c11cc",
-    "last_seen_date": "2026-12-21",
-    "latest_hotness": 1120,
+    "last_seen_date": "2026-12-22",
+    "latest_hotness": 1115,
     "matched_keywords": {},
     "observations": [
       {
@@ -7995,6 +8016,13 @@
       {
         "date": "2026-12-21",
         "hotness": 1120,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "hotness": 1115,
         "sources": [
           "weekly"
         ]

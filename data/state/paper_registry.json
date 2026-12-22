@@ -106515,5 +106515,789 @@
       "deep_learning_sota"
     ],
     "updated": "2026-12-18T18:59:47Z"
+  },
+  "2612.33898": {
+    "authors": [
+      "Ruoxu Tan",
+      "Huaqing Jin",
+      "Yiming Zang",
+      "Zhenhua Lin"
+    ],
+    "canonical_id": "2612.33898",
+    "categories": [
+      "stat.ME",
+      "stat.ML"
+    ],
+    "content_hash": "9a941eb96a5a6da6aaa9e507923f8b086c8532da9b69bd8edae6130c3a9344a3",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "stat.ME",
+    "priority": "unscored",
+    "published": "2026-12-21T03:07:20Z",
+    "report_count": 1,
+    "title": "Dynamic Manifold Learning",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-21T03:07:20Z"
+  },
+  "2612.33918": {
+    "authors": [
+      "Emanuele Luzzi",
+      "Paul Schneider",
+      "Rohan Sen"
+    ],
+    "canonical_id": "2612.33918",
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "econ.EM",
+      "q-fin.PR"
+    ],
+    "content_hash": "70730d14f58f5c65003787797bd74b7273a6644de427f31d9c07d3565d04682f",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "stat.ML",
+    "priority": "unscored",
+    "published": "2026-12-21T03:22:09Z",
+    "report_count": 1,
+    "title": "Optimal Variance Swaps",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-21T03:22:09Z"
+  },
+  "2612.33933": {
+    "authors": [
+      "Jiti Gao",
+      "Yufeng Mao",
+      "Yayi Yan"
+    ],
+    "canonical_id": "2612.33933",
+    "categories": [
+      "econ.EM"
+    ],
+    "content_hash": "905faca526a5284637462b6bf91f0e289bd8f76af1a7c07c2b60db0de1100ef9",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "econ.EM",
+    "priority": "unscored",
+    "published": "2026-12-21T03:33:44Z",
+    "report_count": 1,
+    "title": "AI-Generated Regressors in Two-Way Fixed Effects Panels: Validation-Based Estimation and Inference",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-21T03:33:44Z"
+  },
+  "2612.33966": {
+    "authors": [
+      "Yuqi Zhang",
+      "Matteo Barigozzi",
+      "Haeran Cho"
+    ],
+    "canonical_id": "2612.33966",
+    "categories": [
+      "stat.ME",
+      "econ.EM"
+    ],
+    "content_hash": "da4495455627e184c23eaafc688dc1c82f7405d6c9da67bab7c8a945b759862e",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "stat.ME",
+    "priority": "unscored",
+    "published": "2026-12-21T04:06:44Z",
+    "report_count": 1,
+    "title": "Simultaneous inference for high-dimensional factor models",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-21T04:06:44Z"
+  },
+  "2612.34117": {
+    "authors": [
+      "Jiaqi Li",
+      "Hangcen Zou",
+      "Michel Ferreira Cardia Haddad",
+      "Likai Chen"
+    ],
+    "canonical_id": "2612.34117",
+    "categories": [
+      "stat.ME",
+      "math.ST"
+    ],
+    "content_hash": "d787d0de00f7d11a8182d20e71301d0cd02b7714a8333c8e1f463012301e6351",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "stat.ME",
+    "priority": "unscored",
+    "published": "2026-12-21T06:27:22Z",
+    "report_count": 1,
+    "title": "Adaptive MOSUM: Testing for Multiscale Change-Points in High-Dimensional Time Series",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-21T06:27:22Z"
+  },
+  "2612.34654": {
+    "authors": [
+      "Mingyi Zhu",
+      "Jiamu Sun",
+      "Ke-Yue Zhang",
+      "Changshuo Wang",
+      "Haozhen Yan",
+      "Mingwei Bi",
+      "Taiping Yao",
+      "Shouhong Ding",
+      "Ran Yi",
+      "Lizhuang Ma"
+    ],
+    "canonical_id": "2612.34654",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "d8d964dc298f82400c66b18c2c2dfb57077dcf8ea596f4e0b31c0c02d3ec8af1",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-21T12:25:12Z",
+    "report_count": 1,
+    "title": "Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-21T12:25:12Z"
+  },
+  "2612.34657": {
+    "authors": [
+      "Yanting Li",
+      "Lei Wang",
+      "Wen-Cai Ye",
+      "Enyan Dai",
+      "Li Liu"
+    ],
+    "canonical_id": "2612.34657",
+    "categories": [
+      "cs.LG",
+      "q-bio.QM"
+    ],
+    "content_hash": "5dc751cd6c205ff01d6189d7b2693434c7fc9755cb06e0494e444a9ffc0706a6",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-21T12:26:57Z",
+    "report_count": 1,
+    "title": "Double Blindness and Parsimony in Heterogeneous Molecular Ensembles under Scaffold Shift",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-21T12:26:57Z"
+  },
+  "2612.34677": {
+    "authors": [
+      "Junaid Akram",
+      "Orangzaib Khan",
+      "Rabail Asghar",
+      "Zaheer Ahmad Gondal"
+    ],
+    "canonical_id": "2612.34677",
+    "categories": [
+      "cs.SE",
+      "cs.LG"
+    ],
+    "content_hash": "18ceeb968a75f9ca062d1cad4719d80340227dcab2b19d8a7d5dea994e9131e3",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.SE",
+    "priority": "unscored",
+    "published": "2026-12-21T12:39:16Z",
+    "report_count": 1,
+    "title": "Hybrid Semantic Structural Retrieval for In-Context Learning in LLM-Based Software Vulnerability Detection",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T12:39:16Z"
+  },
+  "2612.34680": {
+    "authors": [
+      "Mohit Joshi",
+      "Soumyadeep Nag",
+      "Vasu Sharma",
+      "Amit Sheth"
+    ],
+    "canonical_id": "2612.34680",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "88827f7afd973a535a66d6eb588dbb32c5e00f95d0b87f5c0bdab24f3d93934a",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-21T12:40:25Z",
+    "report_count": 1,
+    "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-21T12:40:25Z"
+  },
+  "2612.34691": {
+    "authors": [
+      "Shuqi Lu",
+      "Hongwang Xiao",
+      "Hui Wang",
+      "Haotian Liu",
+      "Angxiao Yue",
+      "Chaofan Li",
+      "Si Cheng",
+      "Rong Liu",
+      "Minghui Jiang",
+      "Hongteng Xu",
+      "Qiwei Ye",
+      "Zheng Liu"
+    ],
+    "canonical_id": "2612.34691",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "4df009453eb7b01e309eb7afe68a325af8a4cedfe7dba79fbd3132a9d92a5bb4",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-21T12:47:46Z",
+    "report_count": 1,
+    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T12:47:46Z"
+  },
+  "2612.34692": {
+    "authors": [
+      "Paloma Piot",
+      "Eliseo Bao",
+      "Javier Parapar"
+    ],
+    "canonical_id": "2612.34692",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "9062d7d05e9ba8ff370c23fef224018ee803fa2a9863a40b92be0555c0111d33",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-21T12:47:47Z",
+    "report_count": 1,
+    "title": "Guideline Induction from Disagreement for Hate Speech Classification",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T12:47:47Z"
+  },
+  "2612.34712": {
+    "authors": [
+      "Ran Eisenberg",
+      "Ofir Lindenbaum",
+      "Jacob Goldberger"
+    ],
+    "canonical_id": "2612.34712",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "b32c1bcbf6f5a4cca98de72a1a4f1c34291bfb48cf2f044daa12e13328db4f50",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-21T12:56:27Z",
+    "report_count": 1,
+    "title": "Conformal Prediction Sets for Permutations as Bipartite Matching Graphs",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T12:56:27Z"
+  },
+  "2612.34715": {
+    "authors": [
+      "Han Qi",
+      "Wenhao Ding",
+      "Shuhong Zheng",
+      "Chaowei Xiao",
+      "Xinshuo Weng",
+      "Boris Ivanovic",
+      "Marco Pavone",
+      "Heng Yang",
+      "Sushant Veer"
+    ],
+    "canonical_id": "2612.34715",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "58d3caa314ca9c7f6f861f482d8c1ada139983d06764d60a3b84fa7d0f9ba2a4",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-21T12:57:26Z",
+    "report_count": 1,
+    "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T12:57:26Z"
+  },
+  "2612.34721": {
+    "authors": [
+      "Chunyang Zhao"
+    ],
+    "canonical_id": "2612.34721",
+    "categories": [
+      "cs.LG",
+      "cs.DC"
+    ],
+    "content_hash": "ba8a00a5500a5081d172317f4e4c3437520ad5a881a5c3ebd27ae1d5a1c40c4c",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-21T13:01:34Z",
+    "report_count": 1,
+    "title": "FolioKV: State-Complete Prefix Reuse for Disaggregated Sparse-Attention Serving",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-21T13:01:34Z"
+  },
+  "2612.34730": {
+    "authors": [
+      "Xiang Chen",
+      "Zhiwen Tang",
+      "Jiahui Wang",
+      "Hao Peng",
+      "Kun Yue"
+    ],
+    "canonical_id": "2612.34730",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "ed19ada169fd970bd898a0a9bbe7586ad2bd792bb4c84a42c5cf92ac5a9d9aa4",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-21T13:07:44Z",
+    "report_count": 1,
+    "title": "Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-21T13:07:44Z"
+  },
+  "2612.34737": {
+    "authors": [
+      "Hippolyte Pilchen",
+      "Franck Signe Talla",
+      "Romain Fabre",
+      "Maxime Peyrard",
+      "Eric Gaussier",
+      "François Yvon",
+      "Patrick Pérez",
+      "Edouard Grave"
+    ],
+    "canonical_id": "2612.34737",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "e51c497b5700e5a02a9ca138e7763323e231fa5b2a065cec621bd9df68027a25",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-21T13:12:30Z",
+    "report_count": 1,
+    "title": "Continual Learning from a Year of News: How Data Exposure Shapes Fact Acquisition and Forgetting in LLMs",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T13:12:30Z"
+  },
+  "2612.34742": {
+    "authors": [
+      "Kevin Xu",
+      "Maxwell Guo",
+      "Majd Almudhry",
+      "Justin Park",
+      "Samuel Pagliarini"
+    ],
+    "canonical_id": "2612.34742",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "content_hash": "878bb7909704bc1c50e9fb8ff9e8b194af30cc9a42fa0a80d6b4f9de9e35eb9a",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.CR",
+    "priority": "unscored",
+    "published": "2026-12-21T13:15:14Z",
+    "report_count": 1,
+    "title": "RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T13:15:14Z"
+  },
+  "2612.34757": {
+    "authors": [
+      "Yuantian Zhu",
+      "Wenxuan Guo",
+      "Yuyang Hong",
+      "Zeyu Lei",
+      "Jiaqi Gu",
+      "Lubin Fan",
+      "Ruiqi Liu",
+      "Zeyu Zhang",
+      "Lubin Weng",
+      "Shiming Xiang"
+    ],
+    "canonical_id": "2612.34757",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "content_hash": "3111108b72ccebd2d071dd0b57cba38a481cd451f027197c363ca180f4b02e24",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-21T13:23:40Z",
+    "report_count": 1,
+    "title": "VAR: Mining Visual Anchors from Vision Encoders for Entity Retrieval in Knowledge-Based Visual Question Answering",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T13:23:40Z"
+  },
+  "2612.34760": {
+    "authors": [
+      "Lazar Milikic",
+      "Etienne Bamas",
+      "Vladyslav Shashkov",
+      "Rares-Darius Buhai",
+      "Radu Vintan",
+      "Ola Svensson",
+      "Emmanuel Abbe",
+      "Viktor Kunčak"
+    ],
+    "canonical_id": "2612.34760",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "d5d6e75cd82ef35487c3ebcd83e06b8c09b4581312768370b1610a0c7577e8f5",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-21T13:25:31Z",
+    "report_count": 1,
+    "title": "Formal Theorem Proving with Lean World Models",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T13:25:31Z"
+  },
+  "2612.34765": {
+    "authors": [
+      "Xuan Dong",
+      "Huanyang Zheng",
+      "Tianhao Niu",
+      "Zhe Han",
+      "Yixuan Zhang",
+      "Xinda Liu",
+      "Lingtao Liang",
+      "Qiguang Chen",
+      "Qingfu Zhu",
+      "Wanxiang Che"
+    ],
+    "canonical_id": "2612.34765",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "89ba6d1d6c34a687f7605fcb49a79816d586f250b1687cfba297c1269d10c9e5",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-21T13:27:25Z",
+    "report_count": 1,
+    "title": "PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T13:27:25Z"
+  },
+  "2612.34776": {
+    "authors": [
+      "Jiwei Yang",
+      "Zhengxian Chen",
+      "Pengyi Xiao",
+      "Chaosheng Huang",
+      "Jun Li"
+    ],
+    "canonical_id": "2612.34776",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "content_hash": "e7c806e3faff5d951f65b451ff018d58cc03b30ef502b0d2713f8359e7d88b7f",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-21T13:34:25Z",
+    "report_count": 1,
+    "title": "AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T13:34:25Z"
+  },
+  "2612.34777": {
+    "authors": [
+      "Haokun Zhou"
+    ],
+    "canonical_id": "2612.34777",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "d32fb834a26809249afaea3ad13d3101ff6b4640aecdd8ea2ce94e6343e72629",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-21T13:34:29Z",
+    "report_count": 1,
+    "title": "Learning Distance for Short and Long Contexts: Shared Token Coordinates and Query-Key Caps",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T13:34:29Z"
+  },
+  "2612.34778": {
+    "authors": [
+      "Yuntao Dai"
+    ],
+    "canonical_id": "2612.34778",
+    "categories": [
+      "eess.SY",
+      "cs.AI"
+    ],
+    "content_hash": "818085cb8625382468e6fa1e4c31928af8cdaf6067f9111125f7884265bedb54",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "eess.SY",
+    "priority": "unscored",
+    "published": "2026-12-21T13:34:35Z",
+    "report_count": 1,
+    "title": "On the Interaction of Tokens in a Dynamic Field",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T13:34:35Z"
+  },
+  "2612.34783": {
+    "authors": [
+      "Zhentao He",
+      "Yanzhe Lv",
+      "Lihua Zhang",
+      "Shanfeng Zhu"
+    ],
+    "canonical_id": "2612.34783",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "8fef6288291609461cba6c1df9f8220a85e9ca16db9a2e718c280362a8dfd747",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-21T13:36:28Z",
+    "report_count": 1,
+    "title": "SPORE: Semantic-Aware Global Post-Training for Reusable Single-Cell Representations",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-21T13:36:28Z"
+  },
+  "2612.34791": {
+    "authors": [
+      "Lubingzhi Guo",
+      "Zixuan Yi",
+      "Javier Sanz-Cruzado",
+      "Richard McCreadie"
+    ],
+    "canonical_id": "2612.34791",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "4d28c246893549f8ac0c3eedbf7cf343153ce5aa37a2748644400e6b908f8ba9",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-21T13:39:03Z",
+    "report_count": 1,
+    "title": "SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T13:39:03Z"
+  },
+  "2612.34797": {
+    "authors": [
+      "Kyowoon Lee",
+      "Haedong Jeong"
+    ],
+    "canonical_id": "2612.34797",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "8d8b5b037b5e7837d14fc72b22c1b1ab35e9b8268a701266bad6a58ec4fd64f4",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-21T13:42:48Z",
+    "report_count": 1,
+    "title": "Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T13:42:48Z"
+  },
+  "2612.34799": {
+    "authors": [
+      "Namwoo Kim",
+      "Yoonjin Yoon"
+    ],
+    "canonical_id": "2612.34799",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "d4f3e268aa48a2ecb5da905539fcdb8eda87a452b4a2a000a6e07ec68b501bd0",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-21T13:46:03Z",
+    "report_count": 1,
+    "title": "Conditional Gains from Large Language Model Responses in Estimating Depressive Symptoms among Older Adults",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T13:46:03Z"
+  },
+  "2612.34804": {
+    "authors": [
+      "Hyojun Ahn",
+      "Emily Jimin Roh",
+      "Hyowoon Seo",
+      "Buru Chang",
+      "Soyi Jung",
+      "Joongheon Kim"
+    ],
+    "canonical_id": "2612.34804",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "content_hash": "81648cab2ba5fb1a48212e68c820b6dbba14ed818bfe0feaf6cbf0e079b3d23a",
+    "first_seen_date": "2026-12-22",
+    "last_reported_date": "2026-12-22",
+    "last_seen_date": "2026-12-22",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-21T13:47:39Z",
+    "report_count": 1,
+    "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-21T13:47:39Z"
   }
 }
