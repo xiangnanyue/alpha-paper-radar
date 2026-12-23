@@ -2418,7 +2418,7 @@
     "first_seen_date": "2026-12-18",
     "hotness_delta": 0,
     "id": "489eab2c-677f-4d06-be40-be82edc1db92",
-    "last_seen_date": "2026-12-22",
+    "last_seen_date": "2026-12-23",
     "latest_hotness": 630,
     "matched_keywords": {},
     "observations": [
@@ -2453,6 +2453,13 @@
       },
       {
         "date": "2026-12-22",
+        "hotness": 630,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-23",
         "hotness": 630,
         "sources": [
           "weekly"
@@ -5077,6 +5084,49 @@
       "deep_learning_sota"
     ]
   },
+  "86995e0b-b0bb-4a8a-8f8d-2432aa2852f3": {
+    "authors": [
+      "Haizhou Shi",
+      "Srijan Bansal",
+      "Zeyu Liu",
+      "Shrey Pandit",
+      "Yiran Zhao",
+      "Yang Li",
+      "Jiayu Wang",
+      "Shafiq Joty",
+      "Semih Yavuz"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/86995e0b-b0bb-4a8a-8f8d-2432aa2852f3",
+    "first_hotness": 122,
+    "first_seen_date": "2026-12-23",
+    "hotness_delta": 0,
+    "id": "86995e0b-b0bb-4a8a-8f8d-2432aa2852f3",
+    "last_seen_date": "2026-12-23",
+    "latest_hotness": 122,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-23",
+        "hotness": 122,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 122,
+    "priority": "unscored",
+    "published": "2026-12-18",
+    "summary": "智能体集群（agent swarms）有望通过并行探索、相互验证与渐进式协作，提升推理阶段的计算规模。然而，目前尚不明确：在何种条件下集群的表现优于单个智能体？又有哪些设计选择能够真正实现高效协作？为此，我们系统性地解耦了通信机制、共享工作空间与结果整合机制三大维度，实验覆盖最多达八个编程智能体组成的集群、两类前沿模型与两类开源权重模型、五个基准测试任务集，以及两种评测框架（harnesses）。 研究发现，更高的并行活跃度并不必然带来渐进式的整体进展：智能体在少于9%的任务中会同步验证同伴的工作；而在高达77%的任务中，却生成了相互冲突的文件版本；更值得注意的是，它们仅在最多21%的情况下能基于最终胜出的版本继续构建。集群带来的性能增益，高度依赖于任务本身所留有的“提升空间”——即单个智能体尚未充分解决的部分：例如，在NL2RepoBench基准上，八智能体集群使Qwen3.8-27B模型性能提升了32%，而对能力更强的GLM-5.3-Flash模型，同等配置下仅提升19%，表明能力越强的个体智能体，留给同伴协同优化的空间反而越小。 将更强模型的通信引导策略迁移至较弱模型构成的集群，可使其奖励得分提升约27个百分点；但该策略对较强集群的增益则十分有限且不稳定。出人意料的是，集群的组织架构往往比通信的丰富程度更为关键：对前沿模型构成的集群，若将其通信方式严格限定为“拉取请求”（pull-request）模式，其平均得分仅下降不到3%；而若为其提供共享工作空间，则得分最高可提升达2倍。此外，引入显式的代码所有权归属机制与明确的终止规则，可在完全不牺牲性能的前提下，降低超33%的令牌（token）消耗量。 综上所述，这些发现共同表明：要实现智能体集群的有效规模化，并非简单增加智能体数量或堆砌更复杂的通信协议即可达成；真正关键的是构建恰当的组织机制，从而将并行努力切实转化为可持续、可累积、有实质贡献的协同成果。",
+    "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "86ce51d9-4f4d-42c7-98de-75d9dd7fc290": {
     "authors": [
       "Aaryam Sharma"
@@ -6276,6 +6326,38 @@
       "llm_progress"
     ]
   },
+  "9f3de3ce-a2fe-43dd-8b86-42f4949164cf": {
+    "authors": [
+      "Joydeep Chakravarty",
+      "Diksha Jain",
+      "Ioanna Kourkoulou",
+      "Alexander Maloney"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/9f3de3ce-a2fe-43dd-8b86-42f4949164cf",
+    "first_hotness": 203,
+    "first_seen_date": "2026-12-23",
+    "hotness_delta": 0,
+    "id": "9f3de3ce-a2fe-43dd-8b86-42f4949164cf",
+    "last_seen_date": "2026-12-23",
+    "latest_hotness": 203,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-23",
+        "hotness": 203,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 203,
+    "priority": "unscored",
+    "published": "2026-12-16",
+    "summary": "训练完成的神经网络的权重，会随着正则化强度的增大而逐渐从非零值变为零；当正则化强度超过某一临界阈值时，这一变化即构成一种相变。该相变可借助朗道理论进行分类，其相变阶数取决于正则化项的次数与网络深度之间的相对关系。当正则化项的次数恰好等于网络深度时，发生连续相变；此时，相关标度指数既可通过平均场理论推导得出，亦可在实验中得到验证。该平均场理论为权重初始化提供了一种新颖的方法，在某些情况下可显著加快训练速度并提升训练效果。",
+    "title": "Landau theory of regularized neural networks: critical exponents and initialization",
+    "topics": []
+  },
   "9f769304-40b2-4117-907c-b724a89718e5": {
     "authors": [
       "David Raposo",
@@ -6968,7 +7050,7 @@
     "first_seen_date": "2026-12-19",
     "hotness_delta": 0,
     "id": "af7efb4b-2574-4a7e-890c-0016b56b891b",
-    "last_seen_date": "2026-12-22",
+    "last_seen_date": "2026-12-23",
     "latest_hotness": 918,
     "matched_keywords": {},
     "observations": [
@@ -6996,6 +7078,13 @@
       },
       {
         "date": "2026-12-22",
+        "hotness": 918,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-23",
         "hotness": 918,
         "sources": [
           "weekly"
@@ -8566,6 +8655,36 @@
     "title": "Learning to Track Cells from Sparse Annotations in 3D Time-Lapse Microscopy",
     "topics": []
   },
+  "d613e7f3-93ef-4fa8-8397-845a45e80c1a": {
+    "authors": [
+      "N Alex Cayco Gajic",
+      "Arthur Pellegrino"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/d613e7f3-93ef-4fa8-8397-845a45e80c1a",
+    "first_hotness": 159,
+    "first_seen_date": "2026-12-23",
+    "hotness_delta": 0,
+    "id": "d613e7f3-93ef-4fa8-8397-845a45e80c1a",
+    "last_seen_date": "2026-12-23",
+    "latest_hotness": 159,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-23",
+        "hotness": 159,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 159,
+    "priority": "unscored",
+    "published": "2026-03-30",
+    "summary": "相似性度量被广泛用于解读神经网络在执行任务时所采用的表征几何结构。然而，由于现有方法仅比较表征在状态空间中的外在几何结构，而非其内在几何结构，因此可能无法捕捉那些虽细微却至关重要的差异——而这些差异恰恰反映出神经网络在本质上截然不同的求解方案。本文提出“度量相似性分析”（Metric Similarity Analysis, MSA），这是一种新颖的方法，它借助黎曼几何工具，在流形假设下对神经表征的内在几何结构进行比较。我们证明，MSA可用于：i）解耦不同学习范式下深度网络中神经计算的特征；ii）比较非线性动力学行为；iii）探究扩散模型。因此，我们构建了一个具有坚实数学基础、且适用范围广泛的分析框架，通过比较神经计算过程的内在几何结构，深入理解其背后的作用机制。",
+    "title": "Geometry-aware similarity metrics for neural representations on Riemannian and statistical manifolds",
+    "topics": []
+  },
   "d615f81a-64a7-4097-9add-72787810d57a": {
     "authors": [
       "Weichen Winston Yin",
@@ -9134,6 +9253,44 @@
       "deep_learning_sota"
     ]
   },
+  "e8531c85-9067-47b9-853e-107be821eee9": {
+    "authors": [
+      "Fangzhou Lin",
+      "Yuping Wang",
+      "Shuo Xing",
+      "Yang Chen",
+      "Yuwen Heng",
+      "Xin Li",
+      "Wenbin He",
+      "Yuhan Yao",
+      "Zhengzhong Tu",
+      "Liu Ren"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/e8531c85-9067-47b9-853e-107be821eee9",
+    "first_hotness": 196,
+    "first_seen_date": "2026-12-23",
+    "hotness_delta": 0,
+    "id": "e8531c85-9067-47b9-853e-107be821eee9",
+    "last_seen_date": "2026-12-23",
+    "latest_hotness": 196,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-23",
+        "hotness": 196,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 196,
+    "priority": "unscored",
+    "published": "2026-11-24",
+    "summary": "潜在世界模型通过在抽象的嵌入空间中预测未来状态，而非重建原始像素，来学习表征。然而，在对多帧序列进行训练时，并非所有帧或空间区域都具有同等的信息量或可预测性。我们认为，强制世界模型最小化每一处预测误差既无必要，亦可能有害。在标准的 $L_2$ 损失下，梯度无界，迫使编码器与预测器为拟合噪声干扰或瞬态帧而过拟合，从而损害对核心物理结构的建模能力；同时，该问题还会加剧梯度与表征正则化项之间的冲突。相反，$L_1$ 损失虽可限制大误差对应的梯度幅值，但其在零点附近恒定的梯度大小会破坏规划所必需的局部平滑性。为此，我们提出 **ReJEPA**——一种有界的预测正则化原则：它对大误差采用有界梯度，而在零点附近则保持光滑的二次行为；其实现极为简洁，仅需逐元素地采用 $\\log\\cosh$ 损失函数即可。 作为即插即用的训练替代方案，$\\log\\cosh$ 损失在 Temporal Straightening、LeWorldModel 和 V-JEPA 2.1 等多种框架中均稳定优于 $L_2$ 损失、一种曲率匹配的二次控制基线、$L_1$ 损失以及 Smooth-$L_1$ 损失，且无需修改任何网络架构或推理流程。尤为值得注意的是，其性能优势随环境复杂度提升而持续扩大——从简单的导航任务，延伸至富含接触交互的灵巧操作任务，乃至真实世界中的自动驾驶任务（基于 NAVSIM 平台）。通过表征探针分析与几何分析进一步验证：适度放宽对极端误差的惩罚，有助于习得更能准确反映物理状态的表征，并使其更紧密地契合真实的规划代价曲面。",
+    "title": "ReJEPA: Bounded Predictive Regulation for Latent World Models",
+    "topics": []
+  },
   "e9847a14-bb0f-4a32-9411-351d0b502838": {
     "authors": [
       "Kaiming He"
@@ -9194,6 +9351,44 @@
     "summary": "神经网络具有参数对称性：即一类不改变网络所表示函数的参数变换。那么，这些对称性如何影响神经网络最终习得的函数？我们通过在高斯正则化下对朗之万动力学（Langevin dynamics）所对应的表征函数空间上的平衡分布进行计算，来研究由这些对称性所引发的隐式偏差（implicit bias）。为单独考察对称性对该分布的影响，我们考虑正则化强度趋于零的极限情形。在某些情形下，我们证明了“零正则化极限”与“无穷时间极限”可交换次序。在低温极限下，我们复现了已知的有效正则化形式；而在有限温度下，借助重整化方法，我们推导出一种全新的熵项，该熵项可预测对称性所诱导的、对某些特定函数的偏好倾向。对于线性网络，我们得到了显式的熵项，其倾向于选择奇异函数及低秩函数；对于具有齐次激活函数的网络，我们发现熵项倾向于使神经元处于失活状态，这可能导致所谓神经“热寂”现象——即平衡态下的概率质量高度集中于输出恒为零（或趋近于零）的网络上。我们借助神经正切核（neural tangent kernel）对上述结果进行诠释：这种由对称性引发的偏好本质上是一种“简洁性偏差”（simplicity bias），它倾向于选择那些在参数微小扰动下变化缓慢的函数。",
     "title": "Renormalized Entropy from Symmetries: Simplicity Bias and Neural Heat Death",
     "topics": []
+  },
+  "ebd2a0f9-1ceb-460c-bc22-5743243eda96": {
+    "authors": [
+      "Nicole Wang",
+      "Zhanhao Liang",
+      "Xingjian Leng",
+      "Liang Zheng"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/ebd2a0f9-1ceb-460c-bc22-5743243eda96",
+    "first_hotness": 63,
+    "first_seen_date": "2026-12-23",
+    "hotness_delta": 0,
+    "id": "ebd2a0f9-1ceb-460c-bc22-5743243eda96",
+    "last_seen_date": "2026-12-23",
+    "latest_hotness": 63,
+    "matched_keywords": {
+      "deep_learning_sota": [
+        "benchmark"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-23",
+        "hotness": 63,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 63,
+    "priority": "unscored",
+    "published": "2026-12-01",
+    "summary": "近期，语言模型的代码生成能力持续提升，促使“以代码生成图像”成为图像生成领域的一种新兴范式：模型首先编写一段程序，再由渲染器将该程序转化为图像。本文在基于代码的图像生成（CIG）任务上对前沿闭源模型及开源权重语言模型（LLM）进行了系统性评测，并进一步探讨两个关键问题：（1）开源LLM能否通过后训练（post-training）从更强大的教师模型中习得这一能力？（2）相较于仅依赖渲染结果，引入程序本身是否能提供更优的训练奖励信号（reward）？为回答上述问题，我们采用两阶段后训练策略对开源LLM进行优化：第一阶段，利用多个更强教师模型输出的混合数据集，通过监督微调（supervised fine-tuning）实施知识蒸馏；第二阶段，采用广义相对策略优化（GRPO）开展强化学习。在奖励建模环节，我们设计了三组对照实验，其唯一区别在于奖励判别器（judge）所接收的输入内容——仅图像、仅程序，或图像与程序二者兼有。实验结果表明：（1）经后训练后，我们的模型Pictor-27B在GenEval2与PRISM-Bench两项基准测试中，性能达到甚至超越其教师模型组合；（2）程序确实可带来更优的奖励信号：当判别器同时看到图像与程序时，模型在GenEval2上的几何平均分（GM score）相较基线模型提升了18.0分；而仅输入程序或仅输入图像时，提升幅度则分别为15.5分和14.3分。此外，人工评估也证实，用户更偏好该“图文双输入”奖励机制下生成的图像。我们进一步分析了原因：单看图像无法反映程序本意所要表达的形状语义；单看程序又无法判断该形状在实际渲染中是否真正可见；唯有同时呈现图像与程序，判别器才能将程序意图与其对应的渲染结果进行逐项比对与验证。全部代码、数据与模型均已开源，详见https://codeimagegen.github.io。",
+    "title": "Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards",
+    "topics": [
+      "deep_learning_sota"
+    ]
   },
   "ec04b708-6930-4291-bd16-776b55a8ab9a": {
     "authors": [
