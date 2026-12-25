@@ -108960,5 +108960,710 @@
       "llm_progress"
     ],
     "updated": "2026-12-23T18:59:57Z"
+  },
+  "2612.39817": {
+    "authors": [
+      "Christophe Beney",
+      "Damir Filipovic"
+    ],
+    "canonical_id": "2612.39817",
+    "categories": [
+      "math.ST",
+      "q-fin.ST",
+      "stat.ML"
+    ],
+    "content_hash": "be71d7023fcb2a342536b02dc69b498203f264d57033d1fb680ca3eeee21a5ed",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "math.ST",
+    "priority": "unscored",
+    "published": "2026-12-23T19:03:45Z",
+    "report_count": 1,
+    "title": "Kernel conditional factor models",
+    "topics": [
+      "quant_finance"
+    ],
+    "updated": "2026-12-23T19:03:45Z"
+  },
+  "2612.40368": {
+    "authors": [
+      "Yifan He",
+      "Svetlozar T. Rachev"
+    ],
+    "canonical_id": "2612.40368",
+    "categories": [
+      "q-fin.RM",
+      "q-fin.PM",
+      "q-fin.ST"
+    ],
+    "content_hash": "8a4fc12bc917423ea1477b42cfb9aa0ad1e748e106a9f9b87848550f72c974a6",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "q-fin.RM",
+    "priority": "unscored",
+    "published": "2026-12-24T05:42:57Z",
+    "report_count": 1,
+    "title": "Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction",
+    "topics": [
+      "quant_finance"
+    ],
+    "updated": "2026-12-24T05:42:57Z"
+  },
+  "2612.41262": {
+    "authors": [
+      "Revant Nayar",
+      "Ravindra Koneru"
+    ],
+    "canonical_id": "2612.41262",
+    "categories": [
+      "q-fin.PM",
+      "q-fin.RM",
+      "q-fin.ST"
+    ],
+    "content_hash": "65e2e4255ffebcfce46f2a8a870a389093b4ba7b502b4806d4072367509f22b2",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "q-fin.PM",
+    "priority": "unscored",
+    "published": "2026-12-24T17:06:17Z",
+    "report_count": 1,
+    "title": "Thermodynamics of Asset Allocation",
+    "topics": [
+      "quant_finance"
+    ],
+    "updated": "2026-12-24T17:06:17Z"
+  },
+  "2612.41316": {
+    "authors": [
+      "Hossein Sholehrasa",
+      "Xuan Xu",
+      "Shahzad Raza",
+      "Doina Caragea",
+      "Muhammad Talha Shaukat",
+      "Faiz Anwer",
+      "Majid Jaberi-Douraki"
+    ],
+    "canonical_id": "2612.41316",
+    "categories": [
+      "q-bio.QM",
+      "cs.AI"
+    ],
+    "content_hash": "58417bfc2abd89a4dcab49a907286fa0e1a34032d1f317539c0ad2cf29a06725",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "q-bio.QM",
+    "priority": "unscored",
+    "published": "2026-12-24T17:42:26Z",
+    "report_count": 1,
+    "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T17:42:26Z"
+  },
+  "2612.41317": {
+    "authors": [
+      "Muralidhar Kurni",
+      "Ramesh Krishnamaneni"
+    ],
+    "canonical_id": "2612.41317",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "761ebfb8ab8c7888a99d205d748b4b18a240ca6bf1759a51a1c01f8d81a946ad",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-24T17:45:44Z",
+    "report_count": 1,
+    "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T17:45:44Z"
+  },
+  "2612.41320": {
+    "authors": [
+      "Lang Hong Nguyet Anh",
+      "Ho Viet Duc Luong"
+    ],
+    "canonical_id": "2612.41320",
+    "categories": [
+      "cs.SE",
+      "cs.CL"
+    ],
+    "content_hash": "ae24ce89412f40169782662f12cf9335338daeee267abbda7530ccc330876b13",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.SE",
+    "priority": "unscored",
+    "published": "2026-12-24T17:46:25Z",
+    "report_count": 1,
+    "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T17:46:25Z"
+  },
+  "2612.41332": {
+    "authors": [
+      "Yuchi Wang",
+      "Xinyu Fang",
+      "Rongyao Fang",
+      "Tiancheng Gu",
+      "Weihao Yu",
+      "Xilin Wei",
+      "Yizhou Wang",
+      "Dayiheng Liu",
+      "Hongsheng Li",
+      "Shuai Bai"
+    ],
+    "canonical_id": "2612.41332",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "content_hash": "5b6eb06dcbf7cbb72101c12ce0be08a72ee2031722e94a43e9514b0a93aee5e5",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-24T17:55:10Z",
+    "report_count": 1,
+    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T17:55:10Z"
+  },
+  "2612.41334": {
+    "authors": [
+      "Xinyuan Xie",
+      "Zheng Yu",
+      "Ruijie Zhang",
+      "Yibo Feng",
+      "Peizheng Yuan",
+      "Yexing Zhang",
+      "Xinfei Deng",
+      "Shuncai Wang",
+      "Liang Zhang",
+      "Tian Ding",
+      "Xiang Li",
+      "Bingyi Jing",
+      "Benyou Wang"
+    ],
+    "canonical_id": "2612.41334",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "4178458b6890be02fefc569c36c1b3df4964b8dfa0e8bbc286fa7cf2258dd542",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-24T17:56:57Z",
+    "report_count": 1,
+    "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T17:56:57Z"
+  },
+  "2612.41344": {
+    "authors": [
+      "Tyler Morris",
+      "Carter Whitworth",
+      "Jennifer Martindale-Adams",
+      "Linda O. Nichols",
+      "Sharon Bowland",
+      "Yunhe Feng",
+      "Xiaopeng Zhao",
+      "Wenjun Zhou"
+    ],
+    "canonical_id": "2612.41344",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.HC"
+    ],
+    "content_hash": "b437732c49a866d82939b4ea8f7757d3de620e592183c4216f5ea48e00c97440",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-24T18:00:43Z",
+    "report_count": 1,
+    "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T18:00:43Z"
+  },
+  "2612.41368": {
+    "authors": [
+      "Yingxin Li",
+      "Mingqiao Liu",
+      "Kaiyu Jiang",
+      "Yiyang Fan",
+      "Muxi Diao",
+      "Lele Yang",
+      "Chunyang Li",
+      "Xikai Liu",
+      "Xiaohui Chen",
+      "Bin Wen",
+      "Tingting Gao"
+    ],
+    "canonical_id": "2612.41368",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "e8a641f6a9f26b19df309786fa7d5834a626a63d064796a0e1220f4bdb293342",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-24T18:21:59Z",
+    "report_count": 1,
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T18:21:59Z"
+  },
+  "2612.41391": {
+    "authors": [
+      "Jørgen Villadsen"
+    ],
+    "canonical_id": "2612.41391",
+    "categories": [
+      "cs.LO",
+      "cs.AI"
+    ],
+    "content_hash": "df5a864ebd86cc0e2ec1da9a82f11a396b86b5b4be5e7961ede71358e4b87caf",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.LO",
+    "priority": "unscored",
+    "published": "2026-12-24T18:33:08Z",
+    "report_count": 1,
+    "title": "CoreCalc: A Core Sequent Calculus Tool",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T18:33:08Z"
+  },
+  "2612.41397": {
+    "authors": [
+      "Muchan Deng",
+      "Xiaoyu Zhang",
+      "Shuai Wang",
+      "Chao Shen"
+    ],
+    "canonical_id": "2612.41397",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "b20e57d28947a5d037bd7a7b95ea5b1ceb470f305dfc83ab34d46753b4fcd90e",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.CR",
+    "priority": "unscored",
+    "published": "2026-12-24T18:37:23Z",
+    "report_count": 1,
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T18:37:23Z"
+  },
+  "2612.41404": {
+    "authors": [
+      "Aljosa Marjanovic",
+      "Annika Betken",
+      "Catharina Gerarda Maria Groothuis-Oudshoorn",
+      "Johan de Rooij",
+      "Katharina Proksch"
+    ],
+    "canonical_id": "2612.41404",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "content_hash": "2654d3d231b0785d57b58aae42dcb613ade166260e5520719ecb7e909b354389",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "stat.ML",
+    "priority": "unscored",
+    "published": "2026-12-24T18:41:13Z",
+    "report_count": 1,
+    "title": "Distance based feature selection for microRNA-cancer classification",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-24T18:41:13Z"
+  },
+  "2612.41406": {
+    "authors": [
+      "Mehmet Iscan"
+    ],
+    "canonical_id": "2612.41406",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "19164cc8fd496913d5f172eb0bdf252954628135f11ffdf33e44e9407fd485fd",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-24T18:43:14Z",
+    "report_count": 1,
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T18:43:14Z"
+  },
+  "2612.41408": {
+    "authors": [
+      "Hazel Mak"
+    ],
+    "canonical_id": "2612.41408",
+    "categories": [
+      "math.GR",
+      "cs.AI"
+    ],
+    "content_hash": "c56a5883ebb72a33686ec350ec936965d4134e864af1f85a748dfac4547d9ab8",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "math.GR",
+    "priority": "unscored",
+    "published": "2026-12-24T18:43:56Z",
+    "report_count": 1,
+    "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T18:43:56Z"
+  },
+  "2612.41423": {
+    "authors": [
+      "Mika Littor",
+      "Aakanksha Naik",
+      "Eric Horvitz",
+      "Tom Hope"
+    ],
+    "canonical_id": "2612.41423",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.DL"
+    ],
+    "content_hash": "4ce15a36df24631345f9e9d8721598e5f5d6358a2d4d150b693c8097b1f399b7",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-24T18:54:27Z",
+    "report_count": 1,
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-24T18:54:27Z"
+  },
+  "2612.41428": {
+    "authors": [
+      "Shabnam Hassani",
+      "Amin Nikanjam",
+      "Soroosh Shahtalebi"
+    ],
+    "canonical_id": "2612.41428",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "b2cd4bef17844a5c7dd27a220f2f433cf89ce0e687954d6ea00c6b3c75027bd0",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-24T18:55:17Z",
+    "report_count": 1,
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T18:55:17Z"
+  },
+  "2612.41432": {
+    "authors": [
+      "Abdelrahman Elsayed",
+      "Ahmed Heakl",
+      "Abdelrahman Shaker",
+      "Fahad Khan",
+      "Salman Khan"
+    ],
+    "canonical_id": "2612.41432",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "845536144d2b98f6f577fbbcf8e70a37f3e9604fd8b85c20d2fbd389eb8319d6",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-24T18:56:31Z",
+    "report_count": 1,
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T18:56:31Z"
+  },
+  "2612.41435": {
+    "authors": [
+      "Guanlin Mo",
+      "Kangke Cheng",
+      "Hu Ding"
+    ],
+    "canonical_id": "2612.41435",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "b16f557021d82ad90576b95e1d869e733327c8c98b17f6e6ae7af4ad48e7bdef",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-24T18:57:07Z",
+    "report_count": 1,
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T18:57:07Z"
+  },
+  "2612.41437": {
+    "authors": [
+      "Zhexuan Xu",
+      "Yuchen Yan",
+      "Zuojun Li",
+      "Ke Cheng",
+      "Changwei Peng",
+      "Hao Lin",
+      "Chunyang Zhu",
+      "Zhen Guo",
+      "Zhanpeng Huang",
+      "Ranwen Jia",
+      "Caizimu Shen",
+      "Jialin Zhang",
+      "Xu Fu",
+      "Lei Ke",
+      "Zhijun Chen",
+      "Yanghao Li",
+      "Wenhao Tang",
+      "Wenbo Li",
+      "Yinuo Chen",
+      "Qi Yao",
+      "Ke Yang",
+      "Weiyang Wang",
+      "Shengbang Liu",
+      "Yufan Chen",
+      "Haoyang Yu",
+      "Tianlin Li",
+      "Quanlu Zhang",
+      "Boxun Li",
+      "Feng Gao",
+      "Chao Yu",
+      "Yu Wang"
+    ],
+    "canonical_id": "2612.41437",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "content_hash": "08ae393ced1d0f60f54907d26b0c6f9f76f87f10f7fda5ab0dfc2a230dc5b78f",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-24T18:58:11Z",
+    "report_count": 1,
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T18:58:11Z"
+  },
+  "2612.41450": {
+    "authors": [
+      "Yuxuan Zhang",
+      "Haoxiang Cao",
+      "Weicheng Gu",
+      "Weichu Xie",
+      "Hao Zhang",
+      "Yiwen Xie",
+      "Zhishang Xiang",
+      "Junwen Miao",
+      "Dingjie Song",
+      "Zining Huang",
+      "Liya Zhu",
+      "Jiarong Liang",
+      "Cong Wei",
+      "Rui-Jie Zhu",
+      "Ruoxi Ning",
+      "Haohang Huang",
+      "Xuan Lu",
+      "Wenlong Deng",
+      "Jingzhe Ding",
+      "Yifu Luo",
+      "Zehao Jin",
+      "Zelin Zhao",
+      "Hao Yu",
+      "Shukai Liu",
+      "Siwei Wu",
+      "Zhiheng Lyu",
+      "Jiajun Shi",
+      "Yu Wang",
+      "Yueyang Wang",
+      "Yuxuan Wu",
+      "Jingyuan Zhang",
+      "Han Zhou",
+      "Penghui Du",
+      "Xingwei Qu",
+      "Haodong Duan",
+      "Ziyang Wu",
+      "Cheng Luo",
+      "Jun Feng",
+      "Yuyu Zhang",
+      "Mohan Zhang",
+      "Xiaoyu Shen",
+      "Yaxin Du",
+      "Chengyi Yang",
+      "Zhiling Yan",
+      "Yuwen Li",
+      "Haotian Luo",
+      "Xian Wu",
+      "Jiajun Wu",
+      "Shaoyong Li",
+      "Yipeng Zhu",
+      "Zhengkang Guo",
+      "Tuney Zheng",
+      "Jian Yang",
+      "Yuhao Wu",
+      "Chenghua Lin",
+      "Ge Zhang",
+      "Dongfu Jiang",
+      "Ping Nie",
+      "Rui Meng",
+      "Wenhu Chen",
+      "Shen Yan",
+      "Kelsey R. Allen"
+    ],
+    "canonical_id": "2612.41450",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "98fb53d3be91de5b4478117f6b0ecf2564a4aed8a4c1f3f3fece9e54410c0bbb",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-24T18:59:37Z",
+    "report_count": 1,
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-24T18:59:37Z"
+  },
+  "2612.41454": {
+    "authors": [
+      "Ying Wu",
+      "Boxuan Dong",
+      "Heshuai Li",
+      "Xuanchen Liu",
+      "Yuanhao Guo",
+      "Junyi Hu",
+      "Weijia Wu",
+      "Zhenxiong Tan",
+      "Weihao Yu"
+    ],
+    "canonical_id": "2612.41454",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "content_hash": "fae4474918da9cfc5d940fa0a9528322a4b2389d25d450f867c333337216066a",
+    "first_seen_date": "2026-12-25",
+    "last_reported_date": "2026-12-25",
+    "last_seen_date": "2026-12-25",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-24T18:59:52Z",
+    "report_count": 1,
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-24T18:59:52Z"
   }
 }

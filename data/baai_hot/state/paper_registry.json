@@ -1047,6 +1047,43 @@
     "title": "Registers Matter for Pixel-Space Diffusion Transformers",
     "topics": []
   },
+  "1d7f814d-b33a-44cd-8793-646ffe9b4ef1": {
+    "authors": [
+      "Randall Balestriero",
+      "Yann LeCun"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/1d7f814d-b33a-44cd-8793-646ffe9b4ef1",
+    "first_hotness": 99,
+    "first_seen_date": "2026-12-25",
+    "hotness_delta": 0,
+    "id": "1d7f814d-b33a-44cd-8793-646ffe9b4ef1",
+    "last_seen_date": "2026-12-25",
+    "latest_hotness": 99,
+    "matched_keywords": {
+      "deep_learning_sota": [
+        "benchmark",
+        "scaling law"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-25",
+        "hotness": 99,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 99,
+    "priority": "unscored",
+    "published": "2026-10-29",
+    "summary": "不同模态下训练的模型是否最终收敛到对世界同一表征，是人工智能领域的核心问题。柏拉图式表征假说（Platonic Representation Hypothesis, PRH）推测：随着模型规模扩大，它们的确会趋同于同一表征；但该假说尚无严格证明，因而既无法提供确定性保障，也无法给出可操作的构建路径。本文将这一假说提升为定理。 首先，我们证明了一条**柏拉图式表征定理**：只要联合嵌入预测架构（Joint-Embedding Predictive Architectures, JEPAs）在任意数量的模态上分别训练，且其“正样本对”（positive pairs）由同一场景的两个观测构成——即所谓“优质视图”（good views），而当视图间错位程度受限时，这些模型所习得的表征彼此之间至多相差一个正交旋转（即仅存在一个全局旋转差异）。 其次，我们指出：语言模型中广泛采用的下一词预测（next-token prediction）本质上是一种使用“劣质视图”（bad views）的JEPA——此处的“视图”实为单个文本片段的不同局部切片。这解释了为何语言模型仅能通过极大尺度（scale）才勉强与视觉表征实现对齐。 第三，我们基于14.5万条图像描述（captions）以及9.4亿张网络图像所对应的文本，对上述理论进行了系统验证，并首次揭示出一条表征对齐的尺度律（scaling law）：该规律可在种子随机性（seed noise）范围内准确预测未见过的训练运行结果。实验表明，在相同语料库上，采用“优质视图”的JEPA仅需下一词预测所需训练样本量的1/42，即可达到同等程度的跨模态对齐；更进一步，一个仅含1.09亿参数的文本JEPA，在与DINOv2及CLIP图像编码器的对齐程度上，全面超越了我们评估过的所有语言模型（参数量最高达720亿），甚至优于CLIP自身的文本编码器。由此可见，下一词预测实为通向柏拉图式表征的一条异常低效路径。 作为应用示范，仅需对各自独立训练的图像与文本编码器施加一个单一旋转变换，即可直接构建出高性能图像描述生成器（image captioner），在COCO数据集上取得CIDEr评分0.838。尤为值得注意的是，这一旋转本身亦无需任何配对数据：在最新的无配对基准（pair-free benchmark）上，我们的文本JEPA在ImageNet-100数据集上的零样本分类准确率（top-5）达64%，显著高于目前已报道的所有参数量不超过80亿的语言模型（其最高成绩仅为56%）。 综上，真正驱动柏拉图式表征构建的关键杠杆，并非单纯依靠模型规模扩大，而是能否获取并利用“优质视图”。",
+    "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+    "topics": [
+      "deep_learning_sota"
+    ]
+  },
   "1e66d84c-dd1e-44b4-91ec-25156e8ffb95": {
     "authors": [
       "Wataru Nakata",
@@ -3699,6 +3736,40 @@
       "deep_learning_sota",
       "llm_progress"
     ]
+  },
+  "5cf1f5f9-8bca-46bd-97bd-2a51f7164125": {
+    "authors": [
+      "Tobias Kreiman",
+      "Yutong Bai",
+      "Fadi Atieh",
+      "Elizabeth Weaver",
+      "Eric Qu",
+      "Aditi S. Krishnapriyan"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/5cf1f5f9-8bca-46bd-97bd-2a51f7164125",
+    "first_hotness": 97,
+    "first_seen_date": "2026-12-25",
+    "hotness_delta": 0,
+    "id": "5cf1f5f9-8bca-46bd-97bd-2a51f7164125",
+    "last_seen_date": "2026-12-25",
+    "latest_hotness": 97,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-25",
+        "hotness": 97,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 97,
+    "priority": "unscored",
+    "published": "2025-10-02",
+    "summary": "在这项工作中，我们研究了纯粹的、未经修改的Transformer模型——直接在笛卡尔坐标上进行训练，且不依赖预定义图结构或物理先验知识——是否能够有效逼近分子能量和受力。作为分析的起点，我们在与最先进等变图神经网络（GNN）相当的训练计算预算下，展示了如何将Transformer训练至在OMol25数据集上达到具有竞争力的能量和受力平均绝对误差水平。我们发现，Transformer能够学习到符合物理规律的模式，例如注意力权重随原子间距离增加而呈反比衰减，并且由于不存在硬编码偏差，该模型能够在不同分子环境中灵活地调整这些模式。此外，使用标准Transformer架构还带来了随着训练资源扩展而可预测的性能提升，这与其他领域中观察到的经验性缩放定律一致。我们的结果表明，图神经网络的许多优势特性可以在Transformer中自适应地涌现出来，从而对“必须引入硬编码图结构归纳偏置”的传统观念提出了挑战，并为分子建模指明了一条走向标准化、可扩展架构的新路径。",
+    "title": "Transformers Discover Molecular Structure Without Graph Priors",
+    "topics": []
   },
   "5e1459cb-501d-4149-a196-7ffe44a710d3": {
     "authors": [
@@ -7168,7 +7239,7 @@
     "first_seen_date": "2026-12-19",
     "hotness_delta": 0,
     "id": "af7efb4b-2574-4a7e-890c-0016b56b891b",
-    "last_seen_date": "2026-12-24",
+    "last_seen_date": "2026-12-25",
     "latest_hotness": 918,
     "matched_keywords": {},
     "observations": [
@@ -7210,6 +7281,13 @@
       },
       {
         "date": "2026-12-24",
+        "hotness": 918,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-25",
         "hotness": 918,
         "sources": [
           "weekly"
@@ -8950,6 +9028,45 @@
     "published": "2026-04-28",
     "summary": "在复杂的工业环境中部署可投入生产使用的多智能体系统（MAS）仍面临诸多挑战，主要体现在可扩展性、可观测性以及自主演进能力等方面的固有局限。本文提出 OxyGent——一个开源框架，其核心创新在于两项关键技术：统一的“Oxy”抽象模型与“OxyBank”演进引擎。该统一抽象模型将智能体、工具、大语言模型（LLM）及推理流程统一封装为可插拔的原子化组件，从而支持类似乐高积木式的灵活系统构建，并实现对系统运行状态的非侵入式监控。为提升可观测性，OxyGent 引入了基于权限驱动的动态规划机制，以运行时动态生成的执行图替代僵化的预设工作流，进而提供自适应的可视化分析能力。此外，为支撑系统的持续演进，OxyBank 作为一个人工智能资产统一管理平台，可驱动自动化数据回传、智能标注以及模型与系统组件的协同演进。实证评估与多个真实工业场景案例表明，OxyGent 为多智能体系统提供了坚实、可靠且高度可扩展的基础架构。OxyGent 已依据 Apache License 2.0 协议完全开源，项目地址为：https://github.com/jd-opensource/OxyGent。",
     "title": "OxyGent: Making Multi-Agent Systems Modular, Observable, and Evolvable via Oxy Abstraction Junxing Hu",
+    "topics": [
+      "llm_progress"
+    ]
+  },
+  "d9f39b29-194a-4a8a-8250-8284ffd51b9c": {
+    "authors": [
+      "Mona Schirmer",
+      "Edward Eichhorn",
+      "Metod Jazbec",
+      "Eric Nalisnick",
+      "Michael Muthukrishna"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/d9f39b29-194a-4a8a-8250-8284ffd51b9c",
+    "first_hotness": 71,
+    "first_seen_date": "2026-12-25",
+    "hotness_delta": 0,
+    "id": "d9f39b29-194a-4a8a-8250-8284ffd51b9c",
+    "last_seen_date": "2026-12-25",
+    "latest_hotness": 71,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-25",
+        "hotness": 71,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 71,
+    "priority": "unscored",
+    "published": "2026-12-22",
+    "summary": "如今，大语言模型（LLMs）已全面介入人工智能研究的各个环节，从研究构想、代码实现，到文献检索与论文撰写，全自动化的“AI科学家”似乎已触手可及。但大语言模型在多大程度上已实际影响人类研究者的研究决策？我们系统提取了2017至2027年间提交至国际学习表征会议（ICLR）的全部10万篇论文所提出的研究构想（包括待解决问题、所用方法及评估方式），并追踪研究人员为应对技术挑战而采用的工具集随时间推移的演变趋势。出人意料的是，诸如霍尔姆校正（Holm correction）等已有数十年历史的经典统计技术，在2027年出现显著使用激增，其增长幅度堪比“智能体编排”（agent harnesses）等近期涌现的重大突破。然而，与过去数年中99%的流行工具均能明确追溯至某篇推动其普及的近期论文不同，2027年激增的工具中，有30%无法关联到任何一篇近期发表的、使其广为人知的源头论文——这表明它们极有可能是由大语言模型直接推荐的。我们进一步发现，在这些并非源自近期研究工作的28种工具中，有10%采用它们的论文将该工具本身作为论文的核心贡献之一。我们的研究结果表明：大语言模型目前已深度影响人工智能领域的评估实践，并开始实质性地塑造新型研究方法的设计思路。",
+    "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
     "topics": [
       "llm_progress"
     ]
