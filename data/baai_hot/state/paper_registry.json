@@ -1416,6 +1416,50 @@
       "llm_progress"
     ]
   },
+  "230dfecf-639a-4acd-a1a4-adc734a865c6": {
+    "authors": [
+      "Yuanhang Xiao",
+      "Weijia Zhang",
+      "Qiyi Wang",
+      "Dongming Zhang",
+      "Zetao Lian",
+      "Ruiqi Chen",
+      "Yuhang Tian",
+      "Haozhe Wang",
+      "Haotian Ren",
+      "Honglin Lin"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/230dfecf-639a-4acd-a1a4-adc734a865c6",
+    "first_hotness": 65,
+    "first_seen_date": "2026-12-26",
+    "hotness_delta": 0,
+    "id": "230dfecf-639a-4acd-a1a4-adc734a865c6",
+    "last_seen_date": "2026-12-26",
+    "latest_hotness": 65,
+    "matched_keywords": {
+      "llm_progress": [
+        "agent"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-26",
+        "hotness": 65,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 65,
+    "priority": "unscored",
+    "published": "2026-12-24",
+    "summary": "如今，编程智能体已能将自然语言描述直接转化为可运行的3D游戏。在多轮对话过程中，用户会持续提出新需求，并对先前需求进行修改或撤回。仅针对最新请求执行测试，可能遗漏已被破坏的功能；而机械地复用所有早期测试，则可能错误惩罚用户明确要求的变更。为此，我们提出了“3DGameAgentBench”基准测试集：它追踪65款基于浏览器的3D游戏，覆盖共计529条用户请求。对于每个保存下来的构建版本（build），其对应的需求历史记录决定了需验证哪些行为，以及每项测试应预期达成的具体结果。我们依据最终交付的游戏质量对各智能体进行排名，并选取部分测试用例跨多个构建版本进行回放，以精准定位故障首次出现的版本，并检验用户所要求的变更是否在后续版本中得以保持。在参与评测的25种智能体配置中，当我们在评估中加入对“仍具约束力的早期需求”的测试后，原排名第一与第二的配置名次发生了互换。我们共评估了1525个构建版本，均同时执行了面向早期需求的测试和面向最终轮次请求的测试。其中，有53个构建版本通过了全部最终轮次测试，但其中有25个在至少一项早期测试中失败。另有一项针对19项规则变更的独立研究显示：在76次运行中，有72次在新规则生效时即满足该规则；而这72次运行全部在后续直至交付的所有检查点中持续满足该规则。",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "2775dadf-7225-437b-b38e-caaa74a2d515": {
     "authors": [
       "Yifan Simon Liu",
@@ -1631,6 +1675,44 @@
     "topics": [
       "llm_progress"
     ]
+  },
+  "30218610-6998-4a60-9f17-400477b48ded": {
+    "authors": [
+      "Binghui Xie",
+      "Yangkai Wei",
+      "Peiran Dong",
+      "Tianyi Zhang",
+      "Haoxiang Yang",
+      "Qixiong Jiang",
+      "Yifan Chang",
+      "Zexi Li",
+      "Kaiwen Zhou",
+      "Yinchuan Li"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/30218610-6998-4a60-9f17-400477b48ded",
+    "first_hotness": 51,
+    "first_seen_date": "2026-12-26",
+    "hotness_delta": 0,
+    "id": "30218610-6998-4a60-9f17-400477b48ded",
+    "last_seen_date": "2026-12-26",
+    "latest_hotness": 51,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-26",
+        "hotness": 51,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 51,
+    "priority": "unscored",
+    "published": "2026-12-22",
+    "summary": "循环式Transformer通过复用网络层，为每个token分配了更多的计算资源。那么，一个预训练好的模型能否仅通过让其中间层运行两次，就提升其推理能力？我们证明：仅需在预训练完成后进行后训练（post-training），即可在9B和27B两种混合架构模型上实现这一效果。具体而言，我们仅训练共享的中间层，冻结其余外围层，并引入一个轻量级门控机制，以控制第一次前向传播所输出的信息如何传递至第二次前向传播。在数学与科学类问题上，当两次前向传播均严格使用1024个“思考token”（thinking tokens）时，该循环机制相较参数量匹配的单次前向传播模型，准确率分别提升了4.8个百分点（9B模型）和4.7个百分点（27B模型）。进一步地，在总生成预算为65K token的前提下，我们的27B模型在数学、科学与编程任务上的综合得分达88.3%，较原始预训练模型的86.0%显著提升；与此同时，其平均“思考token”消耗量减少了50%。对于9B模型，若保持两次前向传播各自独立的循环状态（recurrent states），但共享同一份注意力缓存（attention cache），则可在不进行任何重训练、且无需为每个token额外增加注意力键值（KV）内存开销的前提下，于相同思考长度下保留高达91%的第二次前向传播增益。",
+    "title": "Post-Training Loops Do Work in Hybrid LLMs",
+    "topics": []
   },
   "3143b981-cfde-44fd-8fbe-0fbe56aa9c07": {
     "authors": [
@@ -5274,6 +5356,36 @@
     "title": "WavePP: High-Throughput Pipeline Parallel LLM Prefill under Prefix Reuse",
     "topics": []
   },
+  "87790a23-b625-455d-841a-1842796be393": {
+    "authors": [
+      "Dmitry Kuznetsov",
+      "Assaf Natanzon"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/87790a23-b625-455d-841a-1842796be393",
+    "first_hotness": 148,
+    "first_seen_date": "2026-12-26",
+    "hotness_delta": 0,
+    "id": "87790a23-b625-455d-841a-1842796be393",
+    "last_seen_date": "2026-12-26",
+    "latest_hotness": 148,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-26",
+        "hotness": 148,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 148,
+    "priority": "unscored",
+    "published": "2026-12-21",
+    "summary": "面向云对象存储的分析型 SQL 可以运行在一组虚拟机集群上——即便处于空闲状态，用户仍需为其持续付费；也可运行在 Amazon Athena 上——按每次查询所读取的数据字节数计费。而无服务器函数（如 AWS Lambda）仅在实际执行期间计费，但每个函数最多运行 15 分钟即被强制终止，且一旦内存使用超出其配置上限，也会立即被杀死。目前已有若干基于无服务器函数构建的 SQL 引擎公开发布，但其中能在 1 TB 及以上数据规模下成功执行全部 22 个 TPC-H 查询的引擎尚属空白。本文提出 QuickQuery——一款构建于 AWS Lambda 之上的 SQL 引擎，它首次实现了在 1 TB 和 10 TB 数据规模下完整运行全部 22 个 TPC-H 查询。在我们调研过的所有基于无服务器函数的已发表引擎中，QuickQuery 是首个达成该目标的系统。 QuickQuery 采用协调器-工作节点（coordinator-worker）架构：一个协调器函数负责将每个 SQL 查询拆分为多个子任务，并分发给多个工作函数执行；各工作函数之间通过 Amazon S3 进行数据交换——由于 S3 按请求次数计费，因此每个任务均将其输出结果写入单个 S3 对象，以最大限度减少请求数量；若某个任务因内存不足而失败，仅该任务单独失败，系统会自动将其重试至内存配置更高的函数实例上；协调器自身将执行进度持续记录于 S3 中，从而确保当原协调器即将超时终止时，新启动的协调器可无缝接管并继续完成查询。 在 1 TB 数据规模下，QuickQuery 执行全部 22 个查询的总成本仅为 Athena 的 44%，总耗时仅为 Athena 的 29%。具体而言，在绝大多数执行时间低于 30 秒的查询中，Athena 表现更快；而在其余 9 个执行时间更长的查询中，QuickQuery 在其中 8 个上显著胜出。在 10 TB 数据规模下，QuickQuery 执行全部 22 个查询的成本为 Athena 同等工作负载下的 45%，而总耗时仅为 Athena 的 13%。 目前，QuickQuery 已部署于云备份公司 Eon（eon.io），用于在其数据库备份集以及托管型数据湖之上直接执行 SQL 查询。",
+    "title": "QuickQuery: A Distributed SQL Engine on Serverless Functions",
+    "topics": []
+  },
   "87cbe7f1-bd75-46cf-a920-f1dfcb25a25f": {
     "authors": [
       "Zezi Zeng",
@@ -7648,10 +7760,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/bb8c46d5-043b-42b1-827c-296b068dedfb",
     "first_hotness": 503,
     "first_seen_date": "2026-11-18",
-    "hotness_delta": 0,
+    "hotness_delta": -233,
     "id": "bb8c46d5-043b-42b1-827c-296b068dedfb",
-    "last_seen_date": "2026-11-18",
-    "latest_hotness": 503,
+    "last_seen_date": "2026-12-26",
+    "latest_hotness": 270,
     "matched_keywords": {},
     "observations": [
       {
@@ -7659,6 +7771,13 @@
         "hotness": 503,
         "sources": [
           "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "hotness": 270,
+        "sources": [
+          "daily"
         ]
       }
     ],
