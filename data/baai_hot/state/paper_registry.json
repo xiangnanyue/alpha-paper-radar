@@ -3964,6 +3964,45 @@
       "llm_progress"
     ]
   },
+  "632c99cb-9a3e-41c2-8d7c-14bce19ef91a": {
+    "authors": [
+      "Xinjian Zhao",
+      "Yaoyao Xu",
+      "Xuemin Chen",
+      "Xiaozhuang Song",
+      "Tianshu Yu"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/632c99cb-9a3e-41c2-8d7c-14bce19ef91a",
+    "first_hotness": 66,
+    "first_seen_date": "2026-12-28",
+    "hotness_delta": 0,
+    "id": "632c99cb-9a3e-41c2-8d7c-14bce19ef91a",
+    "last_seen_date": "2026-12-28",
+    "latest_hotness": 66,
+    "matched_keywords": {
+      "llm_progress": [
+        "reasoning"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-28",
+        "hotness": 66,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 66,
+    "priority": "unscored",
+    "published": "2026-10-01",
+    "summary": "大语言模型为化学推理提供了极具前景的基础，能够将化学知识与多步骤问题求解能力有机整合。化学直觉可在解决方案的细节完全展开之前，预先给出对可能结果的初步判断。受此类先验预期如何与显式分析相互补充的启发，我们研究了如何训练连续的潜在思维表征，使其在不逐字表述每个中间步骤的前提下，主动预判未来解法中具有信息量的关键方面。为此，我们提出了“潜在联合嵌入预测架构”（Latent JEPA），该框架将自回归学习与针对一个或多个未来视角的联合嵌入预测相结合。针对化学推理任务，我们设计了文本层面和分子层面的预测目标，使潜在思维表征既能关联后续推理过程，又能关联最终的分子性质与结构结果。在ChemCoTBench基准测试上的实验表明，本方法在分子优化任务以及多项编辑质量与反应预测指标上均取得性能提升。表征分析进一步显示：引入对未来结果的预测机制后，潜在思维表征对分子性质的刻画能力显著增强，且其与分子结构之间的对应关系也更为紧密。上述发现共同支持了一个核心观点——即“抽象化的未来结果预测”可作为一种普适的学习原则，用以建立连续型潜在推理过程与具体科学产出之间的有效联结。",
+    "title": "Latent JEPA: Abstract Future Prediction for Latent Reasoning in Chemistry",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "633affef-b1ce-4b96-966a-34b8d34da430": {
     "authors": [
       "Dongwei Ye",
@@ -5564,6 +5603,41 @@
     "title": "How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference",
     "topics": []
   },
+  "899abde1-5724-4562-a329-51dad5d6b5d0": {
+    "authors": [
+      "Shaotong Sun"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/899abde1-5724-4562-a329-51dad5d6b5d0",
+    "first_hotness": 58,
+    "first_seen_date": "2026-12-28",
+    "hotness_delta": 0,
+    "id": "899abde1-5724-4562-a329-51dad5d6b5d0",
+    "last_seen_date": "2026-12-28",
+    "latest_hotness": 58,
+    "matched_keywords": {
+      "llm_progress": [
+        "chain-of-thought"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-28",
+        "hotness": 58,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 58,
+    "priority": "unscored",
+    "published": "2026-12-22",
+    "summary": "线性注意力机制以点积运算替代了Transformer中的Softmax操作，从而使得整个历史信息均可压缩并存入一个固定大小的状态矩阵中。当前投入实际应用的诸多模型已在大部分网络层中采用该机制。我们由此提出一个问题：此类模型是否具备执行任意计算的能力？我们借助Lean 4形式化证明系统对此给出了肯定的回答。具体而言，对任一偏递归函数 \\( f \\)，均存在一个固定的单层Transformer模型：当输入提示（prompt）为“bos a^n”（即起始标记后接 \\( n \\) 个字符“a”），并采用基于精确有理数的贪心式思维链解码（greedy chain-of-thought decoding）时，该模型恰好在 \\( f(n) \\) 有定义时停机，并以一进制（unary）形式输出 \\( f(n) \\) 的值。这一结论不仅适用于原始版本的线性注意力机制，也适用于归一化线性注意力机制（normalized linear attention）以及Delta规则（delta rule）；并且，对这三种机制而言，模型的停机问题均为不可判定的（undecidable）。证明的核心思想是：用每个输入词元（token）模拟一台计数器机（counter machine）的一次状态转移——最后一个词元携带该机器当前所处的状态标签（label），而注意力状态矩阵则存储其所有计数器的当前值。我们进一步在Lean中形式化证明了明斯基定理（Minsky’s theorem），从而建立起计数器机与偏递归函数之间的等价性；全部证明仅依赖Lean的标准公理体系，未引入任何额外假设。若将数值精度限定为固定位宽，则上述模型所能识别的语言类严格受限于正则语言；因此，精度（precision）正是必须随计算规模增长的关键资源。我们的构造方案表明：对于原始线性注意力与归一化线性注意力，经过 \\( t \\) 个词元后所需精度为 \\( O(\\log t) \\) 比特；而对于Delta规则，则需 \\( O(t) \\) 比特。我们还逐模块地将所构建模型与当前已部署的线性注意力模型及早期相关形式化证明进行了细致比对；并将无界精度（unbounded precision）解读为对模型“能力”（competence）的理想化建模，而非本结果的缺陷或局限。",
+    "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "89f7d864-df40-41d9-9c7a-b7e5547d2dd4": {
     "authors": [
       "Makoto Yamada",
@@ -6019,6 +6093,44 @@
       "llm_progress"
     ]
   },
+  "915bcae8-6bd3-4977-ad93-4355c2051ef7": {
+    "authors": [
+      "Xue-Cheng Tai",
+      "Hao Liu",
+      "Lingfeng Li",
+      "Raymond H. Chan"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/915bcae8-6bd3-4977-ad93-4355c2051ef7",
+    "first_hotness": 245,
+    "first_seen_date": "2026-12-28",
+    "hotness_delta": 0,
+    "id": "915bcae8-6bd3-4977-ad93-4355c2051ef7",
+    "last_seen_date": "2026-12-28",
+    "latest_hotness": 245,
+    "matched_keywords": {
+      "llm_progress": [
+        "large language model"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-28",
+        "hotness": 245,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 245,
+    "priority": "unscored",
+    "published": "2025-10-05",
+    "summary": "Transformer架构彻底改变了序列建模领域，并支撑了近年来在大语言模型（LLM）方面的突破性进展。然而，目前仍缺乏一个能够全面解释其结构与运作机制的数学理论。在本研究中，我们提出了一种新颖的连续性框架，将Transformer严格地诠释为一种结构化积分微分方程的离散化形式。在此框架下，自注意力机制自然地呈现为一种非局部的积分算子，而层归一化则被刻画为向一个随时间变化的约束条件的投影。这种基于算子理论和变分原理的视角，为理解Transformer架构的核心组件——包括注意力机制、前馈网络层以及归一化操作——提供了统一且可解释的基础。我们的方法通过将整个Transformer运算嵌入到令牌索引和特征维度的连续域中，超越了以往的理论分析。这建立了一个有原则且灵活的框架，不仅加深了理论理解，还为架构设计、分析以及基于控制论的解释提供了新的方向。这一新的诠释方式有助于弥合深度学习架构与连续数学建模之间的鸿沟，也为可解释且具有坚实理论基础的神经网络模型的持续发展贡献了基础性的视角。",
+    "title": "A Mathematical Explanation of Transformers for Large Language Models and GPTs",
+    "topics": [
+      "llm_progress"
+    ]
+  },
   "926717ad-da8f-47b5-84c1-1744c717405c": {
     "authors": [
       "Sören Arlt",
@@ -6230,6 +6342,36 @@
     "published": "2025-09-17",
     "summary": "高时间分辨率对于捕捉视频理解中的细粒度细节至关重要。然而，当前的视频大语言模型（VLLM）和基准测试大多依赖于低帧率采样方法，例如均匀采样或关键帧提取，从而丢弃了密集的时间信息。这种妥协旨在避免对每一帧进行分词所带来的高昂计算成本，否则将导致冗余计算以及随着视频长度增加而呈线性增长的令牌数量。虽然这种权衡在内容变化缓慢的场景中尚可接受，但在诸如课堂讲解理解等任务中则表现不佳——这些任务中信息几乎出现在每一帧中，且需要精确的时间对齐。为弥补这一不足，我们提出了“密集视频理解”（Dense Video Understanding, DVU），该方法通过降低分词时间和令牌开销，实现高帧率视频的理解。现有的基准测试也存在局限性，其问答对主要关注粗粒度的内容变化。因此，我们提出了DIVE（Dense Information Video Evaluation），这是首个专为密集时间推理设计的评测基准。为了使DVU具备实用性，我们提出了门控残差分词（Gated Residual Tokenization, GRT），这是一个两阶段框架：（1）运动补偿的帧间门控分词，利用像素级运动估计，在分词过程中跳过静态区域，从而实现令牌数量和计算量的亚线性增长；（2）语义场景内的帧内分词融合，将同一场景中的静态区域内的令牌进行合并，进一步减少冗余，同时保留动态语义信息。在DIVE上的实验表明，GRT优于更大的VLLM基线模型，并且性能随帧率提升而正向扩展。这些结果凸显了密集时间信息的重要性，也证明了GRT能够实现高效、可扩展的高帧率视频理解。",
     "title": "Dense Video Understanding with Gated Residual Tokenization",
+    "topics": []
+  },
+  "9621b835-56ea-49e7-b8c1-836e866464eb": {
+    "authors": [
+      "Isaac M Hair",
+      "Amit Sahai"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/9621b835-56ea-49e7-b8c1-836e866464eb",
+    "first_hotness": 113,
+    "first_seen_date": "2026-12-28",
+    "hotness_delta": 0,
+    "id": "9621b835-56ea-49e7-b8c1-836e866464eb",
+    "last_seen_date": "2026-12-28",
+    "latest_hotness": 113,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-28",
+        "hotness": 113,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 113,
+    "priority": "unscored",
+    "published": "2026-12-24",
+    "summary": "我们基于一个自然的NP完全承诺问题（promise problem）在最坏情况下的计算难度，构建了公钥加密方案。该问题是欧几里得范数下的 $n^{1/2-\\varepsilon}$-GapSVP 问题，其中 $n$ 为格的秩（lattice rank），而 $0<\\varepsilon<1/2$ 是任意给定的有理数。我们近期已证明：在确定性多项式时间归约下，该问题属于NP难问题。 我们的加密方案采用Regev提出的格上加密框架，但使用指数级大小的模数（exponential modulus），从而保证方案具有完美的正确性（perfect correctness）。我们证明：只要不存在任何经典随机化算法，能在无穷多个格秩上以有界错误概率（bounded error）求解该问题，且其运行时间为 $2^{n^{1/2+\\varepsilon}(\\ln n)^{C}}\\cdot\\mathsf{poly}(b)$（其中 $b$ 为输入长度，$C$ 为某个绝对常数），则该方案对所有多项式时间敌手均是安全的。更一般地，对任意固定的有理数 $0<\\kappa<1$，若 $n^\\kappa$-GapSVP 问题对运行时间为 $2^{n^{1-\\kappa}(\\ln n)^{C}}\\cdot\\mathsf{poly}(b)$ 的算法而言是困难的，则该加密方案即具备安全性。 本文的主要成果由 Codex / ChatGPT 6.3 Astra（Max Persistent）模型发现；该模型调用的“harness”组件部分系为加州大学洛杉矶分校（UCLA）“登月计划”（Moonshot effort）专门构建，并在与本文作者持续进行的多轮深入对话中逐步产出。本手稿为初步草稿；鉴于该成果具有重大意义，我们决定尽快向学术界公开分享，后续几周内将对全文进行修订完善。有关此背景的进一步说明，请参见引言末尾的讨论。",
+    "title": "Public Key Encryption from Subexponential Worst-Case Hardness of $n^{1/2-\\varepsilon}$-GapSVP, which is NP-Complete",
     "topics": []
   },
   "97894cb7-183e-41ec-bc27-ebddb8c7282c": {
@@ -8253,6 +8395,45 @@
     "summary": "强化学习（RL）代表了一种在不确定性环境下进行序贯决策的基本范式。新兴应用中模型复杂度的快速增长，显著加剧了实现数据高效型强化学习的挑战，尤其是在样本稀缺的场景下——此时数据采集可能成本高昂、耗时漫长，甚至具有高风险性。因此，深入理解并提升强化学习算法的数据效率，已成为兼具基础理论价值与实际应用意义的核心课题。尽管已有数十年的研究积累，强化学习的统计理论基础却长期发展滞后，尤其在与当代实践最密切相关的有限样本情形下，相关理论尤为薄弱。近年来，非渐近性统计强化学习理论迅速兴起，研究者广泛借鉴高维统计学与概率论、信息论以及统计学习理论等领域的思想与工具，不断拓展该领域的理论前沿。本专著围绕基于表格型马尔可夫决策过程（tabular MDP）的强化学习，系统展开非渐近性分析，聚焦三类典型采样机制——具备生成模型的强化学习、在线强化学习与离线强化学习——并兼顾两类主流算法范式：基于模型的方法与免模型方法。全书以非渐近性样本复杂度分析为主线，着重探讨极小极大最优（minimax-optimal）的算法设计，特别是那些无需大量预热（burn-in）开销即可达成统计最优性的方法；同时，对若干被广泛采用的强化学习算法，给出精确、锐利的统计性质刻画。在可能的情况下，我们力求提供内容自洽、逻辑完整的分析，并辅以直观清晰的解释。此外，我们亦简要讨论若干重要拓展方向，包括鲁棒强化学习、竞争性多智能体强化学习、联邦强化学习、不确定性量化，以及基于人类反馈的强化学习。",
     "title": "Statistical Foundations of Reinforcement Learning: A Non-Asymptotic Perspective",
     "topics": []
+  },
+  "c752f459-9ff4-4c94-8581-1be521bc5493": {
+    "authors": [
+      "Abdelrahman Elsayed",
+      "Ahmed Heakl",
+      "Abdelrahman Shaker",
+      "Fahad Khan",
+      "Salman Khan"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/c752f459-9ff4-4c94-8581-1be521bc5493",
+    "first_hotness": 129,
+    "first_seen_date": "2026-12-28",
+    "hotness_delta": 0,
+    "id": "c752f459-9ff4-4c94-8581-1be521bc5493",
+    "last_seen_date": "2026-12-28",
+    "latest_hotness": 129,
+    "matched_keywords": {
+      "llm_progress": [
+        "reasoning"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2026-12-28",
+        "hotness": 129,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 129,
+    "priority": "unscored",
+    "published": "2026-12-24",
+    "summary": "大语言模型（LLMs）在以文本形式解释算法方面的能力，远超其自身直接执行该算法的能力。为此，我们转而让大语言模型将算法的单个步骤“写入”某个网络模块的权重中；随后，一个带循环机制的Transformer架构会根据输入所需，重复调用该模块若干次。我们将这一方法称为“循环式权重空间编程”（looped weight-space programming）。在 Maze-Hard 基准任务上，一个仅含 2 万个参数的“手写型”（written）Transformer 模型能够 100% 解决全部测试迷宫；而采用相同架构、仅通过梯度下降训练得到的模型，求解成功率则为 0%。即便将该架构扩展为宽度增加 16 倍的变体，并投入远超当前最强基线模型的计算资源进行训练，其求解成功率依然为 0%。由于循环过程始终重复执行同一个确定性步骤，因此该手写权重具备极强的泛化能力——其适用迷宫规模远超训练/验证时所覆盖的尺寸，甚至可成功处理高达 100,000 × 100,000 的超大规模迷宫。同样的方法被推广至另外八个基准任务，在所有任务中，手写型Transformer均实现了 100% 的准确率，且每个任务所消耗的 token 成本仅为 1 至 37 美元。我们希望本工作能推动学界将手写型Transformer作为已知精确解，用于评估优化算法与可解释性方法的有效性。相关代码与预训练权重已开源，地址为：https://github.com/mbzuai-oryx/LoopedWSP。",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "topics": [
+      "llm_progress"
+    ]
   },
   "c80f4836-8aae-4933-8995-7e4d3bcb366a": {
     "authors": [
