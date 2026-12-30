@@ -110434,5 +110434,718 @@
       "deep_learning_sota"
     ],
     "updated": "2026-12-28T17:36:06Z"
+  },
+  "2612.45805": {
+    "authors": [
+      "Omid Shams Solari"
+    ],
+    "canonical_id": "2612.45805",
+    "categories": [
+      "cs.LG",
+      "cs.IR",
+      "stat.ME",
+      "stat.ML"
+    ],
+    "content_hash": "451dbd69a1ca522b5c57d3ffd315e75359672c9ce38f010a1e579be0470885b6",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-29T02:42:54Z",
+    "report_count": 1,
+    "title": "LIMUNE: Likelihood-Integrated Multi-Scale Neighbour Embedding for Local and Global Structure",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-29T02:42:54Z"
+  },
+  "2612.47028": {
+    "authors": [
+      "Useok Choi",
+      "Seungjoon Lee",
+      "MyeongAh Cho"
+    ],
+    "canonical_id": "2612.47028",
+    "categories": [
+      "cs.LG",
+      "cs.CV"
+    ],
+    "content_hash": "26f6602d65d7a0aaabed0ff83ded7c4aed9fb1295b598d952055d04720eb9ddf",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-29T17:45:22Z",
+    "report_count": 1,
+    "title": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-29T17:45:22Z"
+  },
+  "2612.47046": {
+    "authors": [
+      "Pei Ke",
+      "Jingye Wang",
+      "Maolin Sun",
+      "Lan Wang",
+      "Haitao Peng",
+      "Bosi Wen",
+      "Enping Hu",
+      "Ruyi Luo",
+      "Minlie Huang",
+      "Ke Qin"
+    ],
+    "canonical_id": "2612.47046",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "80cb9d868e21caab5e8856e6a952c048ca5cc792fbd99666b0f444deccd9cb1e",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-29T17:53:27Z",
+    "report_count": 1,
+    "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T17:53:27Z"
+  },
+  "2612.47047": {
+    "authors": [
+      "Reza Sajjadinasab",
+      "Xiteng Yao",
+      "Sanjay Arora",
+      "Ulrich Drepper",
+      "Martin Herbordt"
+    ],
+    "canonical_id": "2612.47047",
+    "categories": [
+      "cs.PL",
+      "cs.LG",
+      "cs.PF"
+    ],
+    "content_hash": "84190f9b3256bb19cda67ab0293ff6121e3c78314ac7d53cdfcc1ade84a9627f",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.PL",
+    "priority": "unscored",
+    "published": "2026-12-29T17:53:42Z",
+    "report_count": 1,
+    "title": "Clew: Using Predicted Flag Effects to Reduce Code Size",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T17:53:42Z"
+  },
+  "2612.47049": {
+    "authors": [
+      "Xiaoteng Fan",
+      "Meng Liu"
+    ],
+    "canonical_id": "2612.47049",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "d5a35bd3cc48b69ef4b8f2b37db595925a8d4c5465c630d56a141d94bc9c35ae",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-29T17:54:43Z",
+    "report_count": 1,
+    "title": "Unlocking Precomputation for Temporal Link Prediction",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T17:54:43Z"
+  },
+  "2612.47059": {
+    "authors": [
+      "Jikai Wang",
+      "Mingliang Zhang",
+      "Haolin Chu",
+      "Zixv Jiang",
+      "Tianyu Liu",
+      "Jiacheng Li",
+      "Jianchao Tan",
+      "Fengcun Li",
+      "Jiaqi Zhang",
+      "Kefeng Zhang",
+      "Yuchen Xie",
+      "Xunliang Cai"
+    ],
+    "canonical_id": "2612.47059",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "7075f590bbe3cc121db0b8a2cc31ca5b555bac7d147926bcf922eff64578d315",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-29T17:56:38Z",
+    "report_count": 1,
+    "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T17:56:38Z"
+  },
+  "2612.47064": {
+    "authors": [
+      "Kai Ruan",
+      "Hao Sun"
+    ],
+    "canonical_id": "2612.47064",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "eb0991cb2a53c88fc1035cca978d78c59ea71b2511f4abc530cf13cadbb79159",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-29T17:59:47Z",
+    "report_count": 1,
+    "title": "Discovering Efficient Formulas from Code World Models",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T17:59:47Z"
+  },
+  "2612.47078": {
+    "authors": [
+      "Dario Garigliotti",
+      "Bjarte Johansen",
+      "Jakob Vigerust Kallestad",
+      "Jan Arne Telle"
+    ],
+    "canonical_id": "2612.47078",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "17469554e62f20601a086ca0af54c6ddb89aff9722993fdfb7ae1d1bcff1c09c",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-29T18:06:09Z",
+    "report_count": 1,
+    "title": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T18:06:09Z"
+  },
+  "2612.47083": {
+    "authors": [
+      "Darpan Aswal"
+    ],
+    "canonical_id": "2612.47083",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "6bc39aa492bf271b66cd9eb174b51d01d37fed0425bf23580e959d02592656c4",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-29T18:08:07Z",
+    "report_count": 1,
+    "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T18:08:07Z"
+  },
+  "2612.47085": {
+    "authors": [
+      "Xianquan Yan",
+      "Kehan Liu",
+      "Hakan Akgün",
+      "Kenji Kawaguchi",
+      "Ching Hua Lee"
+    ],
+    "canonical_id": "2612.47085",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "content_hash": "e8b6cd566e55fcc0ac7075c6c450445c786053a38e7e155819c679bb2693bd90",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-29T18:09:46Z",
+    "report_count": 1,
+    "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T18:09:46Z"
+  },
+  "2612.47086": {
+    "authors": [
+      "Zida Liang",
+      "Wencai Ye",
+      "Wenjin Wu",
+      "Peng Jiang"
+    ],
+    "canonical_id": "2612.47086",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "fdf651cf17f90e9b3d0606eb68541aa23d4ca73993618baf64be8829b3d5832d",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-29T18:10:01Z",
+    "report_count": 1,
+    "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T18:10:01Z"
+  },
+  "2612.47103": {
+    "authors": [
+      "Yu Geng",
+      "Li Liu",
+      "William K. Cheung"
+    ],
+    "canonical_id": "2612.47103",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "1f21a71519555373eb21312444e56be12ab3d96eb652303f263e0993f7f63cd3",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-29T18:18:09Z",
+    "report_count": 1,
+    "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T18:18:09Z"
+  },
+  "2612.47105": {
+    "authors": [
+      "Xiangru Jian",
+      "Zhiang Wu",
+      "Lingwei Gu",
+      "Wei Pang",
+      "Jimmy Lin",
+      "Hong Zhang"
+    ],
+    "canonical_id": "2612.47105",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "b8f439bf60454262d9c96483dbb79ecf9a31da76862be36da8ba4ab5c0bc60a7",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-29T18:18:49Z",
+    "report_count": 1,
+    "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T18:18:49Z"
+  },
+  "2612.47121": {
+    "authors": [
+      "Akshit Srivastava",
+      "Pin-Yu Chen"
+    ],
+    "canonical_id": "2612.47121",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "content_hash": "226cbc6311bda74fd0655961011f34837d5020350d2ef339d82125879f8ac912",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-29T18:27:29Z",
+    "report_count": 1,
+    "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T18:27:29Z"
+  },
+  "2612.47136": {
+    "authors": [
+      "Xuejun Zhang",
+      "Jiateng Liu",
+      "Jeonghwan Kim",
+      "Cheng Qian",
+      "Jiarui Yao",
+      "Hui Ren",
+      "Heng Ji"
+    ],
+    "canonical_id": "2612.47136",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "content_hash": "313d5629177aa11fd2fc2f35955b5ccd8bd21a31f8e9ccb5549b1c63175419ea",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.CV",
+    "priority": "unscored",
+    "published": "2026-12-29T18:35:23Z",
+    "report_count": 1,
+    "title": "Grounding Video Understanding in 4D Motion Evidence",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T18:35:23Z"
+  },
+  "2612.47137": {
+    "authors": [
+      "Yohannis Kifle Telila",
+      "Dumindu Tissera",
+      "Katarina Grolinger"
+    ],
+    "canonical_id": "2612.47137",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "ac19456080b0b6810b67d442d13ef9f5dd71592003cdf238e7441dcddfad1b57",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-29T18:35:46Z",
+    "report_count": 1,
+    "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-29T18:35:46Z"
+  },
+  "2612.47147": {
+    "authors": [
+      "Siyuan Ma",
+      "Ruotian Peng",
+      "Yuntian Wang",
+      "YuAn Wang",
+      "Yu Qi",
+      "Wenqian Zhang",
+      "Feiyang Liu",
+      "Cheng Ye",
+      "Yixuan Ye",
+      "Yatian Pang",
+      "Siyuan Wang",
+      "Zhen Liu",
+      "Yandong Wen",
+      "Weiyang Liu"
+    ],
+    "canonical_id": "2612.47147",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "content_hash": "703cf931b279d13d10ec557153c968d9a469c7f78fa854caa73fe606ddb2fdba",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-29T18:44:12Z",
+    "report_count": 1,
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-29T18:44:12Z"
+  },
+  "2612.47148": {
+    "authors": [
+      "Yi Han",
+      "Hai-Xiao Wang"
+    ],
+    "canonical_id": "2612.47148",
+    "categories": [
+      "stat.ML",
+      "cs.LG",
+      "math.PR",
+      "math.ST"
+    ],
+    "content_hash": "57c0a5acb094ba7d66e9871edb8db94b19ada4c666e20edb9e33ba2c8b8ba138",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "stat.ML",
+    "priority": "unscored",
+    "published": "2026-12-29T18:44:15Z",
+    "report_count": 1,
+    "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-29T18:44:15Z"
+  },
+  "2612.47153": {
+    "authors": [
+      "Niccolò Ronchetti"
+    ],
+    "canonical_id": "2612.47153",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CR"
+    ],
+    "content_hash": "b6cc046174cb624d0a705b0474158e4edc0a92b6e7200dd17d2c653f39490429",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-29T18:47:22Z",
+    "report_count": 1,
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T18:47:22Z"
+  },
+  "2612.47157": {
+    "authors": [
+      "Deepti Gupta",
+      "Lulu Xie",
+      "Akshay Mhatre",
+      "Noujoud Nader",
+      "Lavanya Elluria",
+      "Jia Zou"
+    ],
+    "canonical_id": "2612.47157",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "content_hash": "94a73c121b04f09f3bad6e89912b04b12b55e85869fc04ac78518a33bf5f160c",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-29T18:48:09Z",
+    "report_count": 1,
+    "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-29T18:48:09Z"
+  },
+  "2612.47164": {
+    "authors": [
+      "Suhwan Choi",
+      "Jaeyoon Jung",
+      "Seonghu Jeon",
+      "Woojin Cheong",
+      "MinSeo Kim",
+      "Tongmin Kim",
+      "Jin Hyeon Kim",
+      "Junsu Kim",
+      "Kyochul Jang",
+      "Junhyeok Choi",
+      "Hyunkoo Lee",
+      "Seungryong Kim",
+      "Youngjae Yu",
+      "Sunghwan Hong",
+      "Yunsung Lee"
+    ],
+    "canonical_id": "2612.47164",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "content_hash": "cb1719964bb359c50f07b66f86b3bba3e3ecb1e803c483bd6db97370586e8f1f",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-29T18:51:40Z",
+    "report_count": 1,
+    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T18:51:40Z"
+  },
+  "2612.47167": {
+    "authors": [
+      "Wenjia Ba",
+      "Lin Fan",
+      "Peter W. Glynn",
+      "J. Michael Harrison"
+    ],
+    "canonical_id": "2612.47167",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "content_hash": "38bce78ab906cc6bf702580cda07918506818389f0215ae8647f64a530f33180",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "stat.ML",
+    "priority": "unscored",
+    "published": "2026-12-29T18:52:23Z",
+    "report_count": 1,
+    "title": "Poisson Limits of Bernoulli Bandits",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T18:52:23Z"
+  },
+  "2612.47169": {
+    "authors": [
+      "Egor Surkov",
+      "Andrey Savochkin",
+      "Grigorii Gulii",
+      "Konstantin Sozykin",
+      "Dmitry Osin",
+      "Albert Bogdanov",
+      "Aleksei Shestov",
+      "Artem Sakhno",
+      "Maksim Makarenko",
+      "Andrey Savchenko",
+      "Evgeny Burnaev",
+      "Egor Shvetsov"
+    ],
+    "canonical_id": "2612.47169",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "e123bdb3f45ebc39f6ec12d9a9b81712d3efc665295e426bee8f2afc612862a0",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-29T18:53:31Z",
+    "report_count": 1,
+    "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-29T18:53:31Z"
+  },
+  "2612.47170": {
+    "authors": [
+      "Dongda Li",
+      "Senem Velipasalar"
+    ],
+    "canonical_id": "2612.47170",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "content_hash": "3a8225444ad5f8b64147e1f580dec248b926f1cd9d19c9fd227a0dbf74f53554",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-29T18:53:44Z",
+    "report_count": 1,
+    "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-29T18:53:44Z"
+  },
+  "2612.47173": {
+    "authors": [
+      "Khoi Tran",
+      "Minh-Khang Tran",
+      "Minh-Hieu Duong"
+    ],
+    "canonical_id": "2612.47173",
+    "categories": [
+      "cs.LG",
+      "math.DS"
+    ],
+    "content_hash": "ea1438a30dc71f9a6eecf396de2b49b696d89dbb578103ced7bb9c577a221086",
+    "first_seen_date": "2026-12-30",
+    "last_reported_date": "2026-12-30",
+    "last_seen_date": "2026-12-30",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-29T18:54:34Z",
+    "report_count": 1,
+    "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-29T18:54:34Z"
   }
 }
