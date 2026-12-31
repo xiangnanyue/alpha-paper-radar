@@ -111147,5 +111147,556 @@
       "llm_progress"
     ],
     "updated": "2026-12-29T18:54:34Z"
+  },
+  "2612.48492": {
+    "authors": [
+      "Jianhua Mei",
+      "Thomas T. Yang",
+      "Yonghui Zhang"
+    ],
+    "canonical_id": "2612.48492",
+    "categories": [
+      "econ.EM"
+    ],
+    "content_hash": "9ac7f57270016ee392643d155f9cb5f56e285cced8f86a523791e1f7cb815282",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "econ.EM",
+    "priority": "unscored",
+    "published": "2026-12-30T14:04:09Z",
+    "report_count": 1,
+    "title": "Time-Varying Asset Pricing Models with Omitted Factors: Nonparametric Estimation and Testing",
+    "topics": [
+      "cross_section_time_series"
+    ],
+    "updated": "2026-12-30T14:04:09Z"
+  },
+  "2612.49041": {
+    "authors": [
+      "Viet Vu",
+      "Lihua Lei",
+      "Zhenyu Zhao",
+      "Xiaoman Luo",
+      "Sui Huang"
+    ],
+    "canonical_id": "2612.49041",
+    "categories": [
+      "cs.AI",
+      "cs.LG",
+      "stat.ME",
+      "stat.ML"
+    ],
+    "content_hash": "7e7c4530847957b98742cc26660bcf2ed908d91246808580434b48a92fededa7",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-30T18:24:22Z",
+    "report_count": 1,
+    "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:24:22Z"
+  },
+  "2612.49042": {
+    "authors": [
+      "Zihan Chen",
+      "Di Zhu",
+      "Zixuan Li",
+      "Lei Nico Zheng"
+    ],
+    "canonical_id": "2612.49042",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.HC",
+      "cs.SE"
+    ],
+    "content_hash": "612d00490303a799ac3e2055f9d7c44479c1e985b153a4894e05f9ebc49d386a",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-30T18:24:34Z",
+    "report_count": 1,
+    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:24:34Z"
+  },
+  "2612.49047": {
+    "authors": [
+      "Chuyu Ma",
+      "Shangzhe Ning",
+      "Weiyu Ma",
+      "Zikang Li",
+      "Xinyu Cui",
+      "Jian Zhao"
+    ],
+    "canonical_id": "2612.49047",
+    "categories": [
+      "cs.AI"
+    ],
+    "content_hash": "c3d871f50a2df335937d216cedd17701d6722dfa1c995050a7c06960c3936404",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-30T18:29:12Z",
+    "report_count": 1,
+    "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:29:12Z"
+  },
+  "2612.49050": {
+    "authors": [
+      "Beining Xu",
+      "Qiang Ma",
+      "Jiahao Yuan",
+      "Sichen Wang",
+      "Chengxi Kuang",
+      "Yixin Yang",
+      "Zhiyuan Wang",
+      "Kaidi Xu"
+    ],
+    "canonical_id": "2612.49050",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "content_hash": "2086449264b5b31b30dc74867510bbc6f1630d907fb188c3f3b8e6a759f1eb97",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-30T18:30:47Z",
+    "report_count": 1,
+    "title": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:30:47Z"
+  },
+  "2612.49058": {
+    "authors": [
+      "Aditi Patodiya"
+    ],
+    "canonical_id": "2612.49058",
+    "categories": [
+      "cs.SE",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "content_hash": "75d8d426fe695143443ea6aa0ecd7332741d3af733dbbb4e38024357cfa2a763",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.SE",
+    "priority": "unscored",
+    "published": "2026-12-30T18:34:34Z",
+    "report_count": 1,
+    "title": "Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:34:34Z"
+  },
+  "2612.49062": {
+    "authors": [
+      "Xuemin Yu",
+      "Ankur Garg",
+      "A. B. Siddique",
+      "Samira Ebrahimi Kahou",
+      "Hassan Sajjad"
+    ],
+    "canonical_id": "2612.49062",
+    "categories": [
+      "cs.CL"
+    ],
+    "content_hash": "a608e31382df0a15c711a00466638955404fac0b47796c62588eaf1831f5d19a",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-30T18:36:41Z",
+    "report_count": 1,
+    "title": "Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:36:41Z"
+  },
+  "2612.49068": {
+    "authors": [
+      "Keyi Li",
+      "Ziao Xiao",
+      "Yufei Ma"
+    ],
+    "canonical_id": "2612.49068",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "content_hash": "35374e9aa9a512257450528546dc640ffecd017d5551ed852d020e53fa29b486",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.CL",
+    "priority": "unscored",
+    "published": "2026-12-30T18:37:51Z",
+    "report_count": 1,
+    "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:37:51Z"
+  },
+  "2612.49083": {
+    "authors": [
+      "Anikait Singh",
+      "Chelsea Finn",
+      "Aviral Kumar",
+      "Rémi Munos"
+    ],
+    "canonical_id": "2612.49083",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL",
+      "cs.MA"
+    ],
+    "content_hash": "98aa2057cca8870ae3aee19ad4772335c5cb389491fc1af4811040d88162209a",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-30T18:41:28Z",
+    "report_count": 1,
+    "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:41:28Z"
+  },
+  "2612.49102": {
+    "authors": [
+      "Weibo Li",
+      "Xiyang Hu"
+    ],
+    "canonical_id": "2612.49102",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.MA"
+    ],
+    "content_hash": "cb0e7405ce3c58edecc59de4342e1888288e9f87426767f883cd0c581a3d52c6",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-30T18:47:00Z",
+    "report_count": 1,
+    "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:47:00Z"
+  },
+  "2612.49103": {
+    "authors": [
+      "Chuyi Dai",
+      "Suping Xu",
+      "Minglei Yuan",
+      "Ding Liu"
+    ],
+    "canonical_id": "2612.49103",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "f60fb14e142bdf4cea48c049db4fa1af670345a8d1ec4d01f033a964dd8aa3bf",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-30T18:47:21Z",
+    "report_count": 1,
+    "title": "Multiscale Label Manifolds for Label Distribution Learning",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-30T18:47:21Z"
+  },
+  "2612.49105": {
+    "authors": [
+      "Kehan Liu",
+      "Zhaoyun Chen",
+      "Jingxi Wu",
+      "Xinqi Chen",
+      "Xianquan Yan"
+    ],
+    "canonical_id": "2612.49105",
+    "categories": [
+      "cs.LG"
+    ],
+    "content_hash": "61a8bfab2a0e70a144a93ccd1eb995e154766520d7add22e6c556a659ec852b8",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-30T18:47:31Z",
+    "report_count": 1,
+    "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-30T18:47:31Z"
+  },
+  "2612.49111": {
+    "authors": [
+      "Tongyao Zhu",
+      "Wai Hong Teh",
+      "Timothy Baldwin",
+      "Min-Yen Kan"
+    ],
+    "canonical_id": "2612.49111",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "content_hash": "e5390e902b931fc9e9ce9cc34b661781b92cfe87fc194f6554d91ceeec7d919c",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-30T18:50:05Z",
+    "report_count": 1,
+    "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:50:05Z"
+  },
+  "2612.49119": {
+    "authors": [
+      "Zongyao Yi",
+      "Joachim Hertzberg",
+      "Martin Atzmueller"
+    ],
+    "canonical_id": "2612.49119",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "content_hash": "6f9d5f4ac51ba4488f083071053884e537b643a009eec3a4cc4465c89ae20eda",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.RO",
+    "priority": "unscored",
+    "published": "2026-12-30T18:51:43Z",
+    "report_count": 1,
+    "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:51:43Z"
+  },
+  "2612.49123": {
+    "authors": [
+      "Alexander A. Sherstov",
+      "Andrey A. Storozhenko"
+    ],
+    "canonical_id": "2612.49123",
+    "categories": [
+      "cs.CC",
+      "cs.CR",
+      "cs.LG"
+    ],
+    "content_hash": "6f9692da4ca1d73556d48a44a7038f9b3565d40a4e4d4d464a70591516351329",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.CC",
+    "priority": "unscored",
+    "published": "2026-12-30T18:52:30Z",
+    "report_count": 1,
+    "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:52:30Z"
+  },
+  "2612.49125": {
+    "authors": [
+      "Renwei Deng",
+      "Yang He",
+      "Linyi Li"
+    ],
+    "canonical_id": "2612.49125",
+    "categories": [
+      "cs.LG",
+      "cs.LO",
+      "cs.SE"
+    ],
+    "content_hash": "ed1f966fd738a36999c657416c014f4a56e579f63ed30017defc5365565d9d16",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-30T18:52:48Z",
+    "report_count": 1,
+    "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-30T18:52:48Z"
+  },
+  "2612.49141": {
+    "authors": [
+      "Jhojan Asdrubal Orozco Mompotes",
+      "Andres Felipe Muñoz Prado",
+      "Daniela Andrea Diaz Medina",
+      "Carlos Hernan Tobar Arteaga"
+    ],
+    "canonical_id": "2612.49141",
+    "categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.NI",
+      "eess.IV"
+    ],
+    "content_hash": "d799fc0659ae344b36148d43269f99e155791e93d7252ddf05f8a5cfad48aabe",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.AI",
+    "priority": "unscored",
+    "published": "2026-12-30T18:57:00Z",
+    "report_count": 1,
+    "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:57:00Z"
+  },
+  "2612.49145": {
+    "authors": [
+      "Zhanxiang Hua",
+      "Chengqian Ma"
+    ],
+    "canonical_id": "2612.49145",
+    "categories": [
+      "physics.ao-ph",
+      "cs.LG"
+    ],
+    "content_hash": "44310206b857adfe4039a4697b6c54778fb289d6d94c9ebc5c1103b34fb3cca7",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "physics.ao-ph",
+    "priority": "unscored",
+    "published": "2026-12-30T18:57:17Z",
+    "report_count": 1,
+    "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+    "topics": [
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:57:17Z"
+  },
+  "2612.49148": {
+    "authors": [
+      "Akshay Balsubramani"
+    ],
+    "canonical_id": "2612.49148",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "content_hash": "ed27ce87b5a49fd31842f798a8d12650d468f25dd0d082674ade9cab1db23e37",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "cs.LG",
+    "priority": "unscored",
+    "published": "2026-12-30T18:58:07Z",
+    "report_count": 1,
+    "title": "Steering and certified editing with nearest prototypes",
+    "topics": [
+      "deep_learning_sota",
+      "llm_progress"
+    ],
+    "updated": "2026-12-30T18:58:07Z"
+  },
+  "2612.49156": {
+    "authors": [
+      "Mu Nan",
+      "Changmin Chen",
+      "Chenghan Xie",
+      "Yujie Sun",
+      "Yiheng Zhang",
+      "Chunfeng Song",
+      "Michael Häusser",
+      "Zhiguo Zhang",
+      "He Cui",
+      "Andrew F. Luo"
+    ],
+    "canonical_id": "2612.49156",
+    "categories": [
+      "q-bio.NC",
+      "cs.LG"
+    ],
+    "content_hash": "f01726572e75720e4237aac48424aba7ca744f11a3346cbef8b98df86c2de63f",
+    "first_seen_date": "2026-12-31",
+    "last_reported_date": "2026-12-31",
+    "last_seen_date": "2026-12-31",
+    "latest_version": 1,
+    "primary_category": "q-bio.NC",
+    "priority": "unscored",
+    "published": "2026-12-30T18:59:37Z",
+    "report_count": 1,
+    "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+    "topics": [
+      "deep_learning_sota"
+    ],
+    "updated": "2026-12-30T18:59:37Z"
   }
 }

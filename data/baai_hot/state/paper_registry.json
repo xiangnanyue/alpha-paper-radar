@@ -292,12 +292,19 @@
     "first_seen_date": "2026-12-30",
     "hotness_delta": 0,
     "id": "07a2183a-9589-4e4a-a157-7a17cae5dd3b",
-    "last_seen_date": "2026-12-30",
+    "last_seen_date": "2026-12-31",
     "latest_hotness": 539,
     "matched_keywords": {},
     "observations": [
       {
         "date": "2026-12-30",
+        "hotness": 539,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-31",
         "hotness": 539,
         "sources": [
           "weekly"
@@ -1726,7 +1733,7 @@
     "first_seen_date": "2026-12-30",
     "hotness_delta": 0,
     "id": "2c603338-5efc-47c7-98fa-387a371beb43",
-    "last_seen_date": "2026-12-30",
+    "last_seen_date": "2026-12-31",
     "latest_hotness": 667,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -1739,6 +1746,13 @@
         "hotness": 667,
         "sources": [
           "daily",
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "hotness": 667,
+        "sources": [
           "weekly"
         ]
       }
@@ -2677,6 +2691,43 @@
     "published": "2026-11-23",
     "summary": "上下文学习（ICL）使Transformer模型无需更新参数，仅凭示例即可适应新任务。然而，目前针对Transformer的理论保障在一般情形下仍十分有限；尤其当目标响应以非线性方式依赖于所观测路径的演化过程时，相关理论分析更是难以开展。本文构建了一个面向路径空间的ICL框架，并引入路径签名（path signature）作为核心特征。依托签名所具有的通用线性逼近性质，我们显式构造了一种因果型Softmax Transformer架构：每一层仅需两个注意力头，即可在上下文中模拟Lasso回归。在签名稀疏逼近假设以及适当的矩条件与集中性条件下，我们建立了该方法的有限样本预测误差界。与现有ICL理论普遍要求独立同分布（IID）数据的设定不同，我们的分析框架允许示例之间以及示例与查询样本之间存在依赖关系。我们在多个任务上开展了实验验证，包括上下文稀疏信号恢复、非线性路径回归、执行成本预测以及金融衍生品收益推断。结果表明，该方法对观测时间网格的变化具有强鲁棒性，并能有效适应未曾见过的市场环境。在上述各类预测任务中，融合签名特征的Transformer模型在可训练参数量显著减少的前提下，性能达到甚至超越了标准Transformer基线模型，充分凸显了基于签名的上下文学习方法在有效性与高效性两方面的突出优势。",
     "title": "Transformers with Signatures: Towards Universal In-Context Learning in Path Space",
+    "topics": []
+  },
+  "455ca5e1-f511-4f02-8ebf-923a6a64047a": {
+    "authors": [
+      "Winfried Ripken",
+      "Michael Plainer",
+      "Gregor Lied",
+      "J. Thorben Frank",
+      "Max Eissler",
+      "Oliver T. Unke",
+      "Frank Noé",
+      "Klaus-Robert Müller",
+      "Stefan Chmiela"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/455ca5e1-f511-4f02-8ebf-923a6a64047a",
+    "first_hotness": 209,
+    "first_seen_date": "2026-12-31",
+    "hotness_delta": 0,
+    "id": "455ca5e1-f511-4f02-8ebf-923a6a64047a",
+    "last_seen_date": "2026-12-31",
+    "latest_hotness": 209,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-31",
+        "hotness": 209,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 209,
+    "priority": "unscored",
+    "published": "2026-12-28",
+    "summary": "机器学习力场（MLFFs）已大幅降低了量子力学层面受力预测的计算成本，但分子动力学模拟仍受限于必须采用连续的飞秒级时间步长进行数值积分。本文表明，用于训练通用型MLFFs的同一组静态数据集，已足以训练出一种可迁移、支持大时间步长的分子传播子（molecular propagator），且无需额外生成参考轨迹。我们的方法通过将瞬时受力匹配与不同积分步长下的时间自洽性约束相结合，学习“通用哈密顿流映射”（Universal Hamiltonian Flow Maps, UHFMs）。该模型仅基于近四百万个静态结构及其对应的量子力学受力标签进行训练，单个UHFM即可在不同分子体系、构象以及连续可变的时间步长范围内实现泛化，且无需针对特定体系进行微调。在25飞秒（fs）的时间步长下，本模型能高度准确地复现传统MLFF模拟所得的构象分布与跃迁统计特性；对于包含192,000个原子的体系，其吞吐量较当前最先进的MLFF提升了27倍。同一UHFM模型亦能准确刻画复杂的生物分子过程，例如蛋白质-配体解离。通过动态调节时间步长，模拟可自动在亚稳态中快速跳过（fast-forward），并在关注的关键分子事件附近自动减速，从而实现更高分辨率的细节解析。因此，UHFMs实现了对可迁移的有限时间尺度动力学行为的学习。本方法为加速长时标分子模拟提供了一条可扩展的新路径。",
+    "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
     "topics": []
   },
   "45a60698-f35c-4cbc-a44a-5a3630688a90": {
@@ -4279,7 +4330,7 @@
     "first_seen_date": "2026-12-19",
     "hotness_delta": 0,
     "id": "5e1459cb-501d-4149-a196-7ffe44a710d3",
-    "last_seen_date": "2026-12-30",
+    "last_seen_date": "2026-12-31",
     "latest_hotness": 1318,
     "matched_keywords": {
       "llm_progress": [
@@ -4305,6 +4356,13 @@
       },
       {
         "date": "2026-12-30",
+        "hotness": 1318,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2026-12-31",
         "hotness": 1318,
         "sources": [
           "weekly"
@@ -4735,6 +4793,41 @@
     "published": "2026-12-07",
     "summary": "近期研究发现，大语言模型（LLM）在处理语义对应输入（例如互为翻译的句子）时，其内部表征会逐渐形成相似的邻域结构，即呈现出“局部对齐”现象。然而，我们目前仍不清楚：究竟是何种信息驱动了这类语义等价表征之间所观察到的收敛行为。基于统计力学中的重整化群（Renormalization Group）理论框架，我们将LLM在词元（token）轴方向上的神经活动按不同长度尺度进行分解。结果表明，互译句对之间的表征相似性与物理学中大尺度普适性（large-scale universality）所具有的数学结构高度一致：LLM中间层的神经活动展现出强烈的尺度不变性特征；而翻译句对之间共享的信息，则编码于跨越多个词元的大尺度神经活动模式之中。通过将LLM内部表征描述为统计力学意义上的临界系统（critical system），本研究为理解机器如何表征意义——乃至为探究心智与大脑中意义的编码机制——开辟了全新的理论视角。",
     "title": "Universality in LLM representations",
+    "topics": []
+  },
+  "6d06a9ca-f356-4dde-96d9-f7804e669597": {
+    "authors": [
+      "James M. Krieger",
+      "Adam Foster",
+      "Sarah Lewis",
+      "Alexandru-Nicolae Popescu",
+      "Wai Shing Tang",
+      "Frank Noé",
+      "Radoslav I. Enchev"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/6d06a9ca-f356-4dde-96d9-f7804e669597",
+    "first_hotness": 194,
+    "first_seen_date": "2026-12-31",
+    "hotness_delta": 0,
+    "id": "6d06a9ca-f356-4dde-96d9-f7804e669597",
+    "last_seen_date": "2026-12-31",
+    "latest_hotness": 194,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-31",
+        "hotness": 194,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 194,
+    "priority": "unscored",
+    "published": "2026-12-28",
+    "summary": "冷冻电子显微镜（cryo-EM）能够捕获同一分子机器在其功能循环中多个阶段的单个拷贝。在常规的单颗粒分析中，专家人工干预与计算资源的需求往往限制了原子级建模仅能覆盖少数几种丰度较高的构象状态。为此，我们开发了CryoEmu方法，可直接从颗粒图像出发，对更广泛范围的构象进行建模，而无需预先为每种状态单独重构密度图。CryoEmu将构象集合表征为一种混合模型，该模型定义在预训练生物分子扩散模型（Boltz2 或 BioEmu2）的“成对表征空间”（pair representation space）中。我们采用最大后验估计（MAP）对构象集合进行训练；在优化过程中，对未知的颗粒取向（particle poses）进行边缘化处理，并通过分裂–合并型期望最大化算法（split-merge expectation maximisation）自适应地确定混合组分的数量。针对细菌DNA损伤传感器UvrA，CryoEmu成功复原了两种已知的激活态构象，其中一种甚至未被任一基础模型采样到；对于ABC转运蛋白MsbA，该方法则准确复原了其向内开放（inward-open）与向外开放（outward-open）两种状态——这一结果需依赖显著的大尺度构象变化，远超无引导的基础模型所能覆盖的范围。此外，面对一组异质性强、且未加标签的MsbA颗粒数据集，CryoEmu不仅识别出了已存于蛋白质数据库（PDB）中的已知结构状态，还提示存在一种此前尚未被表征的中间态构象。",
+    "title": "CryoEmu: From Raw Cryo-EM Particles to All-Atom Biomolecular Ensembles via Pair-Representation Mixtures",
     "topics": []
   },
   "6d889129-1f0f-44e4-85de-1067cd4a880e": {
@@ -10997,6 +11090,38 @@
     "published": "2026-12-19",
     "summary": "2026年11月，莱文特·阿尔珀格（Levent Alpöge）发布了与Claude合作完成的黎曼猜想证明，为这场历时167年的探索画上了句号。该证明所依托的形式化库规模庞大，总计超过1700万行Lean代码。在该库中重放任意证明至指定步骤，即可完整复现出该步所对应的目标命题（goal）以及可用于推导该目标的所有已知事实（facts）。我们利用这一上下文信息，将中间定理及尚未完成的证明转化为训练用问题。四套“教师模型”（teacher models）分别提出解答方案，并由Lean系统依据原始命题对其逐一验证。由此构建的数据集“黎曼-8K”（Riemann-8K）共包含8,058个示范样本，覆盖4,139个定理，每个样本均将自然语言推理过程与其经形式化验证的精确答案相配对。我们基于该数据集对三款开源权重大语言模型进行了微调，并在四个公开基准测试集上对其性能展开评估。在全部十二组对比实验中，模型经训练后单次尝试的成功率均高于训练前四次尝试的最高成功率。对每一款模型而言，训练前四次尝试均告失败的定理，其成功解决数量贡献了平均pass@1指标提升幅度的四分之三以上。以千问Qwen3.8-27B模型为例，其在miniF2F基准上的pass@4指标从39.34%显著提升至70.49%，在ProofNet基准上的pass@4指标则从8.60%提升至22.04%。本项目的代码与资源页面位于：https://github.com/waltonfuture/Riemann-8K。",
     "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+    "topics": []
+  },
+  "f2403653-af1e-40a2-ab7c-8ea7b7533e66": {
+    "authors": [
+      "Huanjian Zhou",
+      "Chengchang Liu",
+      "Taiji Suzuki"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/f2403653-af1e-40a2-ab7c-8ea7b7533e66",
+    "first_hotness": 761,
+    "first_seen_date": "2026-12-31",
+    "hotness_delta": 0,
+    "id": "f2403653-af1e-40a2-ab7c-8ea7b7533e66",
+    "last_seen_date": "2026-12-31",
+    "latest_hotness": 761,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2026-12-31",
+        "hotness": 761,
+        "sources": [
+          "daily",
+          "weekly"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 761,
+    "priority": "unscored",
+    "published": "2026-12-23",
+    "summary": "我们研究了在无约束非凸函数上寻找 ε-平稳点所需的一阶查询复杂度，其中该函数的梯度满足 β-赫尔德（Hölder）连续性。当 β = 1 且维度 d = 7 时，我们证明：任何随机化算法在最坏情况下，若要求对所有问题实例均以至少 1/2 的概率成功，则必须进行 Ω(ε⁻²) 次一阶查询。这一结果表明，即使每次查询同时返回函数值与梯度，梯度下降法在任意维度 d ≥ 7 下均为极小极大意义下的最优算法。更一般地，对任意 β ∈ (0, 1] 及任意 d ≥ 7，我们建立了随机化算法所需一阶查询次数的下界：Ω(ε⁻ᵐⁱⁿ{(d−1)/3, (1+β)/β})。当 d ≥ ⌈4 + 3/β⌉ 时，梯度下降法的查询复杂度恰好匹配该下界；而当 d < 2 + 1/β 时，其性能则劣于“陷捕类”（trapping）算法。因此，梯度下降法达到最优性的最小维度为 Θ(1/β)。",
+    "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
     "topics": []
   },
   "f2c01d48-0a0f-4a25-ad36-1a69395df93a": {
