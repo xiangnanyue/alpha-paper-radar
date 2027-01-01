@@ -292,7 +292,7 @@
     "first_seen_date": "2026-12-30",
     "hotness_delta": 0,
     "id": "07a2183a-9589-4e4a-a157-7a17cae5dd3b",
-    "last_seen_date": "2026-12-31",
+    "last_seen_date": "2027-01-01",
     "latest_hotness": 539,
     "matched_keywords": {},
     "observations": [
@@ -305,6 +305,13 @@
       },
       {
         "date": "2026-12-31",
+        "hotness": 539,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2027-01-01",
         "hotness": 539,
         "sources": [
           "weekly"
@@ -1733,7 +1740,7 @@
     "first_seen_date": "2026-12-30",
     "hotness_delta": 0,
     "id": "2c603338-5efc-47c7-98fa-387a371beb43",
-    "last_seen_date": "2026-12-31",
+    "last_seen_date": "2027-01-01",
     "latest_hotness": 667,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -1751,6 +1758,13 @@
       },
       {
         "date": "2026-12-31",
+        "hotness": 667,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2027-01-01",
         "hotness": 667,
         "sources": [
           "weekly"
@@ -2529,6 +2543,39 @@
     "published": "2026-11-26",
     "summary": "在杂乱环境中学习搜寻目标物体时，采用标准强化学习方法训练的视觉-语言模型往往能在简单任务上取得进展，却容易在较难任务上陷入性能瓶颈。我们发现，这一瓶颈源于模型在探索失败后便轻易放弃或过早终止搜索，导致采样轨迹（rollouts）中完全缺失有效的学习信号。为此，我们提出了“持续探索”（Persistent Exploration）这一强化学习方法：该方法引导模型在初次探索失败后继续尝试，并利用先前已获取的上下文信息来指导后续探索行为；同时，我们更新策略网络，使其不仅能从失败及后续恢复成功的尝试中学习，还能在测试阶段自主判断是否需要进一步探索。在一系列极具挑战性的视觉搜索任务上，“持续探索”策略显著优于标准强化学习方法，也超越了为困难任务额外分配独立采样轨迹的相关方法。“持续探索”训练使模型在难度较高的 VisualProbe 任务上的准确率从标准强化学习的 50.0% 提升至 66.0%，且性能优于同规模的开源通用推理模型以及专门设计的视觉搜索模型。经该方法训练的模型在遭遇失败后恢复成功的概率更高，也更少出现过早给出高置信度但错误答案的情况。我们的实验结果表明：失败之后仍坚持探索的行为本身，即是一种极为有力的学习信号。",
     "title": "Learning to Persist in Visual Search",
+    "topics": []
+  },
+  "3cb40a7e-fa43-498e-95dd-b84e68da245d": {
+    "authors": [
+      "Jingyu Zhou",
+      "Chenyang Zhou",
+      "Junjie Cao",
+      "Miles Macklin",
+      "Anka He Chen"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/3cb40a7e-fa43-498e-95dd-b84e68da245d",
+    "first_hotness": 57,
+    "first_seen_date": "2027-01-01",
+    "hotness_delta": 0,
+    "id": "3cb40a7e-fa43-498e-95dd-b84e68da245d",
+    "last_seen_date": "2027-01-01",
+    "latest_hotness": 57,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2027-01-01",
+        "hotness": 57,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 57,
+    "priority": "unscored",
+    "published": "2026-11-18",
+    "summary": "我们提出了神经可变形优化器（NeDO），一种面向可变形体仿真的学习型迭代求解器。该方法能够迭代地最小化隐式欧拉法下的增量势能，从而可在学习型迭代过程中灵活穿插诸如穿透截断等数值技术，以实现鲁棒且无穿透的仿真效果。NeDO基于图神经网络构建，仅需输入最简信息——即当前与上一时刻的势能梯度，以及上一次的位置更新量——即可输出单次优化步长对应的顶点位置更新量。 NeDO采用完全无监督的方式进行训练，既无需参考求解器（“教师”求解器）作为监督信号，也无需任何真实或合成的仿真数据；其训练目标函数即为增量势能本身。相较于传统数值求解器，NeDO在相同实际运行时间（wall-clock time）内所达到的残差，比基于体积守恒的VBD方法低两个数量级，比牛顿法低四个数量级；同时，在单块普通GPU上，它对包含45,000个三角面片的双层服装模型亦能以远超实时的速度完成仿真。实验表明，NeDO对高网格分辨率、大刚度比及大质量比等挑战性参数的敏感性，显著低于传统求解器，并能在极端形变条件下保持稳定。与无法迭代收敛、每帧累计产生数百至数千次穿透的各类学习型单步仿真器不同，NeDO可在整个仿真序列中实现零穿透。由于每一次迭代结果均为标准的优化中间状态，增加迭代次数即可持续提升精度：少量迭代预算即可保障高速运行，而充足迭代预算则可收敛至数值解精度。 NeDO仅含约11万参数，仅需在少量单层服装数据上训练，且在单块普通GPU上不到2小时即可完成收敛。该方法具备优异的泛化能力，可无缝拓展至多层服装、多种未见场景（包括新型能量函数形式、体素化物体及机器人操控任务），并在所有这些情形下均严格保持无穿透特性。",
+    "title": "Neural Deformable Optimizer",
     "topics": []
   },
   "3d35bddd-01aa-4a5d-bebe-ad6cb1c98f8e": {
@@ -4328,10 +4375,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/5e1459cb-501d-4149-a196-7ffe44a710d3",
     "first_hotness": 412,
     "first_seen_date": "2026-12-19",
-    "hotness_delta": 0,
+    "hotness_delta": -28,
     "id": "5e1459cb-501d-4149-a196-7ffe44a710d3",
-    "last_seen_date": "2026-12-31",
-    "latest_hotness": 1318,
+    "last_seen_date": "2027-01-01",
+    "latest_hotness": 1290,
     "matched_keywords": {
       "llm_progress": [
         "agent",
@@ -4364,6 +4411,13 @@
       {
         "date": "2026-12-31",
         "hotness": 1318,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2027-01-01",
+        "hotness": 1290,
         "sources": [
           "weekly"
         ]
@@ -5304,6 +5358,44 @@
     "published": "2026-12-04",
     "summary": "近期提出的统一多模态模型（UMMs）虽已实现模态层面的统一，却尚未统一其生成机制：它们仍采用自回归式逐词预测建模语言，而用连续扩散模型建模视觉内容——这两种目标函数截然不同，在联合训练过程中甚至可能相互冲突。随着连续扩散语言模型的最新进展，如今已可切实可行地以类似生成图像的方式并行去噪连续文本隐变量，从而生成文本。本文研究一种名为**统一连续扩散（Unified Continuous Diffusion）** 的UMM，该模型完全采用连续扩散方式同步生成文本与图像，并系统考察这一统一生成范式是否能缓解上述目标冲突，以及其语言建模能力在多模态任务中的具体表现。我们在严格控制条件下，从零开始对统一连续扩散、自回归式及离散扩散式语言建模三种方法进行预训练对比实验，结果发现：（i）统一生成建模显著缓解了联合优化难度，使语言与视觉模态的梯度方向趋于一致；同时，该模型在视觉生成质量上亦全面超越两类基线模型（在DPG-Bench评测中得分为74.0，显著高于自回归基线的65.2）；（ii）连续扩散与自回归语言建模各擅胜场：统一连续扩散模型在视觉问答（VQA）任务上表现更优，尤其在以视觉为中心的基准测试中优势突出（性能提升达+13.2分）；而自回归建模则在纯语言生成、短文本描述生成及光学字符识别（OCR）等任务上更具优势；（iii）统一连续扩散模型生成的长文本描述能持续融入丰富的视觉细节，而自回归模型生成的描述则随长度增加迅速陷入性能瓶颈，表现为内容重复、信息贫乏（例如，在CAPTURE指标上，当输出长度由128增至256个词元时，统一连续扩散提升+1.9分，而自回归模型反而下降0.2分；在256词元长度下，其四元组重复率仅为0.4%，远低于自回归模型的47.0%）。此外，我们还深入分析了推理阶段的可控生成机制，以及语言隐空间的设计选择对模型性能的影响。",
     "title": "Unified Continuous Diffusion for Multimodal Modeling",
+    "topics": []
+  },
+  "7a735091-45e9-4b87-8e34-6d6d675bb9c2": {
+    "authors": [
+      "Vedant Shah",
+      "Ankur Samanta",
+      "Paras Dahal",
+      "Mikhail Plekhanov",
+      "Carole-Jean Wu",
+      "Scott Yih",
+      "Remi Munos",
+      "Rob Fergus",
+      "Jakob Foerster",
+      "Ruslan Salakhutdinov"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/7a735091-45e9-4b87-8e34-6d6d675bb9c2",
+    "first_hotness": 81,
+    "first_seen_date": "2027-01-01",
+    "hotness_delta": 0,
+    "id": "7a735091-45e9-4b87-8e34-6d6d675bb9c2",
+    "last_seen_date": "2027-01-01",
+    "latest_hotness": 81,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2027-01-01",
+        "hotness": 81,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 81,
+    "priority": "unscored",
+    "published": "2026-10-04",
+    "summary": "长周期问题求解与科学研究需要计算能力在多次尝试中持续累积。部分解法、实验结果以及失败的尝试均可为后续工作提供重要启示；然而，当前绝大多数推理阶段的计算仍以单条推理轨迹或单个候选方案为组织单元，而非围绕一个可持久保存、可重复利用的工作成果库展开。我们将这一新范式称为“复利式推理”（compounding inference）：即在推理过程中有意识地组织计算流程，使中间成果得以长期保留，并可供后续计算随时检视、延展、组合或质疑。我们在 GitSwarm 系统中实现了复利式推理——这是一个异步协作系统，其中同构智能体在结构化、持久化的共享内存支持下，独立判断如何推进任务。各智能体在一个共享的、支持分支管理的 Git 代码仓库中开展探索、实验、验证、优化与综合等各类活动。原子化提交（atomic commits）确保所有中间产物被完整、不可分割地保存；而显式的语义依赖关系（explicit semantic dependencies）则清晰记录了后续贡献如何跨分支建立在先前工作的基础之上。我们在长周期问题求解与持续性的 GPU 加速实验研究两类任务上对 GitSwarm 进行了评估。在 IMOProofBench-Advanced 基准测试中，GitSwarm 仅用一次运行即借助 GPT-5.5 成功解决了全部 30 道难题；在 ProgramBench 上，其平均得分为 79.4%，显著高于在同等资源预算下现有最强基线方法所报告的 65.1%。在三项神经网络架构研究任务（残差矩阵 Transformer、循环式 Transformer、NanoChat）中，GitSwarm 亦通过连续迭代实验，在初始架构基础上实现了持续改进。除最终性能指标外，我们还专门考察了计算是否真正实现了累积：在 ProgramBench 中，94.7% 的贡献内容在后续工作中被直接复用；而最终选定的最优解，其“血缘谱系”（ancestry）覆盖了整个贡献图谱的 82%–93%。这些结果表明，推理阶段的计算完全可以在原本彼此独立的推理片段之间实现跨轮次累积，从而形成一个动态演进、持续生长的知识性工作成果体，供后续推理过程反复调用与再利用。",
+    "title": "GitSwarm: Decentralized Compounding Inference",
     "topics": []
   },
   "7a750351-fa2b-4962-b886-0fcbf51b0419": {
@@ -7928,6 +8020,40 @@
       "deep_learning_sota",
       "llm_progress"
     ]
+  },
+  "aa49717a-6080-4153-9321-110934bd2a4b": {
+    "authors": [
+      "Amin Bigdeli",
+      "Negar Arabzadeh",
+      "Radin Hamidi Rad",
+      "Sajad Ebrahimi",
+      "Charles L. A. Clarke",
+      "Ebrahim Bagheri"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/aa49717a-6080-4153-9321-110934bd2a4b",
+    "first_hotness": 149,
+    "first_seen_date": "2027-01-01",
+    "hotness_delta": 0,
+    "id": "aa49717a-6080-4153-9321-110934bd2a4b",
+    "last_seen_date": "2027-01-01",
+    "latest_hotness": 149,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2027-01-01",
+        "hotness": 149,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 149,
+    "priority": "unscored",
+    "published": "2026-06-11",
+    "summary": "基于大语言模型（LLM）的查询扩展通过向原始查询中注入额外上下文信息，从而提升检索效果。然而，当前绝大多数方法仍以生成为导向：仅产出看似合理的人造文档或扩展词项，却未检验目标语料库对这些扩展的实际响应情况。这种做法容易引发检索漂移（retrieval drift），放大误导性词汇的影响，或遗漏那些能够有效区分相关与非相关文档的关键术语。我们认为，真正有效的查询扩展必须以检索结果为依据提供反馈，而不能仅依赖单次生成过程，也不能依靠未经验证的盲目迭代。为此，我们提出ADORE（自适应—观察—相关性评估，ADapt, Observe, Relevance Evaluate）框架——一种迭代式查询扩展方法，其核心在于将每次检索的实际输出转化为下一轮扩展的反馈信号。在每一轮迭代中，LLM首先生成若干伪段落（pseudo-passages）；随后，检索器在目标语料库上执行检索，呈现真实响应结果；最后，相关性评估模块依据原始查询，对所检索出的文档进行相关性判断。这些细粒度的判断结果可明确指出：哪些内容应予以强化、哪些关键信息仍覆盖不足、以及哪些干扰项需被抑制。在TREC深度学习任务（TREC Deep Learning）、BEIR和BRIGHT三大权威基准测试集上的实验表明，ADORE持续显著优于各类强基线查询扩展方法：在几乎所有评估指标上均取得明显提升；具体而言，在BEIR数据集上，其平均nDCG@10较BM25提升24.5%，较此前最强的查询扩展方法提升3.6%；在BRIGHT数据集上，平均nDCG@10则较BM25大幅提升122.9%，较最优查询扩展基线亦提升9.2%。我们的全部代码与实验数据均已开源，供社区公开使用。",
+    "title": "ADORE: Iterative Query Expansion with Retrieval-Grounded Relevance Feedback",
+    "topics": []
   },
   "aab5ca04-fecf-44f8-a191-f13dbba74bbf": {
     "authors": [
@@ -11103,7 +11229,7 @@
     "first_seen_date": "2026-12-31",
     "hotness_delta": 0,
     "id": "f2403653-af1e-40a2-ab7c-8ea7b7533e66",
-    "last_seen_date": "2026-12-31",
+    "last_seen_date": "2027-01-01",
     "latest_hotness": 761,
     "matched_keywords": {},
     "observations": [
@@ -11112,6 +11238,13 @@
         "hotness": 761,
         "sources": [
           "daily",
+          "weekly"
+        ]
+      },
+      {
+        "date": "2027-01-01",
+        "hotness": 761,
+        "sources": [
           "weekly"
         ]
       }
