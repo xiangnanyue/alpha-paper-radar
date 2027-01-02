@@ -292,7 +292,7 @@
     "first_seen_date": "2026-12-30",
     "hotness_delta": 0,
     "id": "07a2183a-9589-4e4a-a157-7a17cae5dd3b",
-    "last_seen_date": "2027-01-01",
+    "last_seen_date": "2027-01-02",
     "latest_hotness": 539,
     "matched_keywords": {},
     "observations": [
@@ -312,6 +312,13 @@
       },
       {
         "date": "2027-01-01",
+        "hotness": 539,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2027-01-02",
         "hotness": 539,
         "sources": [
           "weekly"
@@ -1740,7 +1747,7 @@
     "first_seen_date": "2026-12-30",
     "hotness_delta": 0,
     "id": "2c603338-5efc-47c7-98fa-387a371beb43",
-    "last_seen_date": "2027-01-01",
+    "last_seen_date": "2027-01-02",
     "latest_hotness": 667,
     "matched_keywords": {
       "deep_learning_sota": [
@@ -1765,6 +1772,13 @@
       },
       {
         "date": "2027-01-01",
+        "hotness": 667,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2027-01-02",
         "hotness": 667,
         "sources": [
           "weekly"
@@ -4082,6 +4096,44 @@
       "llm_progress"
     ]
   },
+  "5695118b-a533-4f1b-9f33-0d16004a23d1": {
+    "authors": [
+      "Sander Schulhoff",
+      "Michael Ilie",
+      "Nishant Balepur",
+      "Konstantine Kahadze",
+      "Amanda Liu",
+      "Chenglei Si",
+      "Yinheng Li",
+      "Aayush Gupta",
+      "HyoJung Han",
+      "Sevien Schulhoff"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/5695118b-a533-4f1b-9f33-0d16004a23d1",
+    "first_hotness": 79,
+    "first_seen_date": "2027-01-02",
+    "hotness_delta": 0,
+    "id": "5695118b-a533-4f1b-9f33-0d16004a23d1",
+    "last_seen_date": "2027-01-02",
+    "latest_hotness": 79,
+    "matched_keywords": {},
+    "observations": [
+      {
+        "date": "2027-01-02",
+        "hotness": 79,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 79,
+    "priority": "unscored",
+    "published": "2024-06-06",
+    "summary": "生成人工智能（GenAI）系统正在越来越多地部署在各行各业和研究领域。开发人员和最终用户通过提示或提示工程与这些系统进行交互。虽然提示是一个广泛研究的概念，但由于该领域的新生性质，存在术语冲突和对构成提示的本体论理解不足的问题。本文通过组装提示技术分类法并分析其使用，建立了对提示的结构化理解。我们提出了一个包含33个词汇术语的全面词汇表，一个包含58个仅文本提示技术的分类法，以及其他模态的40种技术。我们进一步对自然语言前缀提示的整个文献进行了元分析。",
+    "title": "The Prompt Report: A Systematic Survey of Prompting Techniques",
+    "topics": []
+  },
   "56ea7826-7904-4c50-af9c-a644c8ec2414": {
     "authors": [
       "Alexa R. Tartaglini",
@@ -4375,9 +4427,9 @@
     "detail_url": "https://hub.baai.ac.cn/paper/5e1459cb-501d-4149-a196-7ffe44a710d3",
     "first_hotness": 412,
     "first_seen_date": "2026-12-19",
-    "hotness_delta": -28,
+    "hotness_delta": 0,
     "id": "5e1459cb-501d-4149-a196-7ffe44a710d3",
-    "last_seen_date": "2027-01-01",
+    "last_seen_date": "2027-01-02",
     "latest_hotness": 1290,
     "matched_keywords": {
       "llm_progress": [
@@ -4417,6 +4469,13 @@
       },
       {
         "date": "2027-01-01",
+        "hotness": 1290,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2027-01-02",
         "hotness": 1290,
         "sources": [
           "weekly"
@@ -6172,6 +6231,46 @@
     "summary": "面向云对象存储的分析型 SQL 可以运行在一组虚拟机集群上——即便处于空闲状态，用户仍需为其持续付费；也可运行在 Amazon Athena 上——按每次查询所读取的数据字节数计费。而无服务器函数（如 AWS Lambda）仅在实际执行期间计费，但每个函数最多运行 15 分钟即被强制终止，且一旦内存使用超出其配置上限，也会立即被杀死。目前已有若干基于无服务器函数构建的 SQL 引擎公开发布，但其中能在 1 TB 及以上数据规模下成功执行全部 22 个 TPC-H 查询的引擎尚属空白。本文提出 QuickQuery——一款构建于 AWS Lambda 之上的 SQL 引擎，它首次实现了在 1 TB 和 10 TB 数据规模下完整运行全部 22 个 TPC-H 查询。在我们调研过的所有基于无服务器函数的已发表引擎中，QuickQuery 是首个达成该目标的系统。 QuickQuery 采用协调器-工作节点（coordinator-worker）架构：一个协调器函数负责将每个 SQL 查询拆分为多个子任务，并分发给多个工作函数执行；各工作函数之间通过 Amazon S3 进行数据交换——由于 S3 按请求次数计费，因此每个任务均将其输出结果写入单个 S3 对象，以最大限度减少请求数量；若某个任务因内存不足而失败，仅该任务单独失败，系统会自动将其重试至内存配置更高的函数实例上；协调器自身将执行进度持续记录于 S3 中，从而确保当原协调器即将超时终止时，新启动的协调器可无缝接管并继续完成查询。 在 1 TB 数据规模下，QuickQuery 执行全部 22 个查询的总成本仅为 Athena 的 44%，总耗时仅为 Athena 的 29%。具体而言，在绝大多数执行时间低于 30 秒的查询中，Athena 表现更快；而在其余 9 个执行时间更长的查询中，QuickQuery 在其中 8 个上显著胜出。在 10 TB 数据规模下，QuickQuery 执行全部 22 个查询的成本为 Athena 同等工作负载下的 45%，而总耗时仅为 Athena 的 13%。 目前，QuickQuery 已部署于云备份公司 Eon（eon.io），用于在其数据库备份集以及托管型数据湖之上直接执行 SQL 查询。",
     "title": "QuickQuery: A Distributed SQL Engine on Serverless Functions",
     "topics": []
+  },
+  "87a30627-37a8-4e12-a40b-c5ffc23ead0d": {
+    "authors": [
+      "Wujie Wang",
+      "Junhao Xiong",
+      "Liam Bai",
+      "Rian Kormos",
+      "John Ingraham",
+      "Gevorg Grigoryan"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/87a30627-37a8-4e12-a40b-c5ffc23ead0d",
+    "first_hotness": 76,
+    "first_seen_date": "2027-01-02",
+    "hotness_delta": 0,
+    "id": "87a30627-37a8-4e12-a40b-c5ffc23ead0d",
+    "last_seen_date": "2027-01-02",
+    "latest_hotness": 76,
+    "matched_keywords": {
+      "deep_learning_sota": [
+        "diffusion model"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2027-01-02",
+        "hotness": 76,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 76,
+    "priority": "unscored",
+    "published": "2026-12-22",
+    "summary": "当前主流的生成式蛋白质设计方法大多依赖于神经网络。那么，我们能否不借助模型参数、而是直接从数据本身出发来生成新型蛋白质呢？扩散模型为这种非参数化生成提供了天然的框架：蛋白质中反复出现的局部几何特征，可在不同尺度上引导去噪过程，而无需机械复制训练集中的具体结构。本文提出了OracleDiff——一类基于已知蛋白质结构构建近似去噪器的蛋白质扩散模型。在每一步去噪过程中，OracleDiff均从彼此无关的蛋白质中检索并平均化相应结构片段，进而组装出全新的蛋白质骨架。OracleDiff无需任何训练即可生成具备可设计性、新颖性与多样性的蛋白质主链结构，其性能可媲美经充分训练的模型；且单条肽链的采样仅需数秒，即可在普通CPU上完成。同一框架还可不经额外训练，直接拓展应用于基序支架设计（motif scaffolding）、根据拓扑草图生成未知折叠结构，以及全原子层面的序列与侧链设计。此外，由于该方法显式依赖结构检索，因而还能为所生成的结构与序列提供近似的似然值（likelihood）和能量估计，从而支持结构与序列的排序与筛选。这种直接从数据出发的生成方式，还为蛋白质空间提供了可解释的探针工具：它能清晰揭示模型在哪些区域通过检索“记忆”了训练结构，又在哪些区域真正实现了泛化。",
+    "title": "Non-parametric diffusion models for proteins",
+    "topics": [
+      "deep_learning_sota"
+    ]
   },
   "87cbe7f1-bd75-46cf-a920-f1dfcb25a25f": {
     "authors": [
@@ -8019,6 +8118,42 @@
     "topics": [
       "deep_learning_sota",
       "llm_progress"
+    ]
+  },
+  "a7b5e172-30ce-4adb-8a8e-7b2301689826": {
+    "authors": [
+      "Mason Kamb",
+      "Surya Ganguli"
+    ],
+    "detail_url": "https://hub.baai.ac.cn/paper/a7b5e172-30ce-4adb-8a8e-7b2301689826",
+    "first_hotness": 65,
+    "first_seen_date": "2027-01-02",
+    "hotness_delta": 0,
+    "id": "a7b5e172-30ce-4adb-8a8e-7b2301689826",
+    "last_seen_date": "2027-01-02",
+    "latest_hotness": 65,
+    "matched_keywords": {
+      "deep_learning_sota": [
+        "diffusion model"
+      ]
+    },
+    "observations": [
+      {
+        "date": "2027-01-02",
+        "hotness": 65,
+        "sources": [
+          "daily"
+        ]
+      }
+    ],
+    "pdf_url": "",
+    "peak_hotness": 65,
+    "priority": "unscored",
+    "published": "2024-12-28",
+    "summary": "我们首次提出了关于卷积扩散模型中创造力的解析、可解释且具有预测性的理论。实际上，基于评分的扩散模型能够生成远离其训练数据的高度创意图像。然而，最优评分匹配理论表明，这些模型应该只能产生记忆中的训练样本。为了解释这一理论与实验之间的差异，我们确定了两种简单的归纳偏差：局部性和等变性，它们可以：（1）通过防止最优评分匹配来诱导一种组合式的创造力；（2）导致一个完全解析、彻底机械可解释的等变局部评分（ELS）机器，该机器（3）无需任何训练即可定量预测经过训练的仅使用卷积的扩散模型（如ResNets和UNets）的输出，并且具有高精度（在CIFAR10、FashionMNIST和MNIST上的中位数$r^2$分别为0.90、0.91和0.94）。我们的ELS机器揭示了一种局部一致的拼贴模型，其中扩散模型通过在不同图像位置混合和匹配不同的局部训练集补丁来创建指数级数量的新图像。我们的理论还部分预测了预训练的自注意力增强型UNets的输出（在CIFAR10上的中位数$r^2 \\sim 0.75$），揭示了注意力在从局部补丁拼贴中提取语义一致性方面的有趣作用。",
+    "title": "An analytic theory of creativity in convolutional diffusion models",
+    "topics": [
+      "deep_learning_sota"
     ]
   },
   "aa49717a-6080-4153-9321-110934bd2a4b": {
@@ -10949,10 +11084,10 @@
     "detail_url": "https://hub.baai.ac.cn/paper/ec04b708-6930-4291-bd16-776b55a8ab9a",
     "first_hotness": 191,
     "first_seen_date": "2026-12-12",
-    "hotness_delta": 0,
+    "hotness_delta": -126,
     "id": "ec04b708-6930-4291-bd16-776b55a8ab9a",
-    "last_seen_date": "2026-12-12",
-    "latest_hotness": 191,
+    "last_seen_date": "2027-01-02",
+    "latest_hotness": 65,
     "matched_keywords": {
       "deep_learning_sota": [
         "diffusion model"
@@ -10962,6 +11097,13 @@
       {
         "date": "2026-12-12",
         "hotness": 191,
+        "sources": [
+          "daily"
+        ]
+      },
+      {
+        "date": "2027-01-02",
+        "hotness": 65,
         "sources": [
           "daily"
         ]
@@ -11229,7 +11371,7 @@
     "first_seen_date": "2026-12-31",
     "hotness_delta": 0,
     "id": "f2403653-af1e-40a2-ab7c-8ea7b7533e66",
-    "last_seen_date": "2027-01-01",
+    "last_seen_date": "2027-01-02",
     "latest_hotness": 761,
     "matched_keywords": {},
     "observations": [
@@ -11243,6 +11385,13 @@
       },
       {
         "date": "2027-01-01",
+        "hotness": 761,
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "date": "2027-01-02",
         "hotness": 761,
         "sources": [
           "weekly"
